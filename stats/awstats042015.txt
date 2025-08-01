@@ -1,0 +1,1690 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201504 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2549                
+POS_VISITOR 30115               
+POS_DAY 64203               
+POS_DOMAIN 3409                
+POS_LOGIN 3642                
+POS_ROBOT 3825                
+POS_WORMS 4880                
+POS_EMAILSENDER 5011                
+POS_EMAILRECEIVER 5154                
+POS_SESSION 65036               
+POS_SIDER 65245               
+POS_FILETYPES 5289                
+POS_OS 5453                
+POS_BROWSER 5664                
+POS_SCREENSIZE 6341                
+POS_UNKNOWNREFERER 6415                
+POS_UNKNOWNREFERERBROWSER 7674                
+POS_ORIGIN 8290                
+POS_SEREFERRALS 8437                
+POS_PAGEREFS 8656                
+POS_SEARCHWORDS 9357                
+POS_KEYWORDS 9582                
+POS_MISC 2213                
+POS_ERRORS 9724                
+POS_CLUSTER 3498                
+POS_SIDER_404 9889                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150501001012 6046 1120260 61432522877
+FirstTime 20150401003213
+LastTime 20150430192830
+LastUpdate 20150501023303 6046 5953 92 0 0
+TotalVisits 999                 
+TotalUnique 861                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 897                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 3 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 56 80 290794 51 53 241720
+1 66 66 201402 175 180 341298
+2 66 108 603064 81 96 228516
+3 79 98 468602 59 62 231635
+4 75 83 276120 116 126 425821
+5 95 105 353493 67 70 156436
+6 102 126 416961 102 104 186930
+7 86 110 551243 59 60 75180
+8 70 117 536785 69 71 192842
+9 113 174 724815 60 65 226169
+10 142 205 914595 89 94 188068
+11 98 188 834586 95 100 184858
+12 105 152 811979 95 103 204673
+13 103 198 1303524 90 97 317236
+14 78 143 828333 105 111 167467
+15 74 179 989150 76 90 167803
+16 96 143 958761 93 99 221169
+17 94 152 828676 94 109 262663
+18 105 160 627257 167 197 357221
+19 158 230 1169279 76 85 329570
+20 134 204 703504 117 122 165904
+21 139 185 698699 84 92 168372
+22 102 135 469644 67 68 160606
+23 102 155 731973 82 87 240556
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 2338 3496 16293239
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 6606 20150426133250
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 26
+googlebot 285 1570583 20150430230430 0
+bot[+:,\.\;\/\\-] 170 426648 20150430220054 0
+baiduspider 165 896315 20150430202522 0
+java 99 178508 20150427022333 0
+yandex 88 306161 20150430232052 0
+slurp 51 98212 20150430235644 0
+wordpress 46 0 20150430185526 0
+sogou 24 100067 20150428165337 0
+fast\-webcrawler 23 80661 20150429062620 0
+no_user_agent 22 95040 20150426030220 0
+exabot 12 41184 20150429221225 0
+ia_archiver 3 6832 20150425135518 0
+spider 4 17280 20150430210626 0
+mojeekbot 1 4320 20150419014451 0
+seznambot 6 68021 20150424205341 0
+mail\.ru 12 23754 20150426020210 0
+[+:,\.\;\/\\-]bot 3 0 20150427144821 0
+zyborg 19 66633 20150429011352 0
+robot 16 26501 20150425140435 0
+python 1 2799 20150426180721 0
+surveybot 3 12960 20150429150046 0
+archive\.org_bot 1 700 20150404072142 0
+netcraft 1 4320 20150408190457 0
+msnbot\-media 14 556350 20150428184730 0
+crawl 16 23129 20150429011236 0
+nutch 2 8640 20150428091723 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+php 1607 4772880 0 0
+html 550 1928561 0 0
+xml 1 1053 0 0
+jpg 335 8031958 0 0
+htm 180 141057 0 0
+gif 823 1417730 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 15
+winlong 35
+winxp 1099
+winnt 19
+win2000 55
+win98 42
+linuxubuntu 2
+winvista 57
+linux 153
+winme 23
+macosx 420
+bsdfreebsd 15
+winunknown 77
+win2003 28
+Unknown 231
+win2008 1240
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 45
+msie6.0 221
+microsoft\-webdav\-miniredir 27
+chrome 1011
+firefox26.0 5
+firefox4.0 2
+lynx 17
+firefox34.0 4
+firefox3.5.3 1
+firefox1.0.4 2
+firefox2.0.0.13 3
+firefox31.0 8
+msie8.0 52
+firefox13.0.1 1
+firefox6.0.2 31
+msie7.0 33
+firefox23.0 14
+msie5.0 21
+msie9.0 21
+firefox27.0 2
+Unknown 139
+netscape 1
+firefox32.0 779
+opera 74
+firefox29.0 52
+firefox7.0.1 21
+msie5.5 24
+firefox12.0 1
+firefox2.0.0.11 1
+firefox33.0 48
+firefox25.0 1
+firefox1.0 1
+mozilla 265
+firefox37.0 187
+netscape5.0 1
+netscape4.75 12
+firefox14.0.1 9
+msie10.0 10
+firefox3.6.28 2
+firefox6.0 1
+firefox3.6.3 2
+msie 30
+firebird 12
+firefox36.0 16
+firefox35.0 3
+safari 328
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 20
+Mozilla/5.0_(compatible;_MegaIndex.ru/2.0;__https://www.megaindex.ru/?tab=linkAnalyze) 20150415032602
+Mozilla/5.0_(compatible;_DomainAppender_/1.0;__http://www.profound.net/domainappender) 20150402020913
+Mozilla/4.75_[en] 20150429045440
+Firefox 20150422201351
+Lynx/2.8.4rel.1_libwww-FM/2.14_SSL-MM/1.4.1_GNUTLS/0.8.6 20150429041354
+Mozilla/5.0_(compatible;_Lipperhey-Kaus-Australis/5.0;__https://www.lipperhey.com/en/about/) 20150415095122
+panscient.com 20150404120342
+Xenu_Link_Sleuth/1.3.8 20150428104435
+http://www.nominet.org.uk/privacypolicy 20150427202127
+Hivemind 20150418070458
+ltx71_-_(http://ltx71.com/) 20150419123322
+Mozilla/4.0_(compatible;_Synapse) 20150430044106
+Mozilla 20150425105109
+Porkbun/Mustache_(Website_Analysis;_http://porkbun.com;_tech@porkbun.com) 20150404093857
+Mozilla/5.0 20150409024753
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150430081857
+SOAP::Lite/Perl/0.710.10 20150402190254
+Mozilla/6.0_(compatible) 20150413095408
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150402162051
+Mozilla/5.0_(compatible;_Qwantify/2.0n;__https://www.qwant.com/)/* 20150430172321
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 10
+Firefox 20150422201351
+panscient.com 20150404120342
+Xenu_Link_Sleuth/1.3.8 20150428104435
+http://www.nominet.org.uk/privacypolicy 20150427202127
+Hivemind 20150418070458
+Porkbun/Mustache_(Website_Analysis;_http://porkbun.com;_tech@porkbun.com) 20150404093857
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150430081857
+SOAP::Lite/Perl/0.710.10 20150402190254
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150402162051
+ltx71_-_(http://ltx71.com/) 20150419123322
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 1538 1579
+From1 14 14
+From2 77 84
+From3 62 75
+From4 647 1744
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 7
+google 27 32
+search 30 30
+baidu 12 12
+aol 2 2
+yandex 2 2
+ask 1 1
+yahoo 3 5
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 14
+http://best-seo-offer.com/try.php 17 17
+http://best-seo-solution.com/try.php 11 11
+http://buttons-for-your-website.com 10 10
+http://www.agmrc.org/commodities__products/fruits/blueberries/ 7 7
+http://buttons-for-website.com 7 7
+http://www.bing.com/search 2 2
+http://berkshiregrown.org/map_inline.html 2 2
+http://www.farmfresh.org/food/farm.php 1 1
+http://blogs.forum69.info 1 13
+http://bluerobot.info/nw2/frykikirevygu 1 1
+http://www.bing.com/local 1 1
+http://forexhm.ru 1 1
+http://www.bing.com/images/search 0 1
+http://topic377526.adviceforum.info 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 3
+blueberryhillfarm 12
+farms+in+washington+ma 1
+blueberry+picking+austin 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 8
+blueberryhillfarm 12
+farms 1
+blueberry 1
+austin 1
+washington 1
+ma 1
+in 1
+picking 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 7
+401 74 29674
+403 15 3092
+206 36 69819
+406 194 56005
+301 1 244
+407 43 17845
+404 891 650416
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 353
+/old/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/library/fckeditor/editor/fckeditor.html 1 -
+/admin.php 4 -
+/Editor/assetmanager/assetmanager.asp 1 -
+/lib/uploadify/uploadify.swf 1 http://austinfarm.com/lib/uploadify/uploadify.swf
+/INC/GenericDB/assetmanager/assetmanager.asp 1 -
+/uploads/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/Editor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+//wp-content/plugins/wp-symposium/server/php/index.php 2 -
+//wp-content/uploads/wpallimport/uploads/72c7c4bc2a923f9cb674feda604c20a7/info.php 1 -
+/admin/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wms_admin/upload_simple/uploadTester.asp 1 -
+/include/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/include/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/fckeditor/fckeditor.js 1 http://austinfarm.com
+/wp-content/plugins/wp-symposium/server/php/bNbdvgieusaLQf.php 1 -
+/packages/portal/includes/js/editor/editor/assetmanager/assetmanager.php 1 -
+/ftpmanager/Editor/assetmanager/assetmanager.asp 1 -
+/novice/FCKeditor/editor/fckeditor.html 1 -
+/sysadmin/fckeditor/editor/ 1 -
+/fckeditor/editor/filemanager/browser/default/connectors/test.html 2 -
+/old/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/ckeditor/editor/ 1 -
+/FileUploads/uploadTester.asp 1 -
+//wp-content/uploads/wpallimport/uploads/0857ba1f5088a5b357046e88a788cbac/info.php 1 -
+/editor/assetmanager/assetmanager.php 1 -
+/innovaeditor/assetmanager/assetmanager.php 1 -
+/v2/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/includes/uploadify/uploadify.swf 1 http://austinfarm.com/includes/uploadify/uploadify.swf
+/FCKeditor/editor/filemanager/connectors/test.html 1 -
+/wp-content/plugins/simple-ads-manager/js/sam-layout.js 1 -
+/_fckeditor/fckeditor.js 1 http://austinfarm.com
+/html/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/apps/ecms/scripts/Editor/assetmanager/assetmanager.php 1 -
+/moadmin.php 1 http://austinfarm.com
+/wp-content/plugins/wp-symposium-pro/js/wp-symposium-pro-profile-widget/Readme.txt 1 -
+/wp-config.php.bak 1 -
+/administrator/ 1 -
+/js/transport.js 1 http://austinfarm.com
+/public_html/mambots/editors/fckeditor/editor/fckeditor.html 1 -
+/biz/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/editor/filemanager/browser/default/connectors/test.html 2 -
+/v1/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/editorold/editor/ 1 -
+/webadmin/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/admin/uploadify/uploadify.swf 1 http://austinfarm.com/admin/uploadify/uploadify.swf
+/Fckeditorold/editor/ 1 -
+/editor/filemanager/upload/test.html 1 -
+/ContentUpload/admin/freeASPUpload/uploadTester.asp 1 -
+/commun/Editor/assetmanager/assetmanager.php 1 -
+/wp-content/plugins/revslider/release_log.txt 1 http://austinfarm.com/wp-content/plugins/revslider/release_log.txt
+/administrator/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/themes/itheme2/themify/js/scripts.js 2 http://austinfarm.com/wp-content/themes/itheme2/themify/js/scripts.js
+/nam/uploadTester.asp 1 -
+/site/mambots/editors/fckeditor/fckeditor.html 1 -
+/system/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/webeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/inv/assetmanager/assetmanager.php 1 -
+/system/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/edit/assetmanager/assetmanager.asp 1 -
+/rootadmin/assetmanager/assetmanager.php 1 -
+/Fckeditornew/editor/ 1 -
+/wp-content/plugins/revslider/revslider.php 1 austinfarm.com/wp-content/plugins/revslider/revslider.php
+/wp-content/themes/infocus/lib/scripts/dl-skin.php 3 -
+/catalog/view/javascript/common.js 1 http://austinfarm.com
+/kj/uploadTester.asp 1 -
+/backup.sql 1 -
+/editor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/includes/fckeditor/editor/ 1 -
+/Innovastudio5.5/assetmanager/assetmanager.php 1 -
+/wp-content/themes/fusion/lib/scripts/dl-skin.php 3 -
+/wp-content/plugins/wp-symposium/server/php/LnyoudOVhvjsHO.php 1 -
+/.svn/text-base/index.php.svn-base 1 -
+/adminsys/assetmanager/assetmanager.asp 1 -
+/admin/fckeditor/fckeditor.js 1 http://austinfarm.com
+/fck/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/admin/editors/fckeditor/editor/filemanager/upload/test.html 1 -
+/BasicClass/Editor/assetmanager/assetmanager.asp 1 -
+/dev/bholaday/uploadTester.asp 1 -
+/plugins/htmleditor2/assetmanager/assetmanager.php 1 -
+/includes/general.js 1 http://austinfarm.com
+/fckeditor/editor/filemanager/upload/test.html 1 -
+/wp-content/uploads/wpallimport/uploads/96f1db69862d52e6a6070efb7c8f9083/info.php 1 -
+/includes/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/uploads/wpallimport/uploads/6eec6ab4d0f8797265bafc3993dae8da/info.php 1 -
+/site/modules/fckeditor/fckeditor/editor/fckeditor.html 1 -
+/cms/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/cms/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/berrylinks.htmMenuBar.html 1 -
+/admin/fckeditor/editor/ 1 -
+/administrator/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/robots.txt 457 -
+/Includes/Advertiser/uploadTester.asp 1 -
+/OLD/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/administration/scripts/editor/assetmanager/assetmanager.php 1 -
+/lists/admin/FCKeditor/editor/fckeditor.html 1 -
+/admin/common/editor/assetmanager/assetmanager.php 1 -
+/generator/assetmanager/assetmanager.php 1 -
+/support/uploadTester.asp 1 -
+/plugins/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/FCKeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/include/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/admin/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/admin/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/yonetim/editor/assetmanager/assetmanager.php 1 -
+/scripts/fckeditor/editor/ 1 -
+/admin/editor/filemanager/browser/default/connectors/test.html 1 -
+/panel/FCKeditor/editor/fckeditor.html 1 -
+/wp-content/themes/awake/lib/scripts/dl-skin.php 3 -
+/beheer/editor/assetmanager/assetmanager.asp 1 -
+/assetmanager.php 1 -
+/webmanage/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/include/js/fckeditor/editor/fckeditor.html 1 -
+/plugins/editors/innova/assetmanager/assetmanager.php 1 -
+/v3/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/innova-assetmanager/assetmanager.php 1 -
+/phpmoadmin/moadmin.php 1 http://austinfarm.com
+/admin/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/clientScript/InnovaStudio/assetmanager/assetmanager.aspx 1 -
+/FCKeditor/fckeditor.js 1 http://austinfarm.com
+/js/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/themes/infocus2/lib/scripts/dl-skin.php 3 -
+/wspro/html/js/editor/fckeditor/editor/fckeditor.html 1 -
+/admin/assetmanager/assetmanager.php 1 -
+/wp-content/themes/dejavu/lib/scripts/dl-skin.php 3 -
+/admin/is_editor/assetmanager/assetmanager.php 1 -
+/sys/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/info.htmMenuBar.html 2 -
+/include/fckeditor/editor/ 1 -
+/Admin/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/fortbildning/test/uploadTester.asp 1 -
+/v3/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/manage/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/portal/html/js/editor/fckeditor/editor/fckeditor.html 1 -
+/uploadify/uploadify.swf 1 http://austinfarm.com/uploadify/uploadify.swf
+/market.php 1 -
+/hegn/assetmanager/assetmanager.asp 1 -
+/moadmin/moadmin.php 1 http://austinfarm.com
+//wp-content/plugins/wp-symposium/server/php/OzyTptHLbSyziU.php 1 -
+/adm/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/history.htmHistoryFrame.html 1 -
+/admin/Fckeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/js/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/js/tools.js 1 http://austinfarm.com
+/apple-touch-icon.png 10 -
+/wp-includes/css/buttons.css 1 http://austinfarm.com
+/admin/FCKeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/Lib/editor/assetmanager/assetmanager.php 1 -
+/info.htmInfoFrame.html 2 -
+/inc/fckeditor/editor/ 1 -
+/js/assetmanager/assetmanager.php 1 -
+/.qawaka/helpers/editor/assetmanager/assetmanager.php 1 -
+/upload/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/admin/panel/fckeditor/fckeditor.html 1 -
+/admin/editor/assetmanager/assetmanager.php 1 -
+/.svn/text-base/wp-config.php.svn-base 1 -
+/wp-content/themes/elegance/lib/scripts/dl-skin.php 3 -
+/admin/templates/fckeditor/editor/fckeditor.html 1 -
+/Administrator/FCKeditor/fckeditor.js 1 http://austinfarm.com
+//webalizer/ 1 -
+/wp-content/plugins/revslider/js/admin.js 1 http://austinfarm.com/wp-content/plugins/revslider/js/admin.js
+/beheer/novosite_editor/assetmanager/assetmanager.php 1 -
+/apple-touch-icon-precomposed.png 10 -
+/core/model/phpthumb/fonts/readme.txt 1 -
+/scripts/assetmanager/assetmanager.asp 1 -
+/fckeditor/editor/ 1 -
+/biz/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/include/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/edit/innoEdit/assetmanager/assetmanager.asp 1 -
+/manage/fckeditor/editor/ 1 -
+/modules/fckeditor/editor/fckeditor.html 1 -
+/backup/ 1 -
+/wp-content/plugins/revslider/revslider.phpindex.php 1 austinfarm.com/wp-content/plugins/revslider/revslider.phpindex.php
+/inc/uploadify/uploadify.swf 1 http://austinfarm.com/inc/uploadify/uploadify.swf
+/EditorNEW/assetmanager/assetmanager.asp 1 -
+/public/js/fckeditor/editor/fckeditor.html 1 -
+/applications/JobListingManager/components/Editor/assetmanager/assetmanager.asp 1 -
+/editor1/editor/ 1 -
+/include/editor/fckeditor.html 1 -
+/start/public/editor/assetmanager/assetmanager.php 1 -
+/ASP/dropbox/uploadTester.asp 1 -
+/cornbread.html 2 -
+//wp-content/uploads/wpallimport/uploads/ebb493e3f460d0de0f482aacd6c266ce/info.php 1 -
+/wp-content/themes/echelon/lib/scripts/dl-skin.php 3 -
+/demo/uploadTester.asp 1 -
+//robots.txt 3 -
+/admin/templates/editor/fckeditor.html 1 -
+/directory/edt/assetmanager/assetmanager.php 1 -
+/Admin/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/plugins/wp-symposium/server/php/index.php 11 -
+/admin/editor/assetmanager/assetmanager.asp 1 -
+/templates/cn/template.xml 1 http://austinfarm.com
+/wp-content/plugins/wp-symposium/server/php/ofulgryexHBlqI.php 1 -
+/editor/editor/ 1 -
+/webmail/fckeditor/editor/fckeditor.html 1 -
+/system/fckeditor/editor/ 2 -
+/admin/actualites4/editor/fckeditor.html 1 -
+/menubar.html 1 -
+/wp-content/plugins/wp-symposium/server/php/KmBosTPLCzCQIN.php 1 -
+/Administrator/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/blog 1 http://austinfarm.com/blog
+/mailing/tools/fckeditor/editor/fckeditor.html 1 -
+/admin/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+//wp-content/plugins/wp-symposium/server/php/qvfFfwmyaHIkGJ.php 1 -
+/wp-content/plugins/wp-symposium/server/php/SzQSrkXZRdChfB.php 1 -
+/js/fckeditor/editor/ 1 -
+/Administrator/fckeditor/fckeditor.js 1 http://austinfarm.com
+/admin/inc/scripts/assetmanager/assetmanager.asp 1 -
+/admin/assetmanager/assetmanager.asp 1 -
+/resimler/apt-014/uploadTester.asp 1 -
+/sys/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/gestion/FCKeditor/editor/fckeditor.html 1 -
+/wp-content/themes/method/lib/scripts/dl-skin.php 3 -
+/wp-content/themes/construct/lib/scripts/dl-skin.php 3 -
+/innova/assetmanager/assetmanager.asp 1 -
+/captcha 1 http://austinfarm.com
+/mynews/admin/editor/assetmanager/assetmanager.asp 1 -
+/asp/freeupload/uploadTester.asp 1 -
+/js/uploadify/uploadify.swf 1 http://austinfarm.com/js/uploadify/uploadify.swf
+/resorce/admin/article/FCKeditor/editor/fckeditor.html 1 -
+/plugins/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/pebble/FCKeditor/editor/fckeditor.html 1 -
+/Admin/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/plugins/uploadify/uploadify.swf 1 http://austinfarm.com/plugins/uploadify/uploadify.swf
+/__fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/_fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/inc.old/GenericDB/assetmanager/assetmanager.asp 1 -
+/editor/assetmanager/asset.asp 1 -
+/v2/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/plugins/wp-symposium/server/php/xVvxYlBvxIiicC.php 1 -
+/FreeASPUpload/uploadTester.asp 1 -
+/new2/admin/js/fckeditor/editor/fckeditor.html 1 -
+/wysiwyg/assetmanager/assetmanager.php 1 -
+/wp-content/plugins/wp-symposium/server/php/nXTYwAsxVjGxna.php 1 -
+/admin/js/fckeditor/fckeditor.js 1 http://austinfarm.com
+/js/fckeditor/fckeditor.js 1 http://austinfarm.com
+/.ssh/id-rsa 1 -
+/sites/all/libraries/fckeditor/fckeditor.html 1 -
+/Fckeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/wp-content/plugins/wp-all-import/static/js/pmxi.js 1 -
+/js/mage/cookies.js 1 http://austinfarm.com
+/manage/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/manage/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/admin/FCKeditor/editor/filemanager/upload/test.html 1 -
+/test/operator/UploadFile/uploadTester.asp 1 -
+/assetmanager/assetmanager.php 1 -
+/admin/uploadTester.asp 1 -
+/FCKEditorV2/fckeditor.js 1 http://austinfarm.com
+/aproweb/Admin/uploadTester.asp 1 -
+/ceprtools/freeASPUpload/uploadTester.asp 1 -
+/fwx/vb/upload/freeaspupload/uploadTester.asp 1 -
+/administrator/index.php 4 -
+/uploadTester.asp 1 -
+/plug-ins/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/themes/wigi/themify/js/scripts.js 1 http://austinfarm.com/wp-content/themes/wigi/themify/js/scripts.js
+/editor/assetmanager/assetmanager.aspx 1 -
+/wp-content/themes/myriad/lib/scripts/dl-skin.php 3 -
+/html/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/lib/editor3/assetmanager/assetmanager.asp 1 -
+/V2/utils/WYSEditor/editor/fckeditor.html 1 -
+/fckeditor.js 1 http://austinfarm.com
+/Fckeditor/editor/filemanager/connectors/test.html 1 -
+/web-local/fak/rj/admin/FCKeditor/editor/fckeditor.html 1 -
+/plugins/innova/assetmanager/assetmanager.php 1 -
+/wp-content/themes/modular/lib/scripts/dl-skin.php 3 -
+/berrylinks.htmBerryLinksFrame.html 1 -
+/INC/GenericDB/assetmanager/assetmanager.php 1 -
+/cms/uploadify/uploadify.swf 1 http://austinfarm.com/cms/uploadify/uploadify.swf
+/fhadmin/lib/fckeditor/editor/fckeditor.html 1 -
+/admin/FCKeditor/editor/filemanager/connectors/test.html 1 -
+/Picload/uploadTester.asp 1 -
+/plug-ins/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/old/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/upload/uploadTester.asp 1 -
+/admin/WYSIWYGeditor/assetmanager/assetmanager.aspx 1 -
+/editors/fckeditor/editor/filemanager/upload/test.html 1 -
+/recipes.htm/trackback/ 1 http://austinfarm.com/recipes.htm
+/Fckeditor/editor/ 1 -
+/includes/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/m/ 4 -
+/wp-content/plugins/wp-symposium/server/php/sENlIxhqpYGHtW.php 1 -
+/outils/fckeditor/editor/fckeditor.html 1 -
+/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/browserconfig.xml 2 -
+/include/fckeditor/fckeditor.js 1 http://austinfarm.com
+/administration/editor/assetmanager/assetmanager.php 1 -
+/admin/editor/filemanager/upload/test.html 1 -
+/wp-content/plugins/wp-symposium-pro/js/wps.admin.js 1 -
+/kyoshobutiken/fc_util/Editor_5_5/assetmanager/assetmanager.php 1 -
+/eeclub/uploadTester.asp 1 -
+/fck/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/fck/editor/filemanager/browser/default/connectors/test.html
+/webmanage/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/levimccollum/uploadtester.asp 1 -
+/admin/include/uploadTester.asp 1 -
+/templets/default/style/dedecms.css 1 http://austinfarm.com
+/mobile/ 4 -
+/templates/us/admin-panel/HTML_Editor/assetmanager/assetmanager.php 1 -
+/editor/library/editor4_2_1/assetmanager/assetmanager.php 1 -
+/Test/Upload/uploadTester.asp 1 -
+/OLD/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/src/azelastin/assetmanager/assetmanager.php 1 -
+/webyep-system/programm/opt/fckeditor/editor/fckeditor.html 1 -
+/wp-content/plugins/filedownload/download.php/ 1 -
+/template/default/common/footer.htm 1 http://austinfarm.com
+/admin/Fckeditor/editor/filemanager/connectors/test.html 1 -
+/ASPupload/uploadTester.asp 1 -
+/plugins/wp-all-import/readme.txt 1 -
+/artsconnect/newsite/mambots/editors/fckeditor/editor/fckeditor.html 1 -
+/berrylinksframe.html 1 -
+/manager/scripts/assetmanager/assetmanager.asp 1 -
+/FCKeditor/editor/filemanager/upload/test.html 1 -
+/scripts/iseditor/assetmanager/assetmanager.php 1 -
+/admin/editor/fckeditor.js 1 http://austinfarm.com
+/diendan/media/js/fckeditor/editor/fckeditor.html 1 -
+/Administrator/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/cms/modules/articles/assetmanager/assetmanager.php 1 -
+/admin/fck/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/plugins/wp-symposium/server/php/CvbwWmJMuKBRRw.php 1 -
+/editor/fckeditor.js 1 http://austinfarm.com
+/v1/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/misc/drupal.js 1 -
+/sitemanager/protected/component/InnovaStudio-Editor/Editor/assetmanager/assetmanager.php 1 -
+/editor/fckeditor/editor/ 1 -
+/~nga/Edit0r/assetmanager/assetmanager.php 1 -
+/fckeditor/fckeditor/editor/fckeditor.html 1 -
+/WebAdmin/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/backend/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/sell/excess/uploadTester.asp 1 -
+/common/fckeditor/editor/ 1 -
+/administrator/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/plugins/wp-symposium/server/php/FNZjNzxhldBXbS.php 1 -
+/diymodule/Editor/assetmanager/assetmanager.php 1 -
+/manage/fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/backend/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/site/fckeditor/editor/fckeditor.html 1 -
+/Administrator/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/assetmanager.asp 1 -
+/fck/editor/ 1 -
+/\"%20+%20gaJsHost%20+%20\"google-analytics.com/ga.js 3 -
+/assetmanager/asset.asp 1 -
+/adm/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/wp-content/plugins/gravityforms/css/formsmain.css 3 -
+/gcassetmanager/assetmanager.asp 1 -
+/cms/assetmanager/assetmanager.php 1 -
+/wp-content/force-download.php 4 -
+/OLD/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/fck/fckeditor.js 1 http://austinfarm.com
+/common/fckeditor/fckeditor.js 1 http://austinfarm.com
+/core/coreSrc/externalSrc/WYSIWYG/assetmanager/assetmanager.asp 1 -
+/v-web/counter.class 1 http://austinfarm.com/
+/history.htmMenuBar.html 1 -
+/wp-content/plugins/wp-symposium/server/php/iFaatZaamVhxhu.php 1 -
+/wp-content/themes/persuasion/lib/scripts/dl-skin.php 3 -
+/cadastro/uploadTester.asp 1 -
+/assetmanager/assetmanager.asp 1 -
+/system/templates/modules/admin/editor/assetmanager/assetmanager.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 897
+37.57.231.111 143 143 437570 20150413040926
+178.126.86.127 72 72 35064 20150402190254
+194.6.232.149 41 41 111759 20150430185527
+37.9.53.89 40 40 127033 20150404131507
+5.9.151.67 35 35 52318 20150415032602
+178.126.144.142 32 32 15584 20150401205357
+100.37.109.194 25 42 333232 20150415194653
+178.255.53.6 24 24 75756 20150410095928
+83.238.41.34 20 20 63122 20150410184503
+46.218.247.195 18 18 56805 20150411123402
+41.222.7.179 1 1 3507 20150424141936
+95.142.159.204 1 1 4320 20150420234716
+72.28.59.147 1 9 39427 20150424183141
+94.254.129.184 2 2 6301 20150409140557
+83.13.9.161 8 8 25252 20150410212754
+112.64.235.90 1 1 4320 20150414061645
+46.191.253.102 3 3 8682 20150430043238
+151.250.57.15 1 1 3507 20150429064543
+78.188.181.70 1 1 3507 20150427122417
+217.168.187.98 1 1 3507 20150427153839
+200.75.39.254 1 1 3507 20150428123538
+188.163.89.121 2 2 6306 20150414215304
+186.208.119.226 1 9 39427 20150427194252
+94.153.8.126 6 6 11445 20150402201737
+72.224.115.115 5 18 82998 20150429202345
+78.185.235.212 1 1 3507 20150427193204
+212.234.152.117 4 4 12618 20150410222944
+41.105.184.101 1 1 3507 20150428142100
+197.246.251.75 1 1 3507 20150427165004
+49.150.192.217 1 1 3507 20150428025802
+85.100.171.191 1 1 3507 20150425184647
+103.40.102.31 6 6 11794 20150405210549
+42.113.155.180 1 1 3507 20150428013804
+46.35.101.99 1 1 3507 20150428063508
+193.252.37.113 2 2 6301 20150409055144
+31.192.9.29 1 1 3507 20150424114438
+80.252.153.69 1 1 4320 20150424130320
+80.82.65.82 5 5 11087 20150422085608
+38.100.21.66 16 16 29186 20150422233250
+108.196.156.154 2 10 43747 20150411190601
+5.36.154.239 1 1 3507 20150426142427
+43.248.154.61 1 1 3507 20150424121058
+46.151.52.12 5 5 11443 20150429141138
+37.115.32.170 2 2 6306 20150405054855
+92.192.5.187 1 1 3507 20150427075603
+91.48.65.179 1 1 3507 20150427102637
+201.166.181.230 8 8 25252 20150407105836
+194.224.27.99 2 2 6301 20150408054810
+24.126.200.7 1 9 39427 20150415003024
+14.176.34.1 1 1 3507 20150428223325
+188.163.91.19 2 2 6306 20150406202149
+92.49.248.150 1 1 3507 20150425171205
+188.163.91.212 2 2 6306 20150404175050
+113.171.110.88 3 3 707 20150428104435
+94.200.45.246 1 1 3507 20150428005843
+183.89.157.240 1 1 3507 20150427144620
+113.181.249.241 1 1 3507 20150427205151
+110.45.214.147 1 1 4320 20150403171133
+186.95.85.97 1 1 3507 20150428161822
+183.89.125.217 1 1 3507 20150427111843
+177.239.205.248 4 4 12618 20150407181343
+189.81.163.153 4 4 12618 20150410115458
+78.168.122.178 1 1 3507 20150429055439
+181.52.218.40 4 4 12634 20150407180518
+188.163.90.34 2 2 6306 20150402210246
+190.153.59.38 1 1 3507 20150428124645
+180.191.101.24 1 1 3507 20150426213423
+201.8.165.206 1 9 39427 20150403153235
+121.79.201.4 1 9 39427 20150404024855
+14.172.175.82 1 1 3507 20150424230320
+186.88.100.21 1 1 3507 20150427001612
+109.234.37.204 1 1 4320 20150402044625
+41.57.102.114 1 1 3507 20150424174329
+91.233.89.225 1 1 4320 20150413214739
+62.210.217.18 2 2 8640 20150416085126
+180.247.84.111 1 1 3507 20150426010004
+112.196.5.69 4 18 140814 20150407091119
+94.21.37.168 8 8 25252 20150410050437
+194.187.168.19 1 1 4320 20150430172321
+61.135.190.220 1 1 4320 20150419160614
+80.50.21.30 7 7 21734 20150410053032
+83.94.242.126 4 4 12634 20150411051947
+201.2.56.50 1 9 39427 20150408094907
+203.115.144.164 1 1 3507 20150427162102
+106.1.250.100 1 1 3507 20150427081536
+189.12.169.249 1 1 3507 20150424153600
+54.144.209.139 1 1 4320 20150418070458
+192.99.208.196 1 1 4320 20150422201351
+180.191.105.24 1 1 3507 20150429043507
+179.233.215.246 8 8 25252 20150411073652
+67.183.146.71 0 2 81035 
+177.225.103.25 1 1 3507 20150424134751
+61.3.211.64 1 1 3507 20150425145109
+106.38.241.111 1 9 39427 20150429232129
+79.186.58.34 4 4 12634 20150411084251
+177.75.190.32 1 9 39427 20150424112419
+220.181.51.80 3 4 26400 20150426193038
+188.143.232.19 7 7 8881 20150407194302
+201.204.45.54 8 8 25252 20150407151445
+117.5.5.87 1 1 3507 20150426040034
+211.212.39.152 2 2 8640 20150418104333
+109.175.102.217 1 1 3507 20150425201037
+108.176.193.223 7 25 320713 20150416160755
+49.149.84.163 1 1 3507 20150427040311
+64.134.176.189 3 11 45699 20150426133250
+92.83.199.197 1 1 3507 20150426115415
+220.181.51.82 1 2 26476 20150426193038
+187.150.93.49 2 2 6301 20150409123431
+151.33.240.108 1 9 39427 20150426121339
+186.5.31.202 1 1 3507 20150428181146
+66.249.81.167 1 1 4320 20150424115855
+41.225.9.225 2 2 7119 20150424050043
+86.108.17.143 1 1 3507 20150427071506
+112.210.78.44 1 1 3507 20150425205221
+182.185.149.5 1 9 39427 20150411064248
+187.149.37.128 1 1 3507 20150425122103
+186.88.170.93 1 1 3507 20150427173942
+95.236.216.103 1 9 39427 20150401133627
+186.7.3.201 1 1 3507 20150426124921
+1.0.139.18 1 1 3507 20150427033412
+104.155.31.93 2 2 8640 20150427101134
+139.193.110.77 1 1 3507 20150427045237
+93.109.230.66 1 1 3507 20150427010739
+125.230.76.13 1 1 3507 20150428235041
+176.9.155.247 2 2 8640 20150416053954
+166.137.248.62 0 1 55479 
+67.111.249.66 0 1 55479 
+100.33.74.247 0 1 55479 
+78.214.170.51 12 12 37870 20150411103231
+188.163.88.64 2 2 6306 20150410110429
+220.181.51.74 1 1 979 20150426193037
+199.30.80.114 1 1 4320 20150430150330
+123.19.81.193 1 1 3507 20150428030838
+118.160.147.35 1 1 3507 20150429012621
+2.38.109.74 1 9 39427 20150419044552
+54.197.224.163 3 3 9347 20150414061943
+52.24.4.211 1 1 0 20150429175608
+95.173.244.119 1 1 3507 20150429051542
+123.125.68.183 0 1 1019 
+41.141.99.37 1 1 3507 20150428164716
+177.155.253.1 0 2 988 
+89.47.29.33 1 1 4320 20150412165714
+211.244.83.248 2 2 8640 20150416220944
+178.119.233.47 16 16 50504 20150410093021
+213.248.211.173 1 1 0 20150427202127
+217.12.206.140 2 2 8640 20150421145156
+180.153.163.209 1 1 4320 20150430061627
+46.171.208.109 16 16 50504 20150410041719
+24.253.23.83 2 2 1400 20150426174627
+79.108.44.201 1 9 39427 20150404081220
+52.4.96.113 1 1 4320 20150401213213
+74.123.202.2 0 1 58111 
+54.187.112.2 1 1 700 20150401015233
+67.80.113.242 4 18 140814 20150413214116
+118.174.47.6 1 1 3507 20150425095314
+95.9.4.167 1 1 3507 20150429054457
+115.135.8.51 1 1 3507 20150427104639
+82.161.54.91 2 2 6301 20150409081702
+188.164.131.200 1 1 4320 20150411163731
+177.225.136.70 2 2 6301 20150407202940
+188.77.206.47 1 9 39427 20150403104959
+182.73.66.66 1 1 3507 20150424111247
+109.92.84.231 1 1 3507 20150425142030
+209.6.61.50 1 9 39427 20150423111055
+177.24.42.254 1 9 39427 20150409112711
+120.28.86.165 1 1 3507 20150427221724
+39.48.176.147 1 1 3507 20150426024832
+171.250.208.217 1 1 3507 20150428081741
+179.96.160.250 1 1 3507 20150424162633
+175.143.15.92 1 1 3507 20150427043402
+179.208.233.124 1 1 3507 20150427124630
+89.88.20.9 2 2 6317 20150409211427
+85.109.141.238 1 1 3507 20150428044228
+187.176.118.238 8 8 25252 20150407100842
+180.245.226.64 1 1 3507 20150424205048
+116.73.100.82 1 1 3507 20150426045500
+36.74.189.48 1 1 3507 20150425003409
+82.192.74.112 5 5 7474 20150415095122
+49.151.21.28 1 1 3507 20150429070702
+186.229.1.68 1 1 3507 20150425215832
+184.75.214.131 1 1 0 20150406005209
+88.249.186.157 1 1 3507 20150425042310
+62.114.137.223 1 1 3507 20150426100248
+94.131.14.16 2 2 8640 20150416042720
+41.34.242.82 1 1 3507 20150426150239
+42.119.17.91 1 1 3507 20150428212610
+197.32.108.17 1 1 3507 20150425124542
+5.161.124.39 1 1 3507 20150424101218
+189.235.10.218 1 1 3507 20150425125822
+190.147.247.73 8 8 25252 20150411103152
+220.181.51.81 1 1 1940 20150426193035
+116.125.142.173 1 1 4320 20150429124901
+60.54.71.170 1 1 3507 20150427055132
+64.233.172.158 1 3 1756 20150411070425
+154.68.51.42 1 1 3507 20150424180450
+190.68.248.130 16 16 50488 20150410171438
+186.62.152.92 1 1 3507 20150424150455
+179.181.231.172 0 2 1686 
+41.232.165.176 1 1 3507 20150425072954
+179.156.202.124 6 6 18951 20150410005153
+134.249.53.85 12 12 22890 20150426060453
+187.22.79.72 1 1 3507 20150427191228
+74.195.215.167 0 1 55479 
+88.238.108.193 1 1 3507 20150426204814
+189.155.52.86 2 2 6301 20150409111020
+93.125.99.34 1 1 4320 20150417045037
+41.250.253.180 1 1 3507 20150426193815
+191.180.116.179 1 9 39427 20150401193437
+71.235.6.159 5 19 145134 20150403101613
+116.125.142.133 1 1 4320 20150405055922
+82.146.36.221 10 10 34362 20150418174723
+117.212.112.216 1 1 3507 20150424172419
+37.115.32.18 2 2 6306 20150412174139
+94.187.102.191 2 10 43747 20150412152649
+122.52.89.16 1 1 3507 20150428074826
+61.62.92.109 1 9 39427 20150405112355
+72.229.49.136 1 9 39427 20150402201329
+83.12.88.10 4 4 12634 20150410102918
+5.38.178.154 8 8 25252 20150410044302
+52.5.183.149 1 1 4320 20150420174533
+112.64.235.247 1 1 4320 20150424061740
+82.80.244.57 0 1 2188 
+88.230.98.255 1 1 3507 20150429065709
+79.190.173.213 10 10 31553 20150410073955
+88.226.97.135 1 1 3507 20150428051346
+79.113.138.96 1 1 3507 20150428084807
+220.181.38.142 0 1 549 
+41.207.216.184 1 1 3507 20150428103754
+96.126.113.125 1 1 4320 20150429185118
+124.6.169.70 1 1 3507 20150424234913
+131.253.36.197 1 1 3552 20150412075844
+177.91.164.10 0 8 35107 
+173.185.46.2 4 12 45201 20150402203225
+81.36.138.40 4 4 12634 20150410132217
+41.141.48.164 1 1 3507 20150426183043
+107.161.153.183 1 1 1812 20150424180547
+2.82.152.14 1 6 37797 20150426161418
+110.78.172.203 1 1 3507 20150428004542
+66.87.124.126 7 21 145830 20150410142411
+46.99.142.4 1 1 3507 20150427061258
+122.3.246.143 1 1 3507 20150428205026
+32.211.149.253 1 1 4320 20150428130637
+77.81.104.168 0 6 11656 
+197.162.58.156 1 1 3507 20150427073457
+122.3.81.26 1 1 3507 20150429014017
+185.58.204.15 1 1 4320 20150404065750
+107.181.190.103 1 1 4320 20150418064630
+70.210.131.192 1 9 39427 20150428204724
+190.232.72.200 1 9 39427 20150405105400
+37.115.33.248 2 2 6306 20150403034329
+89.215.189.48 1 1 3507 20150429061545
+52.5.217.254 1 1 707 20150407164745
+36.80.196.32 1 1 3507 20150427082528
+41.142.185.0 1 1 3507 20150427072506
+208.76.111.246 1 1 1812 20150416100810
+186.216.34.16 1 9 39427 20150425144058
+186.31.62.150 1 1 3507 20150428134440
+197.205.150.99 1 1 3507 20150429060604
+5.9.16.195 1 1 4320 20150416100552
+155.254.245.94 2 2 0 20150408015000
+95.153.203.135 1 1 3507 20150425053351
+213.233.96.35 1 1 3507 20150429035411
+58.254.168.116 5 5 7474 20150427224232
+193.190.120.76 6 6 18951 20150409094011
+89.242.13.12 1 1 3507 20150427042336
+195.214.175.238 1 1 3507 20150427021846
+197.27.89.20 1 1 3507 20150427063244
+2.133.39.184 1 1 3507 20150429052526
+191.253.235.189 5 5 14698 20150410064643
+188.78.17.114 8 8 25252 20150410145533
+61.135.190.221 1 1 4320 20150410031954
+188.25.110.81 1 1 3507 20150428100623
+46.99.52.155 1 1 3507 20150428131044
+217.73.142.3 1 1 3507 20150427131039
+116.125.142.174 1 1 4320 20150409111227
+108.58.224.11 1 1 4320 20150408134339
+179.178.23.85 1 1 3507 20150428021255
+36.72.62.53 1 1 3507 20150427031254
+67.240.100.15 6 21 204404 20150427202343
+89.121.146.65 1 1 3507 20150428102732
+39.45.209.105 1 1 3507 20150427132208
+94.40.19.219 1 1 3507 20150427095526
+213.251.64.34 8 8 25252 20150410013613
+91.150.71.222 1 1 3507 20150425040018
+46.251.72.241 1 1 4320 20150411201528
+86.124.233.76 1 1 3507 20150426123042
+41.227.62.41 1 1 3507 20150428082715
+123.125.68.174 0 1 527 
+202.175.26.151 1 1 3507 20150426215725
+31.223.135.120 1 1 3507 20150427201202
+2.30.16.39 1 9 39427 20150423170655
+187.33.165.164 1 1 3507 20150427014505
+181.64.192.147 1 1 3507 20150426185238
+186.233.107.5 1 1 3507 20150425092859
+52.5.155.42 1 1 4320 20150405082306
+95.141.35.157 2 2 8640 20150420162507
+117.6.11.53 1 1 3507 20150428214259
+186.93.125.142 1 1 3507 20150427155151
+85.164.158.144 1 9 39427 20150426084435
+52.17.92.51 1 1 0 20150418020509
+187.158.30.30 1 1 3507 20150426200050
+61.219.91.207 1 1 3507 20150425055634
+171.233.143.154 1 1 3507 20150427101649
+85.102.88.163 1 1 3507 20150425165512
+122.117.143.213 8 8 25252 20150407053509
+187.60.33.94 2 2 7119 20150424091503
+128.79.227.234 1 1 0 20150417152828
+188.143.232.21 1 1 700 20150420204543
+190.30.56.250 1 1 3507 20150425005644
+41.35.81.151 1 1 3507 20150427133333
+177.42.12.104 4 4 12634 20150411110946
+54.191.85.99 2 2 5020 20150401064510
+36.82.88.46 1 1 3507 20150428195014
+180.183.14.103 1 1 3507 20150427233443
+92.113.63.83 1 1 4320 20150405001321
+69.193.8.110 5 21 259169 20150404142139
+65.55.212.95 3 3 6471 20150415090619
+190.238.179.12 1 1 3507 20150426152248
+113.189.164.209 1 1 3507 20150428034109
+66.192.126.3 16 16 50488 20150411122437
+189.48.43.152 1 1 3507 20150425194824
+64.233.172.142 1 4 37200 20150411070425
+95.5.236.106 1 1 3507 20150427062259
+109.190.185.230 1 1 4320 20150412055629
+94.131.14.10 1 1 2799 20150407051202
+103.14.63.99 1 1 3507 20150428233601
+199.91.135.140 1 1 4320 20150414000859
+70.192.199.78 4 18 140814 20150423175046
+190.230.100.226 1 1 3507 20150427172257
+95.218.76.135 1 1 3507 20150424104238
+52.17.182.48 1 1 4320 20150429145215
+37.229.45.105 2 2 6306 20150411054540
+54.209.60.63 1 1 700 20150422201449
+110.137.232.238 1 1 3507 20150428060539
+64.32.119.20 1 1 3507 20150426110500
+66.87.83.187 4 12 45201 20150403182632
+67.240.53.124 1 9 39427 20150424174424
+189.114.217.223 1 1 3507 20150428125938
+178.33.89.133 1 1 0 20150405153735
+83.3.102.158 1 1 2799 20150409075828
+61.135.190.102 1 1 4320 20150430074546
+203.199.63.220 1 1 3507 20150426172608
+96.89.94.130 1 1 3507 20150428230424
+47.18.92.224 4 18 140814 20150422163839
+73.23.111.211 1 1 4320 20150406124913
+220.181.51.76 1 1 2675 20150426193036
+106.66.108.141 1 1 3507 20150427015630
+217.171.227.103 2 2 6301 20150409065858
+89.255.54.177 6 6 18951 20150409065859
+79.6.80.76 1 9 39427 20150428093010
+80.235.95.195 1 1 3507 20150428085736
+66.249.92.101 0 1 55904 
+194.27.241.93 4 4 12634 20150409011451
+116.125.142.200 1 1 4320 20150408005634
+81.137.199.30 1 1 3507 20150425222242
+134.90.7.169 1 1 3507 20150429044453
+94.50.85.145 1 1 4320 20150419083847
+188.177.20.198 4 4 12618 20150409103559
+113.181.182.237 1 1 3507 20150427163523
+78.188.13.179 1 1 3507 20150425075253
+88.249.95.122 1 1 3507 20150428135738
+197.37.73.90 1 1 3507 20150428071648
+62.199.196.36 4 4 12618 20150409170743
+74.52.245.146 1 1 4320 20150420205642
+36.71.49.155 1 1 3507 20150425225844
+70.199.99.55 1 9 39427 20150428144101
+176.106.120.65 1 1 3507 20150424131505
+123.125.71.18 1 1 4320 20150420225056
+217.76.74.175 1 1 3507 20150428144451
+134.196.123.61 1 1 3507 20150428011148
+189.221.133.95 8 8 25252 20150407224519
+52.6.53.188 1 1 979 20150424190830
+59.89.227.173 1 1 3507 20150425025045
+188.214.37.134 1 1 3507 20150425160426
+100.12.134.74 1 9 39427 20150415152351
+177.13.192.45 1 9 39427 20150424112738
+115.78.122.106 1 1 3507 20150428151057
+27.76.130.1 1 1 3507 20150429030042
+123.125.71.78 1 1 4320 20150416034745
+200.10.52.37 1 9 39427 20150405151523
+64.202.161.46 2 2 8640 20150420144441
+175.160.179.136 1 1 3507 20150429003424
+37.1.222.114 1 1 4320 20150409093815
+173.234.57.225 1 1 4320 20150408231913
+186.22.42.92 1 1 3507 20150427183245
+86.93.151.211 8 8 25252 20150409113801
+213.187.240.136 1 1 3507 20150428040116
+220.181.38.228 0 1 573 
+109.6.202.191 14 14 44203 20150410033125
+61.245.163.85 1 1 3507 20150426134732
+113.174.217.174 1 1 3507 20150427230325
+76.168.183.35 1 1 3507 20150425113159
+162.209.98.69 1 1 4320 20150411064252
+186.209.19.50 7 7 21734 20150411121739
+92.13.248.13 1 9 39427 20150402063859
+222.239.162.7 1 1 4320 20150423001503
+189.133.209.44 4 4 12618 20150411104736
+103.224.153.215 1 1 3507 20150424221836
+113.161.220.106 1 1 3507 20150426071201
+79.182.17.93 1 1 3507 20150429022632
+37.229.45.182 2 2 6306 20150409174211
+46.49.82.48 1 1 3507 20150425135107
+109.101.39.11 1 1 3507 20150429050424
+5.2.130.98 1 1 3507 20150427064326
+50.120.19.207 0 1 22924 
+201.35.234.67 8 8 25252 20150407161117
+54.191.93.12 2 2 5020 20150401003244
+95.211.196.212 2 2 1981 20150403090229
+86.98.45.253 1 1 3507 20150427121322
+149.3.118.71 2 2 7014 20150428175341
+201.173.27.111 4 4 12618 20150409133629
+179.108.220.91 1 1 3507 20150427170522
+184.59.216.60 3 14 219560 20150427173327
+89.212.243.210 1 1 3507 20150424124335
+54.183.250.147 2 2 5020 20150401204452
+189.202.35.204 4 4 12618 20150409120450
+114.79.37.110 1 1 3507 20150427232011
+78.22.90.160 8 8 25268 20150409091113
+218.75.67.46 1 1 4320 20150426211609
+61.135.190.222 2 2 8640 20150429022016
+186.89.91.8 1 1 3507 20150424200901
+60.52.118.40 1 1 3507 20150426063052
+107.77.76.92 4 18 140814 20150429154226
+37.238.141.176 1 1 3507 20150427091505
+61.135.190.101 2 2 8640 20150413031957
+201.3.233.244 1 9 39427 20150416203129
+111.253.229.198 1 1 3507 20150426085108
+77.29.238.24 1 1 3507 20150426092607
+52.24.86.136 1 1 0 20150430192830
+87.48.133.130 8 8 25252 20150409235920
+191.33.180.187 1 9 39427 20150430092242
+193.138.219.233 1 1 4320 20150409024753
+179.236.246.59 6 6 18935 20150409212840
+128.153.98.165 14 42 378564 20150420234629
+46.19.224.60 1 1 3507 20150426154255
+85.102.201.172 1 1 3507 20150427123526
+201.232.5.36 6 6 18951 20150410162905
+183.196.130.141 4 4 8 20150414085200
+110.45.214.207 7 7 16756 20150416232906
+95.7.105.181 1 1 3507 20150427115005
+88.65.245.36 1 9 39427 20150411070340
+88.228.25.106 1 1 3507 20150428092801
+108.176.65.34 1 9 39427 20150406211814
+92.68.109.169 8 8 25252 20150409143651
+124.6.169.174 1 1 3507 20150424112415
+109.175.103.156 1 1 3507 20150426082556
+36.84.71.93 1 1 3507 20150427212650
+211.212.39.231 1 1 4320 20150414020903
+116.107.21.172 1 1 3507 20150424192541
+123.125.71.48 1 1 4320 20150424040116
+110.55.4.7 1 1 3507 20150426055007
+32.213.152.21 1 9 39427 20150404195800
+49.146.182.24 1 1 3507 20150427060229
+88.242.130.221 1 1 3507 20150428160432
+46.151.186.252 1 1 3507 20150429034349
+117.249.254.3 1 1 3507 20150427090525
+93.105.236.138 1 1 3507 20150426033157
+178.222.217.190 1 1 3507 20150426121219
+179.32.23.2 8 8 25252 20150410154855
+185.3.33.251 1 1 3507 20150424211211
+202.47.76.51 1 1 3507 20150425162041
+41.238.191.89 1 1 3507 20150428094714
+186.1.17.6 2 2 6317 20150409190318
+179.25.87.229 0 1 55479 
+95.5.31.54 1 1 3507 20150425174818
+72.46.135.146 1 1 2799 20150417055739
+193.163.235.200 18 18 56837 20150410062016
+152.166.119.2 2 2 7014 20150427113931
+41.143.79.254 1 1 4320 20150408182220
+123.125.68.139 0 1 527 
+79.50.234.254 1 9 39427 20150426155559
+187.78.42.254 1 1 3507 20150428173645
+178.223.8.28 4 10 46372 20150411072442
+171.117.249.146 1 1 3507 20150424190513
+24.105.241.56 5 18 283484 20150419195618
+220.181.51.75 1 1 4320 20150426193035
+58.114.166.31 1 1 3507 20150426095056
+117.6.4.16 1 1 3507 20150428133319
+123.18.198.71 1 1 3507 20150428221724
+128.177.10.216 3 3 10452 20150404222924
+198.38.4.253 4 18 140814 20150406154939
+116.125.142.166 1 1 4320 20150412133714
+109.69.2.201 1 1 3507 20150427080548
+83.13.236.186 4 4 12618 20150411052500
+1.172.246.228 1 1 3507 20150425033740
+189.82.90.26 8 8 25252 20150410204351
+37.236.136.115 1 1 3507 20150426073634
+106.105.158.130 4 4 12634 20150407090032
+94.131.14.13 2 2 8640 20150410011427
+189.55.51.91 1 1 3507 20150425172940
+69.164.111.198 1 1 4320 20150415071013
+121.54.54.56 1 1 3507 20150426014927
+91.187.109.246 1 1 3507 20150425090452
+69.171.227.112 4 4 17280 20150430081857
+5.9.9.4 1 1 4320 20150403171011
+189.236.52.223 1 9 39427 20150408185147
+216.227.61.215 2 2 8640 20150412141642
+101.226.65.106 1 1 4320 20150410061636
+46.118.119.63 15 15 34329 20150424042307
+117.223.72.22 1 1 4320 20150413015856
+52.5.74.54 1 1 700 20150406202242
+123.125.68.175 0 1 527 
+152.252.122.153 1 1 4320 20150407204256
+119.81.187.47 1 1 4320 20150401054100
+103.43.83.167 1 1 3507 20150426112018
+41.226.97.192 1 1 3507 20150426144400
+23.95.43.111 1 1 4320 20150412194329
+120.29.65.78 1 1 3507 20150425203156
+31.220.42.202 2 2 8640 20150414220335
+90.47.219.192 6 6 18951 20150409154815
+189.68.50.81 8 8 25252 20150407013331
+54.149.107.194 1 1 4320 20150404093857
+54.183.250.158 2 2 5020 20150401025408
+183.82.103.121 1 1 3507 20150429042522
+65.55.210.67 0 9 41621 
+61.135.190.223 2 2 8640 20150408035501
+114.79.32.140 1 1 3507 20150426000839
+14.164.105.167 1 1 3507 20150428061456
+116.125.142.195 1 1 4320 20150402053407
+109.173.98.23 1 1 4320 20150423013610
+195.25.164.29 4 4 12634 20150409120020
+175.140.66.202 1 1 3507 20150428105715
+69.193.30.2 1 9 39427 20150420114642
+95.24.61.205 1 1 3507 20150427070502
+188.163.89.100 2 2 6306 20150408102032
+124.6.181.81 1 1 3507 20150425211306
+177.8.127.4 1 9 39427 20150412153316
+186.249.77.163 1 1 3507 20150427100517
+179.32.221.221 1 1 3507 20150424184426
+213.233.96.32 1 1 3507 20150427150045
+213.10.18.67 1 1 3507 20150427110820
+88.233.34.183 1 1 3507 20150427030232
+113.186.57.73 1 1 3507 20150424115620
+24.107.239.190 2 2 8640 20150419184927
+198.252.44.6 17 17 73440 20150430001121
+155.254.251.250 1 1 4320 20150408015000
+142.54.160.106 4 4 6872 20150407230247
+208.167.254.223 1 1 4320 20150423141203
+182.72.86.106 1 1 3507 20150428042300
+83.19.73.170 4 4 12634 20150410222444
+113.162.94.245 1 1 3507 20150426004349
+92.99.84.213 1 1 3507 20150427160717
+52.4.153.145 1 1 768 20150407164745
+200.210.18.210 4 4 12634 20150407032418
+116.125.142.176 1 1 4320 20150428064227
+37.115.187.54 10 10 22886 20150421084646
+92.81.124.159 1 1 3507 20150428050219
+212.78.209.136 8 8 25252 20150409072415
+66.87.125.61 4 12 41577 20150427175224
+85.56.68.30 8 8 25252 20150410105257
+36.73.137.253 1 9 39427 20150425220235
+188.163.89.210 2 2 6306 20150412214701
+111.172.100.240 8 8 13744 20150408215737
+86.132.241.190 4 4 12618 20150407114658
+65.55.210.147 0 9 98001 
+219.93.43.34 1 1 3507 20150427032247
+131.253.26.223 2 2 2919 20150412075844
+213.17.204.122 8 8 25252 20150410021148
+189.111.218.209 0 8 35107 
+189.217.81.243 4 4 12618 20150410090356
+27.130.98.75 1 1 3507 20150424110247
+92.85.54.149 1 1 3507 20150424144747
+67.248.125.88 1 9 39427 20150410155753
+67.158.178.243 2 2 8640 20150417215048
+122.160.175.4 1 1 3507 20150428120241
+217.73.208.27 1 1 4320 20150401014632
+187.189.169.14 6 6 18951 20150406235748
+180.251.66.44 1 1 3507 20150428052350
+176.103.48.34 2 2 8640 20150429045929
+190.204.1.154 1 1 3507 20150428185056
+99.64.171.38 4 12 45201 20150426182512
+82.137.12.68 1 1 3507 20150427195209
+85.219.116.125 6 6 18951 20150409174015
+64.130.119.22 0 1 22924 
+69.58.178.59 11 11 23826 20150402162055
+188.244.36.217 1 1 4320 20150416111021
+58.186.158.36 1 1 3507 20150428045222
+67.248.8.135 8 25 324506 20150407124315
+68.204.195.23 3 9 101387 20150412185853
+190.30.88.189 1 1 3507 20150428152332
+177.155.252.1 8 19 145548 20150424130637
+180.191.109.5 1 1 3507 20150429040359
+123.2.182.252 1 1 4320 20150412184512
+41.37.212.156 1 1 3507 20150427074716
+91.187.117.98 1 1 3507 20150426202525
+216.239.188.34 1 9 39427 20150407031951
+211.212.39.211 1 1 4320 20150422105819
+59.97.95.150 1 1 3507 20150429045440
+187.21.103.217 4 4 12634 20150407142212
+197.37.4.115 1 1 3507 20150428114003
+180.73.79.82 1 1 3507 20150428072708
+188.202.214.26 12 12 37886 20150409162313
+178.158.233.124 1 1 3507 20150428183001
+27.130.69.29 1 1 3507 20150427141025
+61.135.190.224 2 2 8640 20150404030446
+220.181.51.108 1 1 2675 20150426193039
+83.78.98.69 7 14 109435 20150415160853
+189.157.26.6 4 4 12634 20150408014304
+118.68.125.102 1 1 3507 20150428224905
+113.182.241.193 1 1 3507 20150428020124
+203.177.242.10 1 1 3507 20150427050203
+152.166.119.1 1 1 3507 20150427203309
+173.245.202.101 2 2 1981 20150410190902
+5.102.76.32 8 8 25252 20150411103200
+64.233.172.150 2 2 4615 20150411070425
+109.245.154.109 1 1 3507 20150426061030
+173.180.52.94 7 22 291686 20150420134743
+125.60.156.207 1 1 3507 20150427011950
+114.32.198.46 4 4 12618 20150407032617
+109.100.228.173 1 1 3507 20150428031903
+191.255.232.93 1 9 39427 20150401005024
+73.15.56.210 0 1 55479 
+197.133.127.244 3 9 101387 20150424120542
+182.191.28.103 1 1 3507 20150424202946
+118.174.75.74 1 1 3507 20150427022932
+119.42.116.81 1 1 3507 20150428080800
+149.255.82.248 1 1 3507 20150426211106
+61.90.92.102 1 1 3507 20150427024154
+83.29.205.134 1 1 3507 20150426090248
+46.229.170.197 2 2 8640 20150427171357
+45.218.225.91 1 1 3507 20150428015009
+186.86.78.123 8 8 25252 20150410135657
+52.4.74.108 1 1 4320 20150401212857
+110.45.214.208 1 1 4320 20150426232403
+14.164.131.216 1 1 3507 20150425115632
+113.184.61.98 1 1 3507 20150427105640
+36.84.90.112 1 1 3507 20150427013143
+41.46.213.229 1 1 3507 20150428022358
+187.58.54.132 1 7 37741 20150410130321
+78.180.10.241 1 1 3507 20150424122748
+188.53.228.10 1 1 3507 20150425223756
+123.125.71.12 1 1 4320 20150406214542
+77.255.116.104 12 12 37886 20150411032159
+88.248.134.218 1 1 3507 20150428193012
+64.202.161.41 2 2 8640 20150420125517
+144.76.64.115 3 3 12960 20150429161608
+79.113.139.20 1 1 3507 20150427135833
+5.39.94.63 2 2 8640 20150424115836
+103.246.39.212 1 1 4320 20150426134734
+95.43.200.75 1 1 3507 20150429063540
+180.180.173.193 1 1 3507 20150428024727
+42.118.46.227 1 1 3507 20150427234849
+46.43.91.133 1 1 3507 20150426235724
+89.225.255.108 8 8 25252 20150411042018
+198.0.61.97 1 1 4320 20150411144303
+212.253.113.80 1 1 3507 20150428111913
+118.71.208.21 1 1 3507 20150424224108
+134.19.234.74 1 1 3507 20150427004210
+84.0.195.49 2 2 6301 20150410050729
+50.74.206.226 14 14 44203 20150409203159
+130.211.103.14 2 2 8640 20150430044106
+185.13.251.151 1 1 3507 20150426023415
+117.6.3.240 1 1 3507 20150425150301
+113.176.64.22 1 1 3507 20150427065456
+72.225.194.163 1 9 39427 20150405065951
+111.255.68.74 1 1 3507 20150428093731
+177.103.202.214 1 1 3507 20150427152534
+5.141.178.20 1 1 4320 20150415220555
+183.89.143.170 1 1 3507 20150428053336
+178.18.141.110 1 1 4320 20150415103522
+184.161.224.137 1 9 39427 20150418112721
+82.146.43.225 16 16 30013 20150408015005
+211.244.83.215 3 3 12960 20150427235230
+175.42.91.134 1 1 768 20150408000231
+62.131.33.41 8 8 25252 20150409100741
+54.191.84.227 2 2 5020 20150402020913
+95.130.13.153 5 5 7474 20150403064604
+5.0.220.35 1 1 3507 20150427181424
+195.214.190.6 1 1 3507 20150425180703
+66.150.177.29 1 1 4320 20150411130419
+66.87.114.211 1 9 39427 20150424144729
+112.198.118.194 1 1 3507 20150428104719
+123.26.114.56 1 1 3507 20150425044602
+188.36.143.116 4 4 12634 20150410090201
+199.30.24.99 0 8 35107 
+83.144.108.94 2 2 6301 20150410035346
+37.233.27.155 1 1 707 20150414033306
+69.35.200.51 4 18 140814 20150422080742
+193.226.223.253 4 4 12634 20150407114611
+52.4.22.75 1 1 4320 20150419123322
+100.37.97.225 0 8 35107 
+178.48.243.95 2 2 6301 20150409154717
+183.83.111.241 1 1 3507 20150428043251
+203.215.120.105 1 9 39427 20150421121323
+177.179.197.32 1 1 3507 20150427125917
+177.20.252.242 1 1 3507 20150426224603
+187.60.41.42 1 1 3507 20150427085540
+104.59.250.52 0 2 110958 
+125.165.125.198 1 1 4320 20150403043002
+46.166.165.95 1 1 3507 20150427020742
+209.64.152.62 8 23 148862 20150420093237
+117.199.193.16 1 1 3507 20150424133047
+89.138.220.111 1 9 39427 20150422115324
+186.92.115.96 1 1 3507 20150428210828
+95.15.232.227 1 1 3507 20150428070652
+67.240.58.153 1 9 39427 20150407205821
+85.113.55.152 1 1 4320 20150430180535
+61.224.203.166 1 1 3507 20150425190646
+181.112.147.106 1 1 3507 20150424194800
+187.192.18.17 1 1 3507 20150425083914
+39.228.179.2 1 1 3507 20150428000311
+70.20.46.224 3 14 219560 20150425022520
+95.104.43.145 1 1 3507 20150425022807
+123.125.68.163 0 1 7208 
+69.88.32.6 4 12 45201 20150404004759
+177.13.35.13 1 9 39427 20150412081432
+180.191.92.2 1 1 3507 20150429023909
+177.188.57.154 1 9 39427 20150416095712
+72.79.242.169 1 9 39427 20150402101239
+178.149.240.184 1 1 3507 20150429000504
+181.14.242.82 6 6 18951 20150408055247
+186.167.243.205 1 1 3507 20150428172033
+113.23.46.125 1 1 3507 20150427214328
+96.227.124.37 1 1 4320 20150418171600
+39.33.107.154 1 1 3507 20150425235131
+82.80.249.167 16 16 29186 20150413095424
+24.33.77.106 6 18 225668 20150429155239
+95.187.154.7 1 1 3507 20150426030415
+123.17.70.166 1 1 3507 20150426080150
+49.151.74.213 1 1 3507 20150427223249
+195.215.234.1 12 12 37886 20150411062306
+41.37.104.60 1 1 3507 20150427041239
+91.98.237.28 1 1 3507 20150429015154
+95.241.177.53 1 1 4320 20150417115158
+117.211.138.253 1 1 3507 20150425163715
+93.78.16.14 1 1 4320 20150417193237
+52.6.209.38 1 1 700 20150424190832
+188.228.112.200 6 6 18951 20150410023853
+190.148.64.43 1 1 3507 20150424155127
+176.10.104.227 5 5 7474 20150416065753
+179.53.16.61 1 1 3507 20150425143449
+42.61.210.201 1 1 3507 20150429010054
+179.8.176.95 2 2 6317 20150409011925
+91.139.140.35 1 1 3507 20150425014314
+178.223.12.148 1 1 3507 20150428115022
+185.86.143.153 1 1 3507 20150425133804
+119.94.173.172 1 1 3507 20150427044308
+83.16.190.209 8 8 25252 20150410180019
+52.5.120.134 1 1 4320 20150406002433
+122.173.162.183 1 1 3507 20150425064223
+180.253.16.12 1 1 3507 20150427052234
+194.51.144.112 8 8 25252 20150410112846
+84.82.176.12 1 1 3507 20150428112919
+117.3.56.137 1 1 3507 20150427051304
+190.73.47.30 1 1 3507 20150426180734
+190.181.38.91 1 1 3507 20150425012044
+217.129.248.159 1 9 39427 20150416024714
+79.113.177.37 1 1 3507 20150426041703
+175.141.135.79 1 1 3507 20150428132158
+181.192.133.78 8 8 25252 20150410233619
+95.185.94.31 1 1 3507 20150426140543
+113.181.224.162 1 1 3507 20150426105119
+131.253.24.135 1 1 4320 20150427022316
+180.243.24.13 2 2 7119 20150424094311
+123.27.88.78 1 1 3507 20150428191022
+52.6.184.121 1 1 707 20150425094216
+195.174.90.19 1 1 3507 20150428145819
+95.5.126.24 1 1 3507 20150428095642
+117.217.90.200 1 1 3507 20150427083635
+187.72.239.242 1 1 3507 20150426160319
+116.118.1.47 1 1 3507 20150428110846
+120.192.30.108 1 1 3507 20150427035333
+41.131.209.137 1 1 3507 20150427112905
+105.155.79.103 1 1 3507 20150427054152
+149.71.154.187 1 9 39427 20150422052659
+117.169.1.116 1 1 4320 20150418073039
+109.162.42.237 2 2 6306 20150406170228
+180.153.163.206 1 1 4320 20150406061602
+208.76.111.158 2 2 1981 20150414125909
+41.249.232.35 1 1 3507 20150425061947
+194.206.169.156 8 8 25252 20150411103307
+118.69.69.226 1 1 3507 20150429001908
+71.187.219.210 17 17 30998 20150404120342
+59.94.1.22 1 1 3507 20150428035115
+27.20.123.191 1 1 4320 20150403213028
+202.65.144.206 1 9 39427 20150411232645
+201.248.105.190 1 1 3507 20150425182804
+123.125.68.141 0 1 439 
+71.50.205.29 0 1 22924 
+220.181.51.104 2 2 5041 20150426193038
+203.214.72.170 1 9 39427 20150407183752
+54.183.250.84 2 2 5020 20150401225928
+211.244.83.232 1 1 4320 20150411171517
+176.8.22.4 2 2 6306 20150414041032
+89.146.174.182 1 1 3507 20150426170524
+95.76.101.197 1 1 3507 20150429041354
+117.193.101.47 1 1 3507 20150427092646
+220.181.51.79 1 1 4320 20150426193035
+124.6.181.194 1 1 3507 20150427034425
+61.135.190.104 1 1 4320 20150401005552
+203.192.207.168 1 9 39427 20150416235133
+41.36.67.128 1 1 3507 20150428065641
+179.182.156.206 8 8 25252 20150407073822
+105.104.121.14 1 1 3507 20150425051016
+86.123.30.127 1 1 3507 20150425104133
+62.210.75.243 2 2 8640 20150420203322
+69.171.227.114 1 1 4320 20150402161049
+80.162.121.61 4 4 12618 20150410193748
+213.233.104.5 1 1 3507 20150428122449
+115.132.50.46 1 1 3507 20150429032143
+52.5.188.231 1 1 979 20150406202242
+188.120.249.52 1 7 15976 20150424114110
+8.28.16.254 1 1 4320 20150414000858
+74.229.119.234 0 8 35107 
+77.213.100.41 10 10 31585 20150411021202
+200.35.48.121 1 1 3507 20150424182401
+151.46.196.93 1 1 3507 20150426013227
+50.153.133.146 1 9 39427 20150428135349
+211.212.39.232 1 1 4320 20150410232757
+78.174.48.235 1 1 3507 20150426191518
+202.150.166.252 1 1 3507 20150429020352
+173.198.4.108 1 1 4320 20150410141243
+69.30.150.22 1 1 3507 20150425081559
+27.77.15.46 1 1 3507 20150425101717
+83.101.48.150 2 2 6301 20150409094323
+82.155.199.195 1 9 39427 20150401120935
+91.183.113.166 4 4 12618 20150409091319
+72.201.251.207 1 9 39427 20150417221308
+103.14.61.86 1 1 3507 20150424160712
+37.115.5.27 2 2 6306 20150407161602
+113.174.236.213 1 1 3507 20150428073651
+177.192.193.49 4 4 12634 20150410114837
+42.113.152.65 1 1 3507 20150425223512
+54.183.247.25 2 2 5020 20150401174749
+27.254.84.81 1 1 3507 20150427175650
+61.7.178.26 1 1 3507 20150426031805
+46.107.69.30 8 8 25252 20150410080646
+94.59.228.158 1 1 3507 20150426132849
+75.145.122.237 1 9 39427 20150429100312
+78.189.214.133 1 1 3507 20150427143421
+190.79.38.24 1 1 3507 20150424113428
+186.120.170.94 1 1 3507 20150424140338
+82.91.78.176 1 1 3507 20150426034620
+109.190.197.132 4 4 12618 20150411021340
+110.45.214.146 1 1 4320 20150419225602
+24.12.0.98 4 18 140814 20150417104351
+112.206.113.230 1 1 3507 20150426103910
+180.241.191.38 1 1 3507 20150426130751
+110.45.214.206 1 1 4320 20150425125426
+185.27.60.93 4 4 12634 20150409103455
+199.30.24.125 0 4 175936 
+42.113.17.54 1 1 3507 20150429025010
+54.187.199.201 1 1 700 20150401202243
+195.228.14.239 8 8 25252 20150410071434
+196.46.238.88 1 1 3507 20150428033057
+175.141.157.19 1 1 3507 20150427224820
+113.172.84.83 1 1 3507 20150428091651
+113.185.15.128 1 1 3507 20150429021520
+91.66.32.151 1 1 3507 20150426043507
+81.65.177.63 1 1 4320 20150425083257
+154.122.79.89 1 1 3507 20150425031445
+220.181.51.107 1 1 979 20150426193037
+176.119.109.177 16 16 51233 20150419124537
+47.18.117.209 1 1 3507 20150426051444
+181.64.27.21 1 1 3507 20150426174648
+88.234.251.0 1 1 3507 20150425131243
+89.28.27.142 1 1 3507 20150429031118
+89.205.40.25 0 8 35107 
+186.227.186.10 1 9 39427 20150406155157
+86.67.132.202 4 4 12634 20150409074917
+83.15.40.29 6 6 18951 20150410073847
+212.242.158.222 4 4 12618 20150409151309
+138.128.2.235 1 1 4320 20150430121511
+213.238.10.35 1 1 3507 20150428003213
+186.93.14.173 1 1 3507 20150428153622
+198.50.153.77 1 1 1812 20150422164431
+190.239.126.243 1 1 3507 20150424143227
+121.97.35.3 1 1 3507 20150426091434
+103.42.192.78 1 1 3507 20150427120227
+61.3.10.236 1 1 3507 20150429004805
+70.209.130.194 1 9 39427 20150427175120
+119.94.45.246 1 1 3507 20150425001139
+220.181.51.102 1 1 1489 20150426193039
+54.197.83.108 1 1 4320 20150423143702
+180.190.12.149 1 1 3507 20150428012416
+123.125.68.178 0 1 527 
+120.56.166.137 1 1 3507 20150428041121
+5.156.58.45 1 1 3507 20150428055325
+218.65.5.216 1 1 3507 20150427053203
+50.78.61.41 11 32 335591 20150402135348
+188.143.232.62 1 1 979 20150418134342
+95.159.93.180 1 1 3507 20150428083830
+60.26.106.76 8 8 25252 20150409130351
+37.1.222.90 1 1 2799 20150427232050
+198.11.180.10 1 1 1053 20150404185548
+108.30.39.134 4 18 140814 20150427135155
+52.6.14.81 1 1 768 20150425094216
+194.167.111.61 2 2 5598 20150410150854
+188.48.65.42 1 1 3507 20150425140517
+220.181.38.186 0 1 573 
+216.185.38.218 1 1 3507 20150424170515
+195.29.53.122 1 9 39427 20150424022106
+177.241.70.68 4 4 12618 20150408015040
+36.71.199.71 1 1 3507 20150426102556
+125.96.160.132 3 35 153388 20150424212151
+105.154.92.109 1 1 3507 20150426162347
+123.125.71.70 1 1 4320 20150425090747
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20150401 66 116 400898 22
+20150402 118 172 632377 16
+20150403 57 104 490842 25
+20150404 58 111 722811 24
+20150405 20 55 197155 12
+20150406 31 61 287011 17
+20150407 133 189 934158 30
+20150408 170 194 621485 23
+20150409 240 256 824581 55
+20150410 324 354 1212687 65
+20150411 145 196 711488 38
+20150412 44 74 336944 20
+20150413 37 61 321003 11
+20150414 23 30 75718 16
+20150415 56 97 627142 12
+20150416 31 82 541911 16
+20150417 13 37 265458 9
+20150418 24 33 135055 11
+20150419 30 51 408704 12
+20150420 46 114 966314 16
+20150421 10 28 214215 6
+20150422 35 80 412434 11
+20150423 17 48 279955 10
+20150424 83 182 891866 65
+20150425 79 115 637872 72
+20150426 107 155 652081 90
+20150427 135 199 1082623 118
+20150428 108 141 569832 106
+20150429 77 132 730678 54
+20150430 21 29 107941 17
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 3
+5mn-15mn 7
+15mn-30mn 4
+30s-2mn 70
+2mn-5mn 19
+0s-30s 891
+30mn-1h 5
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 29
+/wp-login.php 1456 4713711 621 602
+/ 347 1468800 308 281
+/MenuBar.html 65 124160 2 6
+/info.htm 62 43400 13 16
+//xmlrpc.php 62 30194 2 1
+/xmlrpc.php 43 20496 1 2
+/recipes.htm 39 29952 14 7
+/history.htm 36 35244 11 5
+/InfoFrame.html 34 80784 0 17
+/wp-admin/admin-ajax.php 32 64 1 1
+/family/FamilyFrame.htm 1 5378 0 1
+/family/index.htm 1 701 1 0
+/RecipeText.html 22 58850 2 4
+//wp-admin/admin-ajax.php 9 18 0 0
+// 6 25920 0 3
+/Muffins.html 22 32758 3 10
+/contactus.html 12 21744 6 4
+//wp-login.php 3 8397 3 0
+/BerryLinksFrame.html 11 30270 0 5
+/FarmMap.htm 5 3620 0 1
+/wp-includes/wlwmanifest.xml 1 1053 1 1
+/Pie.html 3 4248 0 0
+/berrylinks.htm 31 21917 7 17
+/HistoryFrame.html 19 67488 2 7
+/Sauce.html 3 4206 0 0
+/Cornbread.html 3 4527 0 0
+/formbuilder/web/forms/thanks.htm 5 845 0 4
+//wp-cron.php 2 0 1 1
+/Cake.html 3 4806 0 3
+END_SIDER

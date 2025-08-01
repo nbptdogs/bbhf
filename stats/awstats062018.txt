@@ -1,0 +1,1841 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201806 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2550                
+POS_VISITOR 57275               
+POS_DAY 76717               
+POS_DOMAIN 3415                
+POS_LOGIN 3648                
+POS_ROBOT 3803                
+POS_WORMS 4511                
+POS_EMAILSENDER 4642                
+POS_EMAILRECEIVER 4785                
+POS_SESSION 77563               
+POS_SIDER 77773               
+POS_FILETYPES 4920                
+POS_OS 5108                
+POS_BROWSER 5295                
+POS_SCREENSIZE 5930                
+POS_UNKNOWNREFERER 6004                
+POS_UNKNOWNREFERERBROWSER 19152               
+POS_ORIGIN 19722               
+POS_SEREFERRALS 19871               
+POS_PAGEREFS 20051               
+POS_SEARCHWORDS 48617               
+POS_KEYWORDS 49742               
+POS_MISC 2214                
+POS_ERRORS 50779               
+POS_CLUSTER 3504                
+POS_SIDER_404 50968               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20180701001537 8542 1689501 28827073202
+FirstTime 20180601002056
+LastTime 20180630233712
+LastUpdate 20180701020813 8542 8303 238 0 0
+TotalVisits 1312                
+TotalUnique 395                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 574                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 89 169 609838 86 88 123597
+1 65 102 488549 75 79 143441
+2 24 57 232858 94 100 230039
+3 15 16 50674 85 93 322423
+4 59 71 441895 94 114 287020
+5 59 118 288343 142 155 346908
+6 19 22 64454 61 65 166557
+7 54 108 465611 126 137 248014
+8 98 193 1840587 477 493 710851
+9 134 218 1133186 235 250 344275
+10 56 156 743832 89 102 136323
+11 197 302 871812 91 101 186068
+12 69 152 456775 79 102 216104
+13 51 120 530655 88 108 169328
+14 256 328 537736 89 99 166381
+15 439 532 1193298 92 105 223287
+16 302 407 1906910 64 80 168385
+17 93 167 739598 93 115 180816
+18 334 433 29349878 70 84 171925
+19 213 286 631936 137 151 160823
+20 175 270 914424 85 97 126837
+21 448 572 1950287 62 74 199404
+22 87 185 991392 73 79 251753
+23 87 144 558885 72 83 184651
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 3423 5128 46993413
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 16
+spider 503 829964 20180630085431 0
+bot[+:,\.\;\/\\-] 328 1229654 20180630161314 0
+googlebot 284 1056665 20180630174643 0
+java 135 331664 20180628212248 0
+yandex 101 424612 20180630152151 0
+crawl 37 91192 20180627184335 0
+no_user_agent 27 149528 20180630174806 0
+wordpress 25 0 20180628082708 0
+baiduspider 20 109934 20180628131112 0
+robot 19 151805 20180620081808 0
+ia_archiver 1 4320 20180630075558 0
+mail\.ru 9 18552 20180627145355 0
+[+:,\.\;\/\\-]bot 3 31564 20180627171446 0
+gigabot 9 4320 20180605043449 0
+python 13 23773 20180629051551 0
+nutch 6 11794 20180628063318 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+php 1387 32848879 0 0
+html 1779 3725818 0 0
+xml 10 10530 0 0
+jpg 533 9432700 0 0
+htm 246 181189 0 0
+Unknown 1 12996 0 0
+gif 1172 781301 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 13
+winxp 10
+winlong 115
+unix 10
+win2000 1
+winnt 1960
+linuxubuntu 1
+winvista 40
+linux 187
+macosx 1362
+win2003 111
+bsdopenbsd 1
+Unknown 614
+win2008 716
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 45
+firefox57.0 7
+msie6.0 2
+chrome 2127
+msie4.00 122
+firefox52.0 22
+firefox54.0 3
+curl 8
+firefox34.0 3
+firefox24.0 3
+msie6.00 141
+msie8.0 8
+firefox43.0 25
+msie7.0 10
+firefox59.0 2
+firefox40.1 2
+netscape5.8 2
+wget 2
+msie9.0 89
+Unknown 127
+netscape 11
+firefox32.0 2
+firefox50.0 4
+msie3.00 111
+firefox48.0 256
+firefox53.0 16
+firefox42.0 1
+opera 2
+firefox3.0 1
+firefox55.0 2
+firefox52.7.3 1
+firefox29.0 5
+firefox58.0 1
+msie5.00 111
+msie2.00 111
+firefox61.0 1
+firefox33.0 2
+firefox39.0 1
+mozilla 472
+msie7.00 133
+msie10.0 2
+firefox60.0 135
+firefox51.0 3
+firefox36.0 2
+firefox3.1 1
+safari 1036
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 207
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2006) 20180617173156
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2009) 20180627223114
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2002) 20180613204907
+WhatsApp/0.2.9229_N 20180625111813
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2009) 20180630213836
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2006) 20180602231339
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2007) 20180624001918
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2006) 20180619233502
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2006) 20180626003316
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2002) 20180623114900
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2007) 20180628204751
+curl/7.53.1 20180613010051
+com.google.GoogleMobile/51.0.0_iPhone/11.3.1_hw/iPhone9_4 20180609231430
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t12ca;__http://researchscan.comsys.rwth-aachen.de) 20180630014054
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2006) 20180626004158
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2004) 20180624093214
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2002) 20180624093214
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2007) 20180622201533
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2009) 20180624091237
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2009) 20180618194456
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2007) 20180608232249
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2007) 20180611003040
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2006) 20180619235134
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2002) 20180627214129
+\ 20180630202759
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2004) 20180625000115
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2009) 20180621200634
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2004) 20180628194657
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2007) 20180613212041
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2009) 20180624001916
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2006) 20180622200339
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2002) 20180626022023
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2007) 20180611203310
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2004) 20180624091710
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2004) 20180630214055
+Mozilla/5.8 20180610061647
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2002) 20180626193259
+M 20180611053348
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2006) 20180610190343
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2009) 20180625213520
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2007) 20180607201130
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2007) 20180607012026
+Rayk_Anders_was_here_\xc2\xaf\\_(\xe3\x83\x84)_/\xc2\xaf 20180601032426
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2006) 20180614200531
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2006) 20180625172958
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2009) 20180623183030
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2004) 20180613200024
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2004) 20180623194004
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2009) 20180616183344
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2004) 20180627202913
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2004) 20180625213137
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2006) 20180603085758
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2004) 20180630214055
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2006) 20180628234828
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2009) 20180619094333
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2009) 20180627213619
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2009) 20180627202914
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2004) 20180623113533
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2009) 20180620002656
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2006) 20180623182759
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2002) 20180624204943
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2004) 20180619201516
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2002) 20180626204039
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2006) 20180628233254
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2007) 20180612191225
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2006) 20180604203022
+The_Knowledge_AI 20180630181023
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2002) 20180627220755
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2006) 20180626000727
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2004) 20180614020705
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2004) 20180624204445
+Mediametric 20180626174454
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2002) 20180618114823
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2004) 20180606234259
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2006) 20180609232725
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2004) 20180627220755
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2006) 20180621193203
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2002) 20180625000607
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2006) 20180626204038
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2007) 20180626193540
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2009) 20180630213237
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2002) 20180630220241
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2009) 20180623113315
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2009) 20180604000257
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2002) 20180610190201
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2007) 20180618235354
+com.google.GoogleMobile/51.0.0_iPad/11.4_hw/iPad4_1 20180620163523
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2007) 20180624231820
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2004) 20180628192908
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2009) 20180616201951
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2007) 20180620173014
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2009) 20180624091208
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2002) 20180622204536
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2006) 20180626204038
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2002) 20180627214207
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2009) 20180622201532
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2007) 20180618234702
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2002) 20180627214810
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2007) 20180604202832
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2007) 20180624091739
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2004) 20180617214555
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2002) 20180613212040
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2004) 20180610204008
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2009) 20180619094334
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2006) 20180610012322
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2007) 20180628192908
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2006) 20180617154718
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2009) 20180619092505
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2006) 20180623113638
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2002) 20180627011613
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2006) 20180620231926
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2002) 20180608232249
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2007) 20180626205053
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2009) 20180620002655
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2006) 20180618114820
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2009) 20180622201533
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2002) 20180630220241
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2004) 20180630202814
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2002) 20180623194534
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2004) 20180616201951
+Mozilla/5.0_(compatible;_Dataprovider.com;) 20180622074125
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2009) 20180618113441
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2009) 20180603091653
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2004) 20180627213620
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2002) 20180623200600
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2006) 20180621182223
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2009) 20180627004926
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2002) 20180622190025
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2004) 20180621200633
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2004) 20180626013124
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2004) 20180623002248
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2006) 20180621193622
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2007) 20180601002056
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2007) 20180609193809
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2002) 20180620191602
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2006) 20180601223106
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2002) 20180628212453
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2007) 20180608234051
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2006) 20180626193424
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t13rl;__http://researchscan.comsys.rwth-aachen.de) 20180628140536
+curl/7.55.1 20180624215115
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2002) 20180623234946
+com.google.GoogleMobile/51.0.0_iPhone/11.0.2_hw/iPhone9_3 20180625210233
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2006) 20180624204444
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2006) 20180603010416
+mozilla 20180628051120
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2007) 20180618193700
+Mozilla/5.0_(compatible;_ips-agent) 20180609143027
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2007) 20180617170142
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2004) 20180623183030
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2007) 20180629010632
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2006) 20180609234244
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2002) 20180619092115
+Mozilla/4.0_(compatible;) 20180602190436
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2007) 20180623183032
+Mozilla/5.0_(compatible;_Prlog/1.0;__http://prlog.ru/) 20180614122101
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2002) 20180621200634
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2007) 20180618182852
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2007) 20180618113402
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2004) 20180628212453
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2004) 20180623012137
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2007) 20180623113502
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2009) 20180629010630
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2007) 20180618113447
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2007) 20180624210908
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2009) 20180618193506
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2009) 20180620231926
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2002) 20180611203542
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2006) 20180628205952
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2004) 20180611192140
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2009) 20180630213237
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2004) 20180625201934
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2009) 20180628014800
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2004) 20180630214207
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2006) 20180627004925
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2006) 20180626211507
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2009) 20180620215846
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2006) 20180619001217
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2004) 20180608112420
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2009) 20180601193916
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2002) 20180627220809
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2007) 20180622204536
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2006) 20180624001917
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2007) 20180626205050
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2004) 20180628210015
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2004) 20180606193309
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2007) 20180612171404
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2007) 20180627011613
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2009) 20180609193808
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2007) 20180614200500
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2002) 20180613205803
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2002) 20180603091706
+Mozilla/5.0_zgrab/0.x_(compatible;_Researchscan/t12sns;__http://researchscan.comsys.rwth-aachen.de) 20180630014412
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2007) 20180628021158
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2004) 20180610201947
+com.google.GoogleMobile/50.2.0_iPhone/11.3.1_hw/iPhone10_4 20180603013543
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2004) 20180614235301
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2004) 20180621200634
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2006) 20180611191648
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2006) 20180611003046
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2009) 20180629012747
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2002) 20180614182821
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2009) 20180603085919
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2002) 20180627220755
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2002) 20180611005339
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2007) 20180608212934
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2009) 20180619094333
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 10
+com.google.GoogleMobile/51.0.0_iPhone/11.0.2_hw/iPhone9_3 20180625210233
+com.google.GoogleMobile/50.2.0_iPhone/11.3.1_hw/iPhone10_4 20180603013543
+\ 20180630202759
+WhatsApp/0.2.9229_N 20180625111813
+com.google.GoogleMobile/51.0.0_iPhone/11.3.1_hw/iPhone9_4 20180609231430
+com.google.GoogleMobile/51.0.0_iPad/11.4_hw/iPad4_1 20180620163523
+Mediametric 20180626174454
+M 20180611053348
+Rayk_Anders_was_here_\xc2\xaf\\_(\xe3\x83\x84)_/\xc2\xaf 20180601032426
+The_Knowledge_AI 20180630181023
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 1585 1942
+From1 9 9
+From2 202 216
+From3 758 758
+From4 869 2203
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+google 192 206
+baidu 7 7
+yandex 3 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 521
+https://xn----8sbbjimdeyfsi.xn--p1ai 10 10
+http://housedesigning.ru 10 10
+http://ru-lk-rt.ru 9 9
+https://www.translationcorporation.kiev.ua 9 9
+http://kabinet-sbis.ru 8 8
+http://kabinet-rostelekom.ru 8 8
+http://kabinet-my-beeline.ru 8 8
+http://lk-gosuslugi.ru 8 8
+http://kabinet-mosenergosbyt.ru 8 8
+http://kabinet-login-mts.ru 8 8
+https://xn----7sbabm1ahc4b2aqff.su/category/%D0%B8%D0%BC%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D1%80%D1%83%D1%81%D0%B0/ 3 3
+https://1pogarazham.ru/fundament/vidi/16-fundament-iz-blokov-pod-garazh 1 1
+https://cheftea.ru/products/kofe-plaza-del-castillo-torrefacto-250g 1 1
+http://www.anikolsky.com/otzyvy/ 1 1
+http://cosmediqueresults.com/about-cosmedique/ 1 1
+https://xn----7sbbpe3afguye.xn--p1ai/maslo-kedrovyh-oreshkov/ 1 1
+http://dvk-stroi.ru/dismantling-roof/ 1 1
+https://1kreditzaim.ru 1 1
+https://spb-office.com/catalog/divany_chester/ 1 1
+http://twsufa.ru 2 2
+https://meleuz.nevapotolok.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F/%D0%BA%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6 1 1
+http://www.teplohod-gnezdo.ru/korporativ/ 1 1
+http://www.anikolsky.com/kreshen/ 1 1
+https://188.com.ua/udliniteli-vilki-silovie-razemu/ 1 1
+https://1pogarazham.ru/poleznye-sovety/185-gramotnyj-uhod-dlya-garazhnyh-vorot 1 1
+https://1pogarazham.ru/pol/otdelka-pola/212-keramogranit-dlya-pola-v-garazhe 1 1
+http://www.teplohod-gnezdo.ru 1 1
+http://auto-kia-fulldrive.ru/avto-novosti 2 2
+https://www.facebook.com 1 1
+https://moyotziv.net 2 2
+http://thaoduoctoc.com/category/teplo/ 1 1
+http://www.natco-russia.ru/product/kupit-sofosbuvir-/ 1 1
+http://kabinet-faberlic.ru 3 3
+https://allshopplus.ru/obrazovanie-knigi 1 1
+https://bavariagid.de 1 1
+https://santeh-service.net/svarochnyie-rabotyi.html 1 1
+https://nicola.top/nastrojka-sajta-na-wordpress/ 1 1
+http://localprint.ru/vizitki_duble 1 1
+http://market-812.ru/catalog/shiny_nokian/ 1 1
+http://kabinet-online-vtb.ru 1 1
+https://cheftea.ru/products/zelenyj-chaj-lunczin 1 1
+http://www.anikolsky.com 1 1
+https://7kop.ru/g20502264-krovati-matrasy-komody 2 2
+http://coffeemashiny.ru/kofemashina-delonghi-esam-4500-S/ 1 1
+http://krasota-zdorovie.pw/moda/interesnye-maiki-i-futbolki.html 1 1
+http://ruinfocomp.ru/hdd/kak-ustanovit-zhestkiy-disk-na-drugoy-kompyuter-pravilno-i-byistro-prostaya-i-dostupnaya-instruktsiya.html 1 1
+http://apteka-pharm.ru/goldlayn.html 1 1
+https://traveller-rays.blogspot.ru/2018/03/blog-post_8.html 1 1
+http://prd.ru/otdelochnye-raboty/otdelochnye-raboty-dachi/ 1 1
+https://www.samara-airport.com/stranyi/ufa.html 1 1
+http://podarkilove.ru/zhenskie-ukrasheniya/chokery-tsepi 1 1
+http://kabinet-5ka.ru 1 1
+https://saratov.dienai.ru/tag/preparaty-dlya-povysheniya-umstvennoy-rabotosposobnosti/ 1 1
+https://spb-office.com/catalog/ofisnye_kresla/ 1 1
+https://chelyabinsk.dienai.ru/category/dlya-zheludka-i-kishechnika/ 1 1
+https://sletaem.kz/catalog/goryashchie_tury/goryashchie_tury_iz_almaty/ 1 1
+http://mifepriston.net/clauses/8/ 1 1
+https://xn----7sbabm1ahc4b2aqff.su/category/%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0/ 3 3
+http://xn----8sbaki4azawu5b.xn--p1ai/sdelat-gostinichnyj-chek 1 1
+http://www.diplomas-ru.com/diplomy-doktora-nauk.html 1 1
+https://spb-office.com/catalog/metallicheskaya_mebel/ 2 2
+https://sletaem.kz/catalog/goryashchie_tury/goryashchie_tury_v_tayland/ 2 2
+https://shop.luxlite.ru/catalog/klassicheskie_kalyany/ 1 1
+https://carivka.com.ua/wellness-spa/58-bassejn.html 3 3
+https://carivka.com.ua/restoran.html 2 2
+https://cityreys.ru/avtopark/higer-klq-6885q/ 1 1
+https://partizan19.ru/catalog/odezhda/mayki-futbolki/polo-pike-multikam.html 1 1
+http://brickmaster.pro/stroitelnye-bloki/ 1 1
+http://samara-comfort.ru/news/ 2 2
+http://bo-vtb24.ru 1 1
+https://torgovoeoborudovanie.com.ua/g4679258-grili-salamandra 1 1
+http://samara-comfort.ru 2 2
+https://webxtrakt.com/austinfarm.com 1 1
+https://nicola.top 1 1
+http://remkompov.ru/uslugi_ur_lic.html 1 1
+http://optsol.ru/shop/ 1 1
+https://188.com.ua/rashodnie-materialu-komplektuyuschie-k-elektroinstrumentu/ 1 1
+http://amtel-vredestein.com/prodazha_shin/7/BF_Goodrich/ 1 1
+https://torgovoeoborudovanie.com.ua/g32178628-churasko-gril 1 1
+http://prd.ru/otdelochnye-raboty/otdelochnye-raboty-fasada/ 1 1
+http://podarkilove.ru/podarki-dlya-lyubimyh/brelki-dlya-vlyublennyh 1 1
+https://resursmsk.ru/krepezh 1 1
+http://amos-kids.ru/goods_category/kley/ 1 1
+http://kabinet-lk-megafon.ru 2 2
+https://spb-office.com/catalog/kresla_personala/ 2 2
+https://eventiyahall.ru/video 1 1
+http://huntdown.info/opublikovana-polnaya-versiya-video-podvodnoj-oxoty-vladimira-putina/ 1 1
+https://dent-home.ru/uslugi/ 1 1
+http://orbistalcom.kz/%d1%83%d1%81%d0%bb%d1%83%d0%b3%d0%b8-2/ 1 1
+https://bio-market.kz/p12897759-volshebnye-boby-kapsuly.html 3 3
+https://hottour.com 1 1
+https://resursmsk.ru/krannerzh 1 1
+http://pro-zeroprost.ru/talia 1 1
+https://partizan19.ru/catalog/razgruzki-takticheskie-zhilety/ 1 1
+http://allwrighter.ru/razrabotka-nejminga/ 1 1
+http://dvk-stroi.ru/snow-cleaning/ 1 1
+http://misselle.ru/fire-fit-otzyvy-cena-kupit.html 1 1
+http://kabinet-gosuslugi.ru 1 1
+https://mksport.ru/volejbol/ 1 1
+http://kabinet-click-alfabank.ru 2 2
+http://vezem-drova.ru/drova-v-domodedovo 2 2
+https://www.zdorovie-nogi.info/izbavitsja-zapaha-nog.html 1 1
+https://good-potolok.ru/gostinnaya 2 2
+http://asupro.com 3 3
+http://misselle.ru/gidkii-kachtan-otzyvy-cena-kupit.html 1 1
+https://partizan19.ru/catalog/fonari/nalobnye/fonar-nalobnyy-swat-nk-g604.html 1 1
+https://voronezh.dienai.ru/tag/vosstanovleniye-posle-himioterapii-i-oblucheniya/ 1 1
+https://188.com.ua/vyklyuchateli-rozetki/ 1 1
+https://1st-urist.ru/grazhdanskoe-pravo/kak-pravilno-oformit-pereplanirovku-kvartiry.html 1 1
+http://www.natco-russia.ru/product/sofosbuvir-i-daklatasvir-hetero-sofovir-400-mg-28-tab-daclahep-60-mg-28-tab/ 1 1
+http://apteka-pharm.ru/fenibut.html 1 1
+https://www.matras.space/product-category/ortopedicheskie-matrasy/lateksnie-matrasy 1 1
+https://tsc-koleso.ru/catalog/tires/nordman/ 1 1
+https://shinypiter.ru/catalog/tires/goodyear/ 2 2
+http://misselle.ru/lipocarnit-otzyvy-cena-kupit.html 1 1
+http://xn--e1aahcgdjkg4aeje6j.kz/remont.php 1 1
+https://webmoneyloans.com/payday-loans/mo 1 1
+http://nanoluks.info/index.php/vse-novosti 1 1
+https://generalre.kz/lyudyam/dobrovolnoe-strakhovanie/171-strakhovanie-imushchestva 2 2
+http://uzpaket.com/produkcija/musornye-pakety/ 1 1
+https://allshopplus.ru/mebel 1 1
+https://shinypiter.ru/catalog/tires/yokohama/ 1 1
+https://elfcity.ru/category/69/rozetki-elektricheskie/264/fede/ 2 2
+http://megalit-d.ru/stroitelstvo-domov.html 1 1
+https://simki.net/rossijskie-sim/sim-karty-tele2/kupit-sim-kartu-tele2-v-kazane 1 1
+http://uzpaket.com/produkcija/majka-bez-risunka/ 1 1
+http://blogua.org/category/%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81/ 1 1
+https://cwetochki.ru/cat-kratkoe-soderganie.html 1 1
+http://enter-unicredit.ru 1 1
+http://iab-link.ru/category/%d0%b8%d0%b4%d0%b5%d0%b8-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0 1 1
+http://kinobum.org/30-vidoizmenennyy-uglerod-2018.html 1 1
+http://okna-systems.pro/usluhi/montazh-balkonnoi-krovli 1 1
+https://dveri-pov.ru/baguette 2 2
+http://www.natco-russia.ru/product/sofosbuvir-i-ledipasvir-myhep-lvir/ 1 1
+https://www.aga-parts.com/john-deere/ 1 1
+https://188.com.ua/rele-i-relejnaya-avtomatika/ 1 1
+https://summer-relax.ru/catalog/beach/inflatable-float-giant-eggplant 1 1
+https://almatykaraoke.kz 6 6
+http://nanoluks.info/index.php/pokazaniya-k-primeneniyu 1 1
+https://tsc-koleso.ru/catalog/tires/pirelli/ 2 2
+http://xn-------53dbcapga5atlplfdm6ag1ab1bvehl0b7toa0k.xn--p1ai 1 1
+https://webmoneyloans.com/payday-loans/tx 1 1
+http://nd-partner.ru/doma-iz-kirpicha/ 1 1
+http://o-promyshlennosti.ru/category/lenta 1 1
+https://cheftea.ru/products/zavarnaya-pastila-s-kusochkami-klyukvy 1 1
+http://bonus-vtb.ru 1 1
+https://polemikon.ru/editorial/105975/ 1 1
+http://nanoluks.info/index.php/patenty-i-sertifikaty 2 2
+http://podemnik.pro/catalog/servisnyy-podemnik-v-metallicheskoy-shakhte.html 1 1
+http://www.diplomas-ru.com/akademicheskaya-spravka.html 1 1
+https://pamjatnik.com.ua/services 1 1
+http://huntdown.info/dialogi-o-rybalke/ 1 1
+https://generalre.kz/biznesu/dobrovolnoe-strakhovanie/240-avtokasko 1 1
+http://online-binbank.ru 1 1
+https://yuristproffi.ru/nedvizhimost/chto-delat-esli-zatopili-sosedi.html 1 1
+https://generalre.kz/lyudyam/dobrovolnoe-strakhovanie/169-strakhovanie-zhizni 1 1
+https://carivka.com.ua 2 2
+http://novosibirsk.prommebel.net 1 1
+http://pro-zeroprost.ru 1 1
+https://resursmsk.ru/shayba-uvelichennaya-otsinkovannaya 1 1
+http://iab-link.ru 2 2
+http://pro-zeroprost.ru/bioretin 1 1
+http://remkompov.ru/contact.html 1 1
+http://sp-zakupki.ru/index.php 1 1
+https://guidetopetersburg.com/posts/interviews/ 1 1
+https://www.bing.com 6 6
+https://hottour.com/kuba 1 1
+http://ayelada.com/friends-and-farmers 1 1
+http://tutknow.ru.com/medicina/ 1 1
+http://bonus-spasibo-sberbank.ru 1 1
+http://batut-fun.ru/batuty-byez-syetki/ 2 2
+https://cwetochki.ru 1 1
+https://resursmsk.ru/flanets-pressovanyy 1 1
+http://artpaint-market.ru/katalogstart/kartiny-po-nomeram-40-50/ 2 2
+https://dveri-pov.ru/diana 1 1
+http://megalit-d.ru 1 1
+http://films2018.com/load/14/14-1-2-0-0-5-0 2 2
+https://express-vyvoz.ru/vyvoz-stroitelnogo-musora/ 1 1
+https://lukoilcard.ru/lukoyl-klub.html 1 1
+https://dveri-pov.ru/collections 1 1
+https://mostorgnerud.ru/s-dostavkoi/ 1 1
+https://resursmsk.ru/truba-otsinkovannaya 1 1
+https://m-strop.by/catalog/stropy-tekstilnye 2 2
+https://prof-idc.ru/razrabotka-uchetnoy-politiki 2 2
+http://kabinet-qiwi.ru 1 1
+https://xn----ctbfcdjl8baejhfb1oh.xn--p1ai/pcheloproduktsiya/perga/ 1 1
+https://simki.net/stoimost-interneta-v-san-marino 1 1
+http://www.anikolsky.com/dvorec-brakosochetaniya-3/ 1 1
+http://krasota-zdorovie.pw/krasota/pravilnyi-uhod-za-okrashennymi-volosami.html 1 1
+http://xn----9sbdyblxaohfcvgfg3m.xn--80adxhks 1 1
+http://potsy.ru/meal 1 1
+http://kabinet-my-pochtabank.ru 2 2
+http://www.energomash.net/tehnicheskiy-potencial 1 1
+http://apteka-pharm.ru/fluoksetin.html 2 2
+https://1pogarazham.ru/vorota/parametry/140-razmer-vorot-dlya-garazha 1 1
+https://roiway.ru/context/vedenie-yandex-direct/ 1 1
+https://sheki-spb.ru/otzyvy 1 1
+https://allshopplus.ru/shkafy-v-spalnyu 1 1
+http://misselle.ru/zelenyj-koktejl-dyukana-otzyvy-cena-kupit.html 1 1
+https://summer-relax.ru/catalog/beach/inflatable-float-pineapple 1 1
+https://allshopplus.ru/komody 2 2
+https://krevetok.net/goods/benibachi_mineral_stone.html 1 1
+http://www.energomash.net/teploobmennye-elementy 1 1
+https://xn----ctbfcdjl8baejhfb1oh.xn--p1ai/naturalnaya-kosmetika/jivoy-balzam-dlya-gub/ 1 1
+http://santaren.by/country/latviya 1 1
+http://misselle.ru/fito-tabs-otzyvy-cena-kupit.html 1 1
+https://xn----7sbbpe3afguye.xn--p1ai/maslo-kedra-dlya-volos/ 1 1
+https://simki.net/sim-karti-vodafone/sim-karta-vodafone-eu 1 1
+https://santeh-service.net/ustanovka-radiatorov-otopleniya.html 1 1
+http://remkompov.ru/kompyuternaya-pomosch.htm 1 1
+http://www.teplohod-gnezdo.ru/gallery/ 1 1
+https://generalre.kz/bottom-contact-us 1 1
+http://prd.ru/remont-dachnyh-domov/zamena-pola-dache/ 1 1
+https://www.aga-parts.com/cummins/ 1 1
+http://amtel-vredestein.com/prodazha_shin/29/Nokian_Nordman/ 1 1
+http://burger-imperia.com 6 6
+https://pamjatnik.com.ua/productions 1 1
+http://dicru.info 3 3
+http://apteka-pharm.ru/fenazepam.html 1 1
+http://prd.ru/krovelnye-raboty/zamena-krovli-kryshi/ 1 1
+https://cheftea.ru/articles/364381 1 1
+https://1pogarazham.ru/vorota/uteplyaem/64-kak-uteplit-vorota-garazha-svoimi-rukami 1 1
+https://shinypiter.ru/catalog/tires/toyo/ 1 1
+http://apteka-doc.ru/gidazepam.html 1 1
+http://tutknow.ru.com/meal/ 1 1
+http://online-pochtabank.ru 1 1
+https://summer-relax.ru/catalog/beach/inflatable-float-flamingo 1 1
+https://resursmsk.ru/setka-svarnaya 1 1
+https://yurcons.pro/ugolovnoe-pravo/statya-128-1-uk-rf-kleveta.html 1 1
+http://ib-rencredit.ru 2 2
+http://kabinet-vtb24.ru 3 3
+https://krevetok.net/goods/benibachi_baby_food.html 1 1
+https://santeh-service.net/materialyi.html 1 1
+http://www.diplomas-ru.com/diplom-kandidata-nauk.html 1 1
+http://mifepriston.net/clauses/ 1 1
+http://xn----7sbabhv4abd8aih6bb7k.xn--p1ai/%D0%BF%D0%B2%D0%B4/ 1 1
+https://santeh-service.net/kanalizatsiya.html 1 1
+http://allwrighter.ru/scenarii-na-zakaz/ 1 1
+http://dvk-stroi.ru/roof-boarding/ 1 1
+https://allshopplus.ru/kuhonnye-divany 1 1
+http://moscow.prommebel.net 1 1
+https://autoobozrevatel.ru/category/auto-news/ 2 2
+https://sletaem.kz 1 1
+http://remkompov.ru/obslujivanie-kompyuterov-v-odincovo.htm 1 1
+http://nd-partner.ru/otdelka/ 1 1
+http://localprint.ru/skanirovaniie 1 1
+https://rfavon.ru 3 3
+https://autoobozrevatel.ru/uaz-predstavit-novuyu-ekspedicionnuyu-specversiyu-patriot/ 1 1
+http://samchist.ru/o-parazitah/ostritsyi/ostritsyi-foto/ 1 1
+https://allshopplus.ru/broshi 1 1
+https://bookey.live/books/9007/arts-and-entertainment 1 1
+https://mebel-iz-dereva.kiev.ua/shkafy-iz-dereva/ 1 1
+http://domovozik.ru/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/index 1 1
+http://ruinfocomp.ru/hdd/kak-vyibrat-zhestkiy-disk-na-1-terabayt.html 1 1
+https://rostov-na-donu.dienai.ru/tag/preparat-dlya-ukrepleniya-sosudov-glaza/ 1 1
+http://apteka-doc.ru/relium.html 1 1
+https://santeh-service.net 1 1
+https://yuristproffi.ru/nedvizhimost/mozhno-li-propisatsya-na-dache.html 1 1
+https://carivka.com.ua/hotels.html 2 2
+https://partizan19.ru/catalog/odezhda/mayki-futbolki/futbolka-pogranichnaya-.html 1 1
+http://pirelli-matador.ru/shini-pirelli-spb-kupit4.html 1 1
+https://mksport.ru/tribuny-i-skamejki-zapasnyh/tribuny-i-skamejki-zapasnyh-ska-07.html 1 1
+http://new.shinoteka.ru/catalog/tires/continental/ 1 1
+http://nd-partner.ru/proekty-i-ceny/ 1 1
+http://xn----9sbdyblxaohfcvgfg3m.xn--80adxhks/product/velasof-velasof-sofosbuvir-velpatasvir-/ 1 1
+http://okna-systems.pro 1 1
+http://appstoreperm.ru/products/apple-iphone-se-silver 1 1
+https://sheki-spb.ru/cena 1 1
+https://webmoneyloans.com 1 1
+https://krevetok.net/goods/termometr_elektronnyy.html 2 2
+http://www-lk-rt.ru 3 3
+http://www.farmerdirect2you.com/farms-MA.aspx 1 1
+http://ib-homecredit.ru 1 1
+http://nd-partner.ru/doma-iz-blokov/stroitelstvo-domov-iz-blokov-paroterm/ 1 1
+http://appstoreperm.ru/products/18270186 1 1
+http://kabinet-lk-rt.ru 1 1
+http://vezem-drova.ru/drova-v-chehove 2 2
+https://leeboyrussia.com/avtogudronatori 1 1
+http://potsy.ru/science 3 3
+https://tsc-koleso.ru/catalog/tires/nokian/ 1 1
+http://films2018.com/prikljuchenija 1 1
+https://xn----ctbfcdjl8baejhfb1oh.xn--p1ai/matochnoe-molochko-nativnoe--kupit 1 1
+https://perm.dienai.ru/tag/peptidny-krem-dlya-lica/ 1 1
+http://tutknow.ru.com/rukodelie/ 1 1
+http://www.natco-russia.ru/product/sofosbuvir-i-daclatasvir/ 1 1
+https://www.aga-parts.com/emerson/ 2 2
+https://summer-relax.ru/catalog/beach/inflatable-float-ring-watermelon 1 1
+http://xn----7sbabhv4abd8aih6bb7k.xn--p1ai/%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D1%8B-%D1%81-%D0%B5%D0%B2%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D1%82%D0%BE%D0%BC/ 1 1
+https://loveorganic.ch 1 1
+https://mostorgnerud.ru/izvestnyakovyj-shheben/ 1 1
+http://citybur.ru/category/infrastruktura/ 1 1
+https://cheftea.ru/products/pastila-vozdushnaya-s-koricey-200-g 1 1
+https://tsc-koleso.ru/catalog/tires/bridgestone/ 1 1
+https://cwetochki.ru/cat-kritika.html 1 1
+http://www.xn--90acjmaltae3acm.xn--p1acf/site/list 1 1
+http://dvk-stroi.ru/sealing-roof/ 1 1
+https://cwetochki.ru/cat-biografii.html 1 1
+https://resursmsk.ru/cink-magniy 1 1
+http://misselle.ru/gladien-otzyvy-cena-kupit.html 1 1
+http://orbistalcom.kz/%d1%80%d0%b5%d0%b7%d0%ba%d0%b0/ 1 1
+https://security-corporation.com.ua/ohrana-promyishlennyih-obektov/ 1 1
+http://www.elentur.com.ua/category/kultura/ 1 1
+http://misselle.ru/fito-spray-otzyvy-cena-kupit.html 1 1
+https://webmoneyloans.com/payday-loans/ms 1 1
+http://ruinfocomp.ru/hdd/kak-podklyuchit-zhestkiy-disk-k-kompyuteru.html 1 1
+https://www.facebook.com 1 1
+https://www.samara-airport.com/stranyi/pugachyov.html 1 1
+http://hundejo.com 1 1
+http://dvk-stroi.ru/repair-roof-private-house/ 1 1
+http://kabinet-tinkoff.ru 1 1
+https://summer-relax.ru/catalog/beach/inflatable-float-swan 1 1
+http://novosti-avto.ru 1 1
+http://market-812.ru 1 1
+https://allshopplus.ru/polutornye-krovati 1 1
+http://shina-belgorod.ru/catalog/tires/bridgestone/ 1 1
+http://svadba-teplohod.ru/yachts/ 1 1
+https://partizan19.ru/catalog/obuv/krossovki-s-sky-zamsha-oliva.html 1 1
+https://cwetochki.ru/referats.html 1 1
+http://remkompov.ru/prog.html 1 1
+http://appstoreperm.ru/products/33269798 1 1
+http://jerelia.org 6 6
+http://prd.ru/pristrojki-k-domu/pristrojka-iz-penoblokov/ 1 1
+https://shop.luxlite.ru/catalog/zazhigalki/zazhigalki_mekhanicheskie/ 1 1
+http://www.betterhealthbeauty.com/tag/sleep-deprivation/ 1 1
+http://amtel-vredestein.com/prodazha_shin/17/Michelin/ 1 1
+https://pamjatnik.com.ua/nolink/ritualnaja-productions-prices 5 5
+http://uber24.ru/partner-uber 1 1
+http://samara-comfort.ru/news/prikurit-mashinu-v-samare 2 2
+http://gbh-invest.ru/investitsii-v-nedvizhimost/ 1 1
+https://mksport.ru/tribuny-i-skamejki-zapasnyh/tribuny-i-skamejki-zapasnyh-ska-11.html 1 1
+https://188.com.ua/filtr-podavleniya-pomeh/ 1 1
+https://webmoneyloans.com/payday-loans/ga 1 1
+http://localprint.ru/piechat_chiertiezhiei 1 1
+https://xn----7sbabm1ahc4b2aqff.su/category/%D0%B1%D0%BB%D0%BE%D0%BA-%D1%85%D0%B0%D1%83%D1%81/ 1 1
+https://cheftea.ru/kazan 1 1
+https://1pogarazham.ru/stroitelstvo/stroitelstvo-stroitelstvo/447-garazh-svoimi-rukami 1 1
+http://www.anikolsky.com/zags-v-koroleve-fotograf-na-svadbu-v/ 1 1
+https://1pogarazham.ru/kooperativ/organizaciya/304-garazhnyj-potrebitelskij-kooperativ 1 1
+https://kabinet-tele2.ru 1 1
+http://appstoreperm.ru/products/32948416 1 1
+http://kabinet-online-sberbank.ru 1 1
+https://volgograd.nevapotolok.ru/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%B2-%D0%BC%D0%B5%D0%B4%D1%83%D1%87%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F 1 1
+https://autoobozrevatel.ru/category/test-drajv/ 1 1
+https://shop.luxlite.ru/catalog/zazhigalki/zazhigalki_turbo/ 1 1
+https://luton-invest.ru 3 3
+https://bio-market.kz/p214117-kitajskie-tampony-clean.html 3 3
+https://guidetopetersburg.com/posts/where-to-stay/ 1 1
+http://elite-fashion.ru 6 6
+http://xn----7sbabhv4abd8aih6bb7k.xn--p1ai/%D0%BF%D0%B2%D1%85/ 1 1
+http://krasota-zdorovie.pw/zdorovie/luchshie-recepty-detoksikacii-organizma-v-domashnih-uslovijah.html 1 1
+http://online-vtb.ru 2 2
+http://appstoreperm.ru/products/28610836 2 2
+http://appstoreperm.ru/products/30448309 1 1
+http://shina-belgorod.ru/catalog/tires/hankook/ 1 1
+https://elfcity.ru/category/69/rozetki-elektricheskie/262/berker/ 5 5
+https://shop.luxlite.ru/catalog/zazhigalki/zazhigalki_pezo/ 1 1
+https://alphaopt24.ru 2 2
+https://prof-idc.ru/vedeniye-bukhgalterskogo-ucheta 1 1
+http://apteka-doc.ru/lirika.html 1 1
+http://xn----7sbabhv4abd8aih6bb7k.xn--p1ai/%D0%BF%D0%BD%D0%B4/ 1 1
+http://dvk-stroi.ru/repair-roof-garage/ 1 1
+https://traveller-rays.blogspot.ru/2018/02/blog-post_28.html 1 1
+http://sim-dealer.ru/category/stiralnye-mashiny/uzkie/ 1 1
+http://amos-kids.ru 1 1
+https://hottour.com/ispaniya 1 1
+https://simki.net/sim-karty-ukrainy/sim-karta-mts-ukrainy 1 1
+http://misselle.ru/step-to-slim-otzyvy-cena-kupit.html 1 1
+http://musichallaudio.ru 1 1
+http://online-akbars.ru 3 3
+http://apteka-pharm.ru/bromazepam.html 1 1
+http://www.diplomas-ru.com/diplom-goznak.html 2 2
+https://www.aga-parts.com/shipping/ 1 1
+http://l.facebook.com/l.php 4 4
+http://kabinet-pfrf.ru 1 1
+http://market-812.ru/catalog/shiny_kumho/ 1 1
+https://cwetochki.ru/cat-analiz-stihotvorenii.html 1 1
+http://brickmaster.pro/rovniteli-dlya-pola/ 1 1
+https://tesla-audit.ru/category/teplovizionnoe-obsledovanie/ 1 1
+http://berkshiregrown.org/find-food-and-farms/ 1 1
+http://apteka-doc.ru/tramadol.html 1 1
+http://amtel-vredestein.com/prodazha_shin/22/Yokohama/ 1 1
+https://simki.net/stoimost-interneta-v-amerikanskom-samua 1 1
+https://santeh-service.net/prochistka-kanalizatsii-kiev.html 1 1
+https://mostorgnerud.ru/granitnyj-shheben/ 2 2
+http://ul-potolki.ru 2 2
+https://cwetochki.ru/slovari.html 1 1
+http://batut-fun.ru/aksesuary-dlya-batutov/ 1 1
+http://orbistalcom.kz/%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%b0%d1%8f/%d0%bf%d1%80%d0%be%d0%b4%d1%83%d0%ba%d1%86%d0%b8%d1%8f/ 2 2
+http://perper.ru/index.php 4 4
+https://alphaopt24.ru/product-category/nishevaya-selektivnaya-parfyumeriya/ 1 1
+https://cheftea.ru/products/limonnaya-trava-lemongrass 1 1
+https://torgovoeoborudovanie.com.ua/g25557509-grili-kontaktnye-prizhimnye 1 1
+https://1st-urist.ru/service/besplatnaya-konsultatsiya-yurista.html 1 1
+https://xn----7sbbpe3afguye.xn--p1ai/kedroviy-zhmih-primenenie/ 1 1
+https://rostov-na-donu.dienai.ru/tag/zaschiny-krem-dlya-kozhi-lica/ 1 1
+https://188.com.ua/izdeliya-dlya-montaga-kabelya/ 1 1
+https://hottour.com/hottour/country 1 1
+https://dveri-pov.ru/team 1 1
+http://huntdown.info/kompaniya-expo-motors-priobretenie-motrobuksirovshhika-po-razumnoj-stoimosti/ 1 1
+https://clothing-deal.club/search 6 6
+http://shina-belgorod.ru/catalog/tires/michelin/ 1 1
+http://tutknow.ru.com/cookery/ 1 1
+http://megalit-d.ru/zabori.html 1 1
+http://www.diplomas-ru.com/diplom-instituta.html 1 1
+https://prof-idc.ru/dokumenty 1 1
+https://autoobozrevatel.ru/category/avto-novinki/ 1 1
+https://shop.techno-maxi.com.ua/podshipniki-rolikovye-upornye 1 1
+http://acarreo.ru/uslugi/perevozki-gruzov-po-severnomu-morskomu-puti 1 1
+https://krevetok.net/goods/benibachi_dry_spinach.html 1 1
+https://cityreys.ru/auto/arenda-mikroavtobusa-8-10-12-15-18-20-mest/ 1 1
+https://krevetok.net/goods/benibachi_growth_enzyme.html 1 1
+https://tsc-koleso.ru/catalog/tires/firestone/ 1 1
+https://mostorgnerud.ru/zhd-perevozki/ 1 1
+http://business-online-sberbank.ru 8 8
+http://kabinet-card-5ka.ru 1 1
+http://snabs.kz/page/handtools/ 1 1
+https://spb.dienai.ru/tag/preparaty-dlya-nervnoy-sistemy/ 1 1
+https://meleuz.nevapotolok.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F/%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0%D1%82%D1%8F%D0%B6%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2 1 1
+http://mikrozaym2you.ru/mikrozajmy-cherez-sistemu-contact/ 1 1
+https://roiway.ru/context/analiz-effectivnosti-contexta/ 1 1
+http://nd-partner.ru/mi-stroim-doma/ 1 1
+https://www.zdorovie-nogi.info/pochemu-voznlkaet-bol-v-michcah-nog.html 1 1
+https://torgovoeoborudovanie.com.ua/g2017173-parokonvektomat 1 1
+http://www.diplomas-ru.com/diplom-universiteta.html 2 2
+https://1pogarazham.ru/pol/otdelka-pola/197-kak-i-chem-pokrasit-pol-v-garazhe 1 1
+https://bio-market.kz/p3100345-pohudenie-pomoschyu-kapsul.html 3 3
+http://artpaint-market.ru/katalogstart/tsvety/ 1 1
+https://partizan19.ru/catalog/odezhda/kostyum-gorka/kostyum-gorka-7-sumrak-chernyy.html 1 1
+http://apteka-doc.ru/butorfanol.html 1 1
+http://prlog.ru/analysis/austinfarm.com 1 1
+http://remkompov.ru/o_companii.html 1 1
+http://kabinet-ipoteka-domclick.ru 1 1
+https://prof-idc.ru/uslugi-glavnogo-bukhgaltera 1 1
+http://blogua.org/category/%d1%8d%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d0%ba%d0%b0/ 1 1
+http://www.natco-russia.ru/product/sofosbuvir-i-daklatasvir-sovihep-400-mg-28-tab-dacihep-60-mg-28-tab/ 1 1
+https://saratov.dienai.ru/tag/preparaty-dlya-zhenschin-posle-50/ 1 1
+http://orbistalcom.kz/%d0%bf%d1%80%d0%be%d0%b8%d0%b7%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%bb%d0%b0%d0%bf%d0%b0%d0%bd%d0%be%d0%b2/ 1 1
+http://online-mkb.ru 1 1
+https://www.domashniy-hotel.ru 1 1
+https://www.myprivatesearch.com 1 1
+https://mksport.ru/basketbol/basketbolnye-shhity.html 2 2
+https://sp-laptop.ru/acer-aspire-5650-5680-travelmate-5510-154-kryshka-palmrest-tachpad-bez-klaviatury 1 1
+http://kabinet-ttk.ru 2 2
+http://www.betterhealthbeauty.com/tag/learn-how-to-meditate/ 1 1
+http://kabinet-tricolor.ru 1 1
+https://nicola.top/sajt-popal-pod-filtr-jandeksa/ 1 1
+http://xn----8sbaki4azawu5b.xn--p1ai/sdelat-gostinichnye-cheki-v-moskve 1 1
+http://freshnails.com.ua/catalog/all-eyebrow/ 1 1
+https://voronezh.dienai.ru/tag/tabletki-dlya-mozga-i-pamyati/ 1 1
+http://www.natco-russia.ru/product/sofosbuvir-i-ledipasvir-ledihep/ 1 1
+https://pamjatnik.com.ua 2 2
+http://vezem-drova.ru 1 1
+http://shina-belgorod.ru/catalog/tires/nokian/ 1 1
+http://servicedom.in.ua/ru/howdowework 3 3
+http://amtel-vredestein.com/prodazha_shin/11/Dunlop/ 2 2
+http://tutknow.ru.com/beauty/ 1 1
+https://mostorgnerud.ru 1 1
+http://tutknow.ru.com/cookery/sauces/ 1 1
+http://lk-lk-rt.ru 3 3
+http://kabinet-mos.ru 2 2
+http://xn----7sbabhv4abd8aih6bb7k.xn--p1ai/%D0%BF%D0%BE%D0%BB%D0%B8%D0%BF%D1%80%D0%BE%D0%BF%D0%B8%D0%BB%D0%B5%D0%BD/ 1 1
+http://market-812.ru/catalog/shiny_goodyear/ 1 1
+https://generalre.kz/biznesu 1 1
+http://kabinet-online-rshb.ru 1 1
+https://simki.net/sim-karta-lebara/sim-karty-lebara-niderlandy 1 1
+https://spb.dienai.ru/tag/profilaktika-pecheni-preparaty/ 1 1
+https://shop.luxlite.ru/catalog/zazhigalki/zazhigalki_pod_nanesenie/ 1 1
+http://prd.ru/remont-dachnyh-domov/derevjanniy-pol-na-dache/ 1 1
+https://yuristproffi.ru/nedvizhimost/kadastrovaya-stoimost-kvartiry.html 1 1
+https://bio-market.kz/p1385730-bolyusy-huatonovaya-upakovka.html 1 1
+http://apteka-doc.ru/duloksetin.html 1 1
+http://pro-zeroprost.ru/oftalmaks 2 2
+https://partizan19.ru/catalog/odezhda/komplekt-termobelya-2-y-sloy-stalker-chernyy.html 1 1
+https://volgograd.nevapotolok.ru/%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3/%D0%BD%D0%B0%D1%82%D1%8F%D0%B6%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA/item/117-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5%D0%B2%D1%8B%D0%B9-%D0%BD%D0%B0%D1%82%D1%8F%D0%B6%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA 1 1
+https://summer-relax.ru/catalog/beach/inflatable-float-duck 1 1
+https://partizan19.ru/catalog/suvenirnaya-produktsiya-brelki/polotentse-vdv-desantnik-khlopok.html 1 1
+http://servicedom.in.ua 2 2
+https://bookey.live/audiobooks/50000049/history 1 1
+https://shinypiter.ru/catalog/tires/zeetex/ 1 1
+https://shinypiter.ru/catalog/tires/marshal/ 2 2
+https://guidetopetersburg.com/news/ 2 2
+http://localprint.ru/broshury 1 1
+https://shinypiter.ru/catalog/tires/uniroyal/ 2 2
+http://pro-zeroprost.ru/biogrow 1 1
+http://market-812.ru/catalog/shiny_gislaved/ 1 1
+https://hottour.com/oae 2 2
+https://7kop.ru/g15621469-stenki-gorki-mebelnye 1 1
+https://oooh.pro/seks-igrushki 2 2
+https://good-potolok.ru/ofis 1 1
+http://pizza-tycoon.com 1 1
+https://shinypiter.ru/catalog/tires/bridgestone/ 1 1
+https://hottour.com/tailand 3 3
+https://autoobozrevatel.ru/hyundai-lafesta-2018-v-pekine-pokazali-novyj-sport-sedan/ 1 1
+http://pirelli-matador.ru/pirelli-15.html 1 1
+http://dvk-stroi.ru/types-soft-roof/ 1 1
+http://kabinet-karta-5ka.ru 1 1
+https://polemikon.ru/editorial/105458/ 1 1
+http://www.natco-russia.ru/product/sofosbuvir-i-daklatasvir-na-kurs-12-nedel-myhep-400-mg-28-tab-mydakla-60-mg-28-tab/ 1 1
+https://nizniynovgorod.dienai.ru/tag/bad-dlya-povysheniya-potencii-u-muzhchin/ 1 1
+https://voronezh.nevapotolok.ru 1 1
+https://ufa.dienai.ru/tag/peptidny-gel-dlya-lica/ 1 1
+https://1st-urist.ru/trudovoe-pravo/zaderzhki-zarabotnoj-platy 1 1
+http://orbistalcom.kz/%d0%bf%d1%80%d0%be%d0%b8%d0%b7%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%b0%d0%b2%d0%b8%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb%d0%b5%d0%b9-%d0%b8/ 1 1
+https://simki.net/stoimost-interneta-v-novoj-zelandii 2 2
+http://www.anikolsky.com/podgotovka/ 1 1
+http://remkompov.ru/remont-noutbukov-odincovo.htm 1 1
+https://turiststory.com 6 6
+http://dvk-stroi.ru/repair-a-flat-roof/ 1 1
+http://podemnik.pro/catalog/konsolnyy-podemnik.html 1 1
+http://shina-belgorod.ru/catalog/tires/tigar/ 1 1
+http://shagtomsk.ru 7 7
+https://www.blog100.org/online-traffic-problems-are-now-a-thing-of-the-past/29857230/ 1 1
+http://uslugi-tatarstan.ru 1 1
+https://webmoneyloans.com/payday-loans/tn 1 1
+https://sletaem.kz/catalog/goryashchie_tury/goryashchie_tury_v_oae/337/ 2 2
+http://idoctor29.ru 5 5
+https://sletaem.kz/catalog/goryashchie_tury/goryashchie_tury_v_egipet/ 1 1
+https://eventiyahall.ru/organizatsija-i-provedenie 1 1
+http://iab-link.ru/category/%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81-%d1%81%d1%82%d0%b0%d1%82%d1%8c%d0%b8 1 1
+https://shop.luxlite.ru/catalog/prezervativy/prezervativy_s_sharikami/ 1 1
+http://cosmediqueresults.com/2018/03/20/main-ways-of-wrinkle-treatment/ 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 9
+dictionary+english 5
+n0bg 1
+resultcmc 1
+1kll 1
+https+//yandex.ru/clck/jsredir%3ffrom%3dyandex.ru%253bsearch%253bweb%253b%253b%26text%3d%26etext%3d1834.pxhkbnfr3vynqmekpogjl5dqqsxmjiniuwyu2d-bevhn_db5plpbzrblrh_nrhrs.8baf47c5d89b45838fdc5da25e112472b05ca106%26uuid%3d%26state%3d_blhiln4sxnivvl0w45ksic66ucig23qh8irg98qeixmeppkguc0ym1snxn_khopadpyhdoka1y%26data%3dulnrnmk5wktyejr0ewjfyk1ldmtxa245mgvtyzjonfqxazj2zlducnewnkjrawvsmc11nnntsg8tbzbgyk5zyxhimwfmmul6u2ywzxztcjvjv1o3n2fhu3vxm3ftdxbqa0sxv19sa3vpcue%26b64e%3d2%26sign%3d8684b745d2403022a1e55a23c0b99afe%26keyno%3d0%26cst%3daiuy0dbwfj7ixge4wdyjqe3irxbpwiv4hcejwnusvtgirkuviu2g9oyzlaxyjf3cgql2sdts0r5gejl63im0t47ueiacxj2eurnmw4avteypm6cuplnlxwqwwm95ny9bwts8dk53nuwnm0fghyglijwl7rhwgxc8%26ref%3dorjy4mgprjk5bodnw0uvlrrd71vzw9kp5uqozpmtkcx5no9jvno6gwppwufkaj4w94jmrrkecwt5pbuwdfgu_jpgznv5ebu3ijchngo-e8wfu-bzyq7yzh0pwdy29wz9%26l10n%3dru%26cts%3d1530266349479%26mc%3d5.2060943816 1
+threeazi 1
+uueh 1
+month2of 1
+maybeppj 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 11
+english 5
+dictionary 5
+n0bg 1
+https 1
+resultcmc 1
+1kll 1
+threeazi 1
+uueh 1
+maybeppj 1
+month2of 1
+//yandex.ru/clck/jsredir%3ffrom%3dyandex.ru%253bsearch%253bweb%253b%253b%26text%3d%26etext%3d1834.pxhkbnfr3vynqmekpogjl5dqqsxmjiniuwyu2d-bevhn_db5plpbzrblrh_nrhrs.8baf47c5d89b45838fdc5da25e112472b05ca106%26uuid%3d%26state%3d_blhiln4sxnivvl0w45ksic66ucig23qh8irg98qeixmeppkguc0ym1snxn_khopadpyhdoka1y%26data%3dulnrnmk5wktyejr0ewjfyk1ldmtxa245mgvtyzjonfqxazj2zlducnewnkjrawvsmc11nnntsg8tbzbgyk5zyxhimwfmmul6u2ywzxztcjvjv1o3n2fhu3vxm3ftdxbqa0sxv19sa3vpcue%26b64e%3d2%26sign%3d8684b745d2403022a1e55a23c0b99afe%26keyno%3d0%26cst%3daiuy0dbwfj7ixge4wdyjqe3irxbpwiv4hcejwnusvtgirkuviu2g9oyzlaxyjf3cgql2sdts0r5gejl63im0t47ueiacxj2eurnmw4avteypm6cuplnlxwqwwm95ny9bwts8dk53nuwnm0fghyglijwl7rhwgxc8%26ref%3dorjy4mgprjk5bodnw0uvlrrd71vzw9kp5uqozpmtkcx5no9jvno6gwppwufkaj4w94jmrrkecwt5pbuwdfgu_jpgznv5ebu3ijchngo-e8wfu-bzyq7yzh0pwdy29wz9%26l10n%3dru%26cts%3d1530266349479%26mc%3d5.2060943816 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 9
+401 83 33283
+403 38 8208
+302 5 1220
+206 25 37370
+405 2 478
+406 202 52326
+407 23 9545
+301 45 11151
+404 1011 842288
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 143
+/editor/editor/filemanager/connectors/asp/connector.asp 1 -
+/Uploads/show/rose.php 1 -
+/editor/editor/filemanager/connectors/aspx/connector.aspx 1 -
+/FCKeditor3/editor/filemanager/connectors/php/connector.php 1 -
+/wp-content/plugins/wp-symposium/server/php/index.php 3 -
+/convert/index.php 2 -
+/FCKeditor3/editor/filemanager/connectors/aspx/connector.aspx 1 -
+/admin/FCKeditor/editor/filemanager/browser/default/connectors/asp/connector.asp 2 -
+/modules/modules/joomla-resize.php 1 -
+/FCKeditor/editor/filemanager/connectors/aspx/connector.aspx 2 -
+/FCKeditor/editor/filemanager/browser/default/connectors/asp/connector.asp 2 -
+/tmp.php 1 -
+//blog/wp-admin/install.php 1 -
+/editor/editor/filemanager/browser/default/connectors/asp/connector.asp 1 -
+/components/modules.php 1 -
+/plus/mytag_js.php 2 http://www.austinfarm.com/plus/mytag_js.php
+/wp-content/plugins/wp-mobile-detector/cache/db.php 3 -
+/wp-pols.php 1 -
+/libraries/phputf8/xost-locale.php 1 -
+/FCKeditor3/editor/filemanager/connectors/asp/connector.asp 1 -
+/admin/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 2 -
+/hxcdm/cdm/hxcdm.php 1 -
+/th1s_1s_a_4o4.html 30 http://www.google.com/url
+/user/register 3 -
+/Web_fckeditor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/FCKeditor/editor/filemanager/connectors/php/connector.php 2 -
+/layouts/modules.php 1 -
+/wp-content/themes/famous/style.css 1 http://austinfarm.com/wp-content/themes/famous/style.css
+/plus/ad_js.php 1 -
+/wp-content/plugins/wp-symposium/server/php/kPYJJPooZUTMYh.php 1 -
+/wordpress/wp-admin/install.php 1 -
+/FCKeditor/editor/filemanager/connectors/asp/connector.asp 2 -
+/counter 1 http://www.austinfarm.com/
+/wp-content/indes.php 1 -
+/wp-content/plugins/woocommerce-products-designer/admin/css/wpd-admin.css 1 -
+/data/admin/ver.txt 4 -
+/wp-admin/includes/fdsj399jdsf.php 1 -
+/libraries/sfn.php 1 -
+/wp-includes/Text/Diff/Engine/cache.php 1 -
+/get.php 1 -
+/wp-content/plugins/wp-symposium/server/php/QdgiloSxuztGvC.php 1 -
+/wp-content/plugins/temp.php 1 -
+/editor/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/license.php 1 -
+/media/media.php 1 -
+/imdex.php 1 -
+/ads.txt 65 -
+/wp-content/plugins/candidate-application-form/downloadpdffile.php 3 -
+/up.php 3 -
+/Web_fckeditor/editor/filemanager/browser/default/connectors/asp/connector.asp 1 -
+/administrator/index.php 1 -
+/modules/modules/modules.php 1 -
+/dcman/BaseManage/TemplatePath_Manage.aspx 1 -
+/js/close.gif 3 -
+/news/html/ 2 -
+/editor/editor/filemanager/connectors/php/connector.php 1 -
+/gbook/ 3 -
+/phpcms/base.php 1 -
+/Rose20180605075004.txt 1 -
+/apply/ 3 -
+/wp-json/wp/v2/users/ 12 -
+/info.htmIn 1 -
+/Web_fckeditor/editor/filemanager/connectors/asp/connector.asp 1 -
+/bbs/convert/index.php 2 -
+/sitemap.xml 3 -
+/robots.txt 510 -
+/wp-installation.php 1 -
+/FCKeditor/editor/filemanager/browser/default/connectors/aspx/connector.aspx 2 -
+/wp-includes/indes.php 1 -
+/FCKeditor3/editor/filemanager/browser/default/connectors/aspx/connector.aspx 1 -
+/wp-content/plugins/wp-mobile-detector/resize.php 3 -
+/dede/login.php 1 -
+/wp-sbb.php 1 -
+/admin/login.php 3 -
+//components/com_jce/jce.php 2 -
+/wp-content/plugins/kingcomposer/assets/frontend/css/kingcomposer.css 1 -
+/modules/modules/version.php 1 -
+/libraries/index.php 1 -
+/smalls.php 1 -
+/wp-content/plugins/wp-ecommerce-shop-styling/includes/download.php 3 -
+/temp.php 1 -
+/wp-content/plugins/wp-symposium/server/php/fZXnnzkyYyxwfx.php 1 -
+/FCKeditor/editor/filemanager/browser/default/connectors/php/connector.php 2 -
+/wp-content/plugins/simple-ads-manager/js/slider/tmpl.js 3 -
+/admin/FCKeditor/editor/filemanager/connectors/asp/connector.asp 2 -
+//wordpress/wp-admin/install.php 1 -
+/templets/default/style/dedecms.css 2 http://austinfarm.com
+/cache.php 2 -
+/wp-content/themes/mTheme-Unus/css/css.php 3 -
+/NewsType.asp 1 -
+/wp-content/plugins/./simple-image-manipulator/controller/download.php 3 -
+/Web_fckeditor/editor/filemanager/browser/default/connectors/aspx/connector.aspx 1 -
+/admin/images/cal_date_over.gif 4 -
+/Web_fckeditor/editor/filemanager/connectors/php/connector.php 1 -
+/utility/convert/index.php 2 -
+/admin/ 1 -
+/xmlrpz-sql.php 1 -
+/ytt.php 1 -
+/wp-content/plugins/recent-backups/download-file.php 3 -
+/apple-touch-icon.png 90 -
+/11.php 3 -
+/admin/FCKeditor/editor/filemanager/connectors/aspx/connector.aspx 2 -
+/admin/FCKeditor/editor/filemanager/connectors/php/connector.php 2 -
+/templates/system/css/system.css 3 -
+//dede/login.php 1 -
+/wp-content/themes/konzept/style.css 1 http://austinfarm.com/wp-content/themes/konzept/style.css
+//lib/smarty/plugins/modifier.config.php 1 -
+/redirect.php 1 -
+/config/AspCms_config.asp 1 -
+/editor/editor/filemanager/browser/default/connectors/aspx/connector.aspx 1 -
+/config.php 1 -
+/Web_fckeditor/editor/filemanager/connectors/aspx/connector.aspx 1 -
+/plugins/modules.php 1 -
+/\"%20+%20gaJsHost%20+%20\"google-analytics.com/ga.js 6 -
+/Administrator/FCKeditor/fckeditor.js 1 http://www.austinfarm.com
+/FCKeditor3/editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/util/login.aspx 2 -
+/search.php 1 -
+/wp-datas.php 1 -
+/apple-touch-icon-precomposed.png 89 -
+/eladm.php 1 -
+//wp-content/upgrade/theme-compat/popup-pomo.php 1 -
+/javascript:popUp('contactus.html') 3 -
+/modules/modules.php 1 -
+/wp-content/uploader.php 2 http://www.austinfarm.com/wp-content/uploader.php
+/user/register/ 3 -
+/configurationbak.php 1 -
+/admin/FCKeditor/editor/filemanager/browser/default/connectors/aspx/connector.aspx 2 -
+/wp-content/plugins/wptf-image-gallery/lib-mbox/ajax_load.php 3 -
+/configbak.php 1 -
+/wp-content/plugins/log.php 1 -
+/cod.php 1 -
+/wp-logs.php 1 -
+/modules/modules/path.php 1 -
+//old/wp-admin/install.php 1 -
+//wp/wp-admin/install.php 1 -
+/core/CHANGELOG.txt 1 -
+/overlay.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/upload.php 3 -
+/bbs/utility/convert/index.php 2 -
+/phpmyadmin/index.php 1 -
+/FCKeditor3/editor/filemanager/browser/default/connectors/asp/connector.asp 1 -
+/wp-version.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 574
+144.217.210.86 264 264 217863 20180603154531
+188.240.208.26 232 232 28374183 20180624172234
+146.185.223.112 218 218 933671 20180623194435
+75.151.57.114 210 210 168685 20180620145205
+96.69.20.133 202 202 164805 20180626163505
+46.118.155.165 132 132 455760 20180607114637
+37.59.178.104 117 117 436741 20180628193126
+68.191.57.81 114 114 492480 20180630202759
+194.87.236.223 52 52 0 20180630214208
+194.87.94.251 49 49 0 20180630214055
+40.77.189.84 0 1 2188 
+24.147.134.10 1 9 4320 20180629125026
+155.64.38.80 1 1 4320 20180601150858
+172.58.83.107 0 1 0 
+24.62.100.40 1 9 4320 20180622111343
+18.237.44.102 1 1 700 20180627222005
+71.10.220.105 20 36 217245 20180625194612
+166.137.125.32 0 1 61962 
+40.77.188.11 0 1 0 
+199.30.24.6 0 6 26269 
+138.246.253.5 2 2 0 20180623070435
+18.221.255.167 4 4 257506 20180620095512
+40.77.177.125 0 3 33786 
+194.67.210.77 33 33 0 20180630220241
+54.149.165.191 1 1 4320 20180620091416
+66.249.89.29 1 1 700 20180618055409
+35.231.249.194 2 2 8640 20180607145516
+159.203.98.50 1 1 4320 20180606053313
+185.236.130.120 45 45 0 20180630213836
+207.182.140.210 13 13 23919 20180611053348
+72.228.2.117 1 9 39427 20180608182108
+40.77.179.128 0 1 0 
+40.77.188.84 0 1 55479 
+185.107.47.215 1 1 4320 20180601153613
+104.246.120.116 1 3 4320 20180626123148
+199.30.25.114 1 12 216641 20180605081126
+40.77.189.86 0 1 0 
+64.246.165.140 1 1 4320 20180630161404
+192.99.35.121 1 1 4320 20180630193510
+67.172.218.55 1 3 4320 20180621205051
+88.99.63.132 1 1 4320 20180615191353
+184.154.36.174 10 10 28271 20180627085724
+18.191.192.212 1 1 4320 20180626012737
+66.102.7.31 2 2 8640 20180604125459
+14.215.176.138 1 1 4320 20180624034108
+40.77.189.39 0 1 0 
+91.219.239.114 6 6 24408 20180608040406
+202.46.50.180 1 1 4320 20180607112429
+40.77.190.64 0 1 749 
+195.22.127.140 1 1 4320 20180625071610
+40.77.189.150 0 1 439 
+40.77.190.216 0 4 34335 
+40.77.189.141 0 1 749 
+158.228.1.18 1 1 4320 20180613132059
+40.77.190.91 1 12 213399 20180601013604
+184.53.49.207 1 7 4320 20180617212253
+66.37.33.60 4 4 9287 20180615150533
+74.96.249.144 9 17 38880 20180630220432
+46.42.164.224 1 1 4320 20180606125133
+134.241.2.177 4 18 9287 20180625152904
+40.77.188.109 0 1 0 
+67.250.44.97 7 23 77475 20180619232941
+184.154.36.175 12 12 33768 20180626085048
+96.233.168.106 4 16 65997 20180621222345
+74.76.153.215 1 9 4320 20180606185320
+96.240.230.47 4 16 96404 20180616150910
+64.140.232.218 1 9 32219 20180626123458
+40.77.188.63 0 1 0 
+144.211.186.250 13 20 28434 20180628120926
+40.77.189.46 0 1 33786 
+40.77.189.213 0 3 63084 
+40.77.189.175 0 3 969 
+40.77.179.74 0 1 0 
+40.77.188.68 0 2 0 
+40.77.190.187 0 1 0 
+64.29.40.12 3 12 12960 20180627153915
+40.77.188.195 0 1 0 
+96.32.40.14 7 25 15758 20180623124106
+174.199.10.95 5 19 145085 20180615142259
+202.46.58.121 1 1 4320 20180630005731
+104.228.5.182 4 18 67398 20180630080723
+166.137.143.125 0 1 0 
+52.41.211.72 6 6 25920 20180622222625
+40.77.177.215 0 2 0 
+40.77.179.253 0 2 34535 
+71.168.82.250 6 17 226031 20180615205956
+24.60.230.179 3 11 5716 20180610183737
+96.42.172.103 1 9 39427 20180622071256
+40.77.190.16 1 3 3646 20180601015241
+40.77.189.230 0 1 2280 
+54.215.254.26 4 4 17280 20180610032254
+152.157.92.1 0 1 0 
+104.223.95.85 1 1 4320 20180620091231
+45.33.72.115 1 1 4320 20180629135022
+107.77.70.92 1 1 4320 20180625125955
+24.105.241.12 4 4 9287 20180630094027
+132.183.13.17 1 9 36044 20180607211426
+98.0.47.70 5 19 75017 20180627173851
+80.82.66.173 1 1 4320 20180625143704
+66.160.140.182 1 1 4320 20180612075542
+123.125.143.64 2 2 8640 20180605051714
+40.77.189.195 0 3 114120 
+106.120.160.109 1 1 4320 20180617195412
+73.248.125.73 14 44 378674 20180605171756
+209.124.171.94 1 1 4320 20180625161415
+40.77.177.38 0 1 0 
+66.196.23.171 0 1 0 
+87.106.126.34 2 2 8640 20180625000422
+24.186.162.22 4 5 43073 20180618151433
+40.77.189.158 0 8 33477 
+216.136.67.25 4 18 43073 20180628212616
+123.125.143.9 1 1 4320 20180625001725
+202.46.50.15 1 1 4320 20180628225228
+138.197.96.197 1 1 4320 20180610100938
+40.77.190.157 0 1 0 
+108.29.38.203 1 1 4320 20180628221453
+185.104.120.4 1 1 4320 20180601153612
+137.226.113.27 4 4 17280 20180630014054
+193.124.176.156 32 32 0 20180628212453
+192.198.91.205 1 1 4320 20180612081542
+37.61.204.204 10 10 27616 20180602022631
+40.77.190.109 0 8 0 
+104.236.71.187 5 5 7474 20180611090348
+40.77.188.37 1 1 1940 20180608005148
+40.77.188.220 0 1 0 
+82.118.242.240 6 6 25920 20180610061648
+172.250.66.140 8 34 265350 20180622000657
+40.77.189.142 0 3 0 
+199.244.30.114 0 1 22924 
+98.229.127.167 4 4 9287 20180623210105
+111.206.36.143 1 1 2327 20180624111236
+23.101.169.3 13 13 25472 20180627055124
+193.169.252.46 1 1 1812 20180625012917
+199.201.66.44 0 1 0 
+34.217.106.253 1 1 4320 20180617204820
+52.208.33.96 1 1 4320 20180612194901
+13.57.233.99 4 4 17280 20180630105643
+202.46.57.207 1 1 4320 20180626091700
+209.137.239.208 0 1 55479 
+52.59.102.42 1 1 700 20180624112720
+68.194.176.117 2 18 50955 20180604201812
+136.243.17.161 1 1 4320 20180602151842
+40.77.190.123 0 1 0 
+35.185.23.139 2 2 8640 20180601150644
+40.77.188.233 0 1 439 
+40.77.188.150 0 1 2280 
+40.77.188.223 0 2 33786 
+40.77.190.31 0 1 0 
+40.77.189.106 0 1 55479 
+40.77.190.219 0 1 0 
+40.77.190.24 0 1 0 
+35.162.70.167 4 4 17280 20180621210201
+67.164.55.172 1 3 11528 20180621152205
+40.77.189.98 0 1 2591 
+40.77.188.171 0 1 0 
+40.77.190.239 0 1 0 
+35.190.147.107 2 2 8640 20180614172128
+185.154.13.6 39 39 0 20180630202814
+209.126.106.147 6 6 11794 20180611092725
+193.124.179.180 33 33 0 20180628234828
+138.197.111.93 1 1 4320 20180604203649
+45.47.151.155 15 26 297934 20180607113048
+35.229.102.227 2 2 8640 20180621213414
+40.77.189.194 0 2 749 
+40.77.177.72 0 1 549 
+73.143.251.119 4 18 9287 20180627202342
+184.89.252.199 0 1 22924 
+40.77.188.15 0 1 55904 
+23.249.163.114 18 18 1781122 20180628082830
+166.137.102.60 4 18 73205 20180630104332
+178.159.37.11 1 1 4320 20180614130403
+40.77.188.255 0 1 0 
+163.153.11.7 4 14 131316 20180612093257
+178.63.101.134 1 1 0 20180628114314
+158.46.167.98 1 1 4320 20180607042259
+166.62.126.3 11 11 47520 20180617160046
+161.77.130.72 6 22 112806 20180613193701
+144.121.26.148 3 12 10077 20180622141541
+40.77.188.38 0 1 2188 
+40.77.177.151 0 11 175936 
+40.77.189.59 0 1 0 
+35.190.138.12 2 2 8640 20180616054226
+40.77.188.214 0 1 0 
+66.102.7.208 1 1 4320 20180601114520
+35.196.149.251 2 2 8640 20180605113342
+83.136.45.123 0 1 0 
+123.125.143.193 1 1 4320 20180630233712
+40.77.189.82 0 1 33786 
+52.53.201.78 5 5 21600 20180629225913
+108.214.48.37 1 1 4320 20180610095846
+178.159.43.212 37 37 0 20180630214406
+40.77.189.48 0 1 2591 
+40.77.179.67 1 4 1940 20180605084349
+40.77.179.131 0 9 0 
+176.10.99.200 6 6 24408 20180608040414
+172.58.40.79 0 1 0 
+38.100.21.64 10 10 19457 20180615171205
+74.209.21.228 1 1 4320 20180622221245
+66.30.143.231 4 4 9287 20180621224829
+40.77.188.79 0 1 2591 
+208.87.233.140 3 3 4967 20180624103338
+106.120.160.114 1 1 4320 20180617195405
+184.74.24.46 8 28 137533 20180627150757
+73.128.28.186 2 2 7119 20180615103107
+104.129.65.214 1 9 4320 20180620104852
+72.250.155.112 0 1 55479 
+183.83.70.105 0 1 0 
+67.158.178.236 2 10 8640 20180601205551
+72.182.60.80 1 9 39427 20180618220800
+40.77.179.236 0 4 65541 
+69.58.178.57 3 3 6067 20180609143027
+40.77.189.66 0 1 0 
+40.77.188.221 0 3 969 
+40.77.188.36 0 1 55479 
+40.77.188.6 0 2 0 
+40.77.188.158 0 9 0 
+94.130.182.104 6 6 24408 20180608040411
+38.242.2.98 1 9 4320 20180608092134
+137.100.133.30 1 9 37797 20180614100742
+40.77.189.74 0 1 0 
+139.81.199.25 1 1 4320 20180613210214
+40.77.190.206 0 1 2737 
+72.229.234.11 5 21 142248 20180624133509
+199.30.25.208 1 6 2665 20180612151231
+192.111.219.35 4 18 103921 20180604150527
+40.77.188.31 0 1 61962 
+40.77.189.24 0 1 0 
+68.129.168.167 4 18 67398 20180625234318
+80.93.187.145 1 1 4320 20180622203202
+40.77.178.20 1 4 60088 20180613102037
+73.238.60.19 12 37 204062 20180624203011
+96.56.82.90 28 28 120960 20180629121058
+69.164.145.168 3 11 12960 20180618071528
+180.190.198.53 3 12 10077 20180629023500
+40.77.190.169 0 11 175936 
+80.229.242.89 1 1 4320 20180615131630
+40.77.188.61 0 2 0 
+24.38.97.10 1 2 11528 20180622164919
+40.77.189.179 0 1 0 
+47.20.99.137 1 9 4320 20180625190207
+72.79.217.13 1 9 37101 20180617160526
+174.202.21.196 1 9 4320 20180629214339
+96.32.22.63 2 2 8640 20180604114348
+72.35.165.37 6 12 43720 20180624195437
+40.77.188.209 0 1 0 
+207.38.84.190 1 1 4320 20180603023403
+174.225.0.72 3 12 100350 20180618232817
+202.46.49.208 1 1 4320 20180610042538
+40.77.190.225 0 1 573 
+192.3.112.34 1 1 4320 20180606185743
+35.162.175.82 1 1 700 20180624113616
+40.77.190.9 0 1 55904 
+138.197.96.199 1 1 4320 20180617043932
+69.120.149.230 1 9 37797 20180606083403
+24.90.198.222 4 18 9287 20180624144900
+121.112.212.191 6 24 139385 20180602121447
+23.106.253.97 1 1 4320 20180607062335
+199.30.25.216 0 11 33786 
+40.77.190.67 0 1 439 
+138.68.73.215 2 2 4320 20180628135608
+13.56.250.235 1 1 4320 20180617184212
+40.77.190.107 0 1 0 
+40.77.189.185 0 1 0 
+40.77.188.157 0 1 0 
+198.179.137.201 4 16 9287 20180626160848
+108.54.250.98 1 9 4320 20180629171025
+98.254.122.152 2 4 16375 20180626224536
+64.209.132.7 9 9 38880 20180629114605
+35.237.2.180 2 2 8640 20180627043459
+72.52.75.27 2 2 8640 20180601185508
+104.228.11.186 2 2 1400 20180613172454
+40.77.188.81 0 1 0 
+40.77.189.176 0 2 2591 
+35.196.106.72 2 2 8640 20180611192542
+40.77.189.18 1 1 2675 20180609000840
+97.33.75.158 3 12 66803 20180618110907
+23.80.151.222 1 1 4320 20180617233024
+210.209.93.167 1 1 4320 20180617195500
+40.77.179.120 1 4 1940 20180610173131
+146.200.110.198 1 9 34452 20180603142025
+104.246.1.186 1 9 11528 20180610085149
+202.46.56.67 1 1 4320 20180611231522
+167.114.172.224 7 7 16114 20180622074126
+40.77.190.193 0 2 3030 
+176.31.64.186 2 2 3624 20180620134642
+68.14.133.51 3 5 63078 20180627220757
+40.77.189.122 0 1 0 
+71.83.49.202 2 2 8640 20180606132609
+117.24.36.168 1 1 4320 20180616145846
+192.3.105.198 7 7 16114 20180606043129
+40.77.190.22 2 10 6960 20180607110111
+40.77.190.224 0 1 549 
+104.251.82.39 1 1 4320 20180627160449
+75.67.161.45 4 10 105658 20180602175600
+86.121.210.120 1 1 4320 20180609053021
+188.166.98.249 5 5 2100 20180624115515
+173.9.73.193 0 1 22924 
+24.194.93.32 10 28 293032 20180609084640
+73.119.196.180 1 9 4320 20180622224441
+40.77.188.146 0 1 0 
+107.178.195.146 1 1 700 20180624103337
+185.220.101.32 6 6 24408 20180608040414
+40.77.178.207 0 2 1176 
+174.225.14.52 4 18 105658 20180613100912
+216.218.222.14 1 1 4320 20180621041923
+40.77.188.32 0 2 527 
+40.77.188.141 1 20 247612 20180616094851
+40.77.189.149 0 1 0 
+40.77.188.123 0 1 0 
+104.196.210.142 2 2 8640 20180617172054
+108.26.252.209 4 10 105658 20180619011727
+77.220.214.180 47 47 0 20180630213237
+149.202.72.198 1 1 4320 20180618074615
+204.79.180.2 1 1 1940 20180604224051
+195.133.145.199 45 45 0 20180630214207
+68.42.232.82 1 8 11528 20180610165421
+137.226.113.28 6 6 25920 20180630014412
+49.32.90.93 2 2 6322 20180617025502
+40.77.188.170 0 1 61962 
+40.77.190.205 0 1 55479 
+13.57.220.0 7 7 30240 20180619101639
+174.62.136.215 1 9 39427 20180611213153
+202.46.57.24 1 1 4320 20180620035840
+35.231.209.94 2 2 8640 20180608205319
+40.77.178.218 0 8 38254 
+52.37.122.200 1 1 700 20180624113602
+40.77.188.13 1 12 177876 20180610230634
+40.77.189.118 1 1 1940 20180616105332
+199.30.24.132 0 8 7208 
+66.108.101.50 7 21 46557 20180620051702
+108.8.230.74 1 9 37171 20180612224159
+73.194.53.151 6 20 111507 20180627212956
+218.92.147.30 4 4 0 20180622092818
+40.77.189.57 0 1 573 
+51.15.138.248 1 1 4320 20180622171814
+202.46.57.183 1 1 4320 20180614010221
+40.77.189.104 0 2 33786 
+178.203.207.135 1 1 4320 20180601032426
+185.198.164.174 1 1 4320 20180604210611
+99.125.177.27 0 1 0 
+40.77.189.35 0 1 527 
+173.22.247.31 0 1 0 
+40.77.188.242 0 1 549 
+104.236.102.83 5 5 7474 20180601122807
+180.251.216.252 2 2 6322 20180609094111
+171.13.14.145 1 1 4320 20180617195420
+74.141.173.182 4 14 70135 20180614163415
+40.77.188.87 1 3 60051 20180610093710
+180.153.236.109 1 1 4320 20180616091325
+66.160.140.183 7 7 16114 20180630181023
+5.196.54.215 1 1 1812 20180628153208
+155.201.42.76 1 2 4320 20180627111320
+40.77.189.89 0 1 0 
+70.94.249.253 1 1 2962 20180621100211
+66.249.89.31 1 1 700 20180618055409
+40.77.190.247 0 1 0 
+40.77.189.234 0 2 0 
+193.90.12.117 1 1 4320 20180604164833
+202.46.53.126 1 1 4320 20180615201400
+94.130.167.123 1 1 4320 20180626154837
+24.62.102.149 1 9 16503 20180620110107
+193.169.252.17 3 3 5436 20180616205335
+40.77.188.136 0 8 0 
+40.77.178.105 0 1 0 
+40.77.189.116 0 1 58111 
+24.253.11.234 10 10 7000 20180620164407
+18.188.87.121 1 1 4320 20180609190058
+40.77.190.231 0 3 58111 
+184.94.240.92 16 16 26460 20180611213829
+40.77.188.117 0 6 0 
+5.79.131.103 10 10 43200 20180612041511
+185.220.101.15 1 1 4320 20180603133356
+40.77.189.109 0 1 749 
+174.220.22.22 4 18 39419 20180619053603
+54.90.219.83 1 1 4320 20180610115940
+40.77.189.72 0 2 549 
+64.246.178.34 1 1 4320 20180612170912
+40.77.189.30 0 1 0 
+46.4.74.42 2 2 0 20180627205704
+40.77.190.211 0 1 0 
+40.77.189.107 0 1 55904 
+40.77.188.71 0 1 0 
+40.77.188.28 0 1 0 
+40.77.188.252 0 1 0 
+66.102.7.174 1 1 4320 20180605203009
+34.241.248.234 2 2 8640 20180613010051
+40.77.188.237 0 1 0 
+50.42.43.26 14 14 60480 20180614080453
+108.20.247.163 4 4 9287 20180627214734
+202.46.57.29 1 1 4320 20180614221933
+40.77.189.177 0 1 0 
+178.137.85.118 2 2 8640 20180601112905
+185.125.219.134 32 32 0 20180628233254
+104.236.80.140 1 1 4320 20180618074053
+40.77.189.40 0 1 1176 
+40.77.179.11 0 2 1176 
+40.77.189.95 0 2 62489 
+99.189.116.97 7 25 249805 20180628164453
+161.77.130.12 4 17 50281 20180628154308
+40.77.179.60 0 2 56477 
+104.129.194.117 1 9 4320 20180612140547
+68.129.123.209 8 36 76685 20180629105530
+67.242.197.28 1 8 4320 20180627150228
+35.196.220.11 2 2 8640 20180608203557
+128.103.193.204 8 23 16159 20180625111830
+47.106.118.124 1 9 39427 20180612130015
+108.182.22.95 2 2 8640 20180625111815
+138.68.180.18 1 1 4320 20180627023857
+159.203.92.176 5 5 7474 20180613055701
+169.54.92.152 5 5 13808 20180625172259
+74.76.233.228 4 18 128582 20180614090812
+69.171.240.82 1 1 4320 20180620015518
+40.77.190.97 0 4 33786 
+32.218.68.110 4 18 101016 20180623204926
+35.233.7.58 5 5 7474 20180629181537
+54.226.181.186 1 1 4320 20180620105005
+166.137.252.121 17 26 188938 20180608215759
+24.102.244.122 4 12 9287 20180602190228
+220.181.132.198 1 1 4320 20180617195420
+40.77.189.183 0 3 749 
+40.77.178.77 0 2 0 
+180.153.236.67 1 1 4320 20180604215733
+40.77.190.184 0 1 33786 
+111.206.36.10 2 2 2640 20180624111234
+40.77.189.81 0 1 55904 
+192.3.112.109 1 1 4320 20180608072619
+184.154.36.172 8 8 24648 20180619085226
+120.63.214.232 2 2 6322 20180625085053
+112.5.248.235 1 1 4320 20180630135447
+202.46.48.191 1 1 4320 20180621052401
+72.228.11.199 4 4 9287 20180609093323
+40.77.190.78 0 2 0 
+67.82.50.255 5 19 18717 20180629130633
+24.194.24.178 1 9 34452 20180625110543
+174.199.18.37 1 1 4320 20180630122304
+185.234.217.72 2 2 8640 20180608014130
+40.77.179.106 1 1 1489 20180629060646
+40.77.188.35 0 1 0 
+180.153.236.181 1 1 4320 20180616091326
+46.188.42.223 1 9 39427 20180613085218
+138.197.71.208 2 2 4320 20180603060827
+178.159.39.237 42 42 0 20180630213237
+174.112.81.121 2 4 8640 20180626150042
+40.77.178.227 1 5 38926 20180607050005
+108.8.238.151 6 15 44777 20180608203012
+40.77.189.54 0 1 0 
+104.236.99.28 5 5 7474 20180625073727
+35.195.210.54 5 5 7474 20180601012331
+173.68.145.233 1 3 4320 20180626185350
+40.77.189.140 0 2 2591 
+65.55.210.85 1 1 1940 20180610190115
+40.77.189.7 0 3 3889 
+212.83.163.210 3 3 2515 20180621202557
+24.187.156.168 1 1 4320 20180623204031
+40.77.188.3 0 1 0 
+40.77.189.20 0 2 56653 
+204.79.180.22 1 1 4320 20180602020359
+134.119.187.211 3 3 7944 20180622212457
+67.86.8.161 4 15 135041 20180610095838
+52.200.221.20 2 2 8640 20180620094307
+108.21.57.217 1 3 4320 20180617151621
+24.194.17.136 4 18 9287 20180622100305
+40.77.189.92 0 1 0 
+40.77.178.47 0 1 0 
+185.61.149.214 1 1 700 20180624103338
+24.194.82.112 1 1 4320 20180602141025
+206.180.165.147 1 1 4320 20180613222334
+173.82.141.238 1 1 4320 20180626174454
+37.187.94.86 6 6 24408 20180608040404
+73.47.238.200 1 9 37797 20180602140607
+144.76.58.229 1 1 4320 20180622222133
+139.59.143.163 11 11 22419 20180628051120
+45.55.250.95 5 5 7474 20180619063634
+77.220.213.173 46 46 0 20180630213237
+205.166.145.254 1 1 4320 20180613135509
+107.77.76.50 4 18 100875 20180601091132
+47.200.106.19 8 34 20078 20180621074649
+40.77.188.224 0 7 0 
+108.26.195.248 18 55 311606 20180625182333
+166.137.252.89 4 18 103612 20180616221624
+40.77.177.53 1 1 2962 20180614013414
+40.77.188.106 1 1 2962 20180616105332
+31.13.114.7 1 1 4320 20180604211908
+158.46.163.77 1 1 4320 20180620231416
+8.28.16.254 3 3 10452 20180602190436
+40.77.189.201 0 1 2280 
+40.77.189.71 1 3 37868 20180621040502
+64.62.252.169 15 15 25573 20180625084229
+193.124.190.64 33 33 0 20180628212453
+40.77.189.164 1 10 42953 20180605082540
+24.194.17.145 13 33 29821 20180630161515
+24.151.93.37 1 9 34452 20180629171958
+220.181.108.113 0 1 0 
+40.77.188.205 0 2 1122 
+40.77.190.245 0 1 0 
+24.194.26.127 7 7 14254 20180630231224
+40.77.189.167 0 1 0 
+66.249.83.86 2 2 8640 20180626084610
+18.111.77.201 1 9 39427 20180613121437
+40.77.188.184 0 1 0 
+50.204.222.69 6 12 76038 20180625112124
+174.225.138.76 4 20 216859 20180627182651
+184.154.36.173 12 12 36740 20180620085245
+174.199.0.235 4 4 9287 20180618111451
+40.77.189.241 0 1 0 
+40.77.179.214 0 1 2280 
+138.197.111.27 1 1 4320 20180624135202
+123.30.235.19 10 10 147326 20180616073039
+97.99.3.243 0 1 22924 
+40.77.188.197 0 1 0 
+216.227.82.100 2 2 8640 20180609165753
+96.240.231.179 6 6 9934 20180624195747
+123.125.143.154 0 8 0 
+40.77.179.179 0 1 1176 
+51.15.34.228 1 1 4320 20180602061359
+40.77.190.0 0 1 749 
+95.181.179.221 1 1 4320 20180609101321
+123.125.143.26 0 8 30132 
+178.232.83.35 1 3 11528 20180616112144
+204.52.175.114 1 9 4320 20180628110152
+100.2.221.227 7 17 14254 20180617073054
+40.77.189.252 0 1 2188 
+185.209.20.147 42 42 0 20180630213237
+205.173.24.4 2 10 40182 20180601150909
+67.186.130.7 4 10 104360 20180630224613
+204.79.180.6 1 1 707 20180604224050
+40.77.179.16 0 1 0 
+88.198.43.207 1 1 4320 20180602151842
+178.140.118.127 1 1 4320 20180629061143
+40.77.188.91 0 1 0 
+40.77.188.156 0 2 89265 
+40.77.177.36 0 1 0 
+137.226.113.26 4 4 17280 20180628140536
+184.154.36.176 18 18 52770 20180630085430
+96.233.55.116 4 18 139486 20180621133630
+217.69.2.86 8 8 34560 20180607005329
+73.35.160.254 0 1 0 
+40.77.189.36 0 2 34313 
+172.87.222.87 3 3 25992 20180604195009
+73.89.210.200 11 32 334728 20180623185118
+40.77.190.5 1 1 1940 20180602201917
+182.18.140.163 6 6 25920 20180624215115
+40.77.179.183 0 1 0 
+185.5.249.185 35 35 0 20180630220241
+40.77.188.21 0 2 0 
+35.160.255.251 1 1 4320 20180612203517
+40.77.188.74 0 1 0 
+73.6.98.65 2 2 0 20180628213555
+40.77.188.144 0 1 0 
+202.46.52.206 1 1 4320 20180625041945
+40.77.188.105 0 1 0 
+64.62.252.164 1 1 4320 20180622103535
+220.181.132.196 1 3 4320 20180617195425
+195.133.201.163 42 42 0 20180630214055
+18.237.18.69 2 2 5020 20180620071656
+72.168.128.109 1 1 4320 20180625211808
+159.203.25.3 4 4 0 20180616160833
+66.160.140.180 2 2 8640 20180610135115
+40.77.188.42 0 1 0 
+185.236.130.56 45 45 0 20180630213836
+206.130.130.230 0 1 22924 
+40.77.189.11 1 10 41931 20180627091648
+40.77.189.62 0 1 0 
+202.46.56.11 1 1 4320 20180612164830
+192.95.30.29 1 1 2 20180626135330
+193.106.30.99 3 3 12960 20180624172558
+180.169.191.142 1 1 4320 20180628073721
+40.77.190.196 0 1 61962 
+40.77.189.222 0 1 0 
+69.195.63.158 2 10 8640 20180609164730
+115.239.212.132 1 1 4320 20180603164508
+46.229.168.50 1 1 4320 20180614122101
+40.77.188.103 0 1 0 
+40.77.190.73 0 1 0 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20180601 84 144 543024 58
+20180602 65 125 553002 43
+20180603 320 337 325030 52
+20180604 42 65 250471 32
+20180605 311 378 1779415 23
+20180606 49 76 342608 35
+20180607 359 393 29041640 44
+20180608 116 171 530788 64
+20180609 176 212 872637 38
+20180610 60 123 536111 43
+20180611 71 86 127593 40
+20180612 68 116 340286 50
+20180613 51 120 790655 34
+20180614 51 86 281908 42
+20180615 77 121 785225 40
+20180616 61 97 408271 42
+20180617 72 134 419335 50
+20180618 72 132 350471 51
+20180619 65 110 291221 47
+20180620 275 307 624386 49
+20180621 51 111 605876 38
+20180622 82 202 941622 41
+20180623 89 168 844318 56
+20180624 107 193 571551 66
+20180625 104 222 885287 44
+20180626 271 329 1346229 46
+20180627 72 154 599836 47
+20180628 91 161 1381422 42
+20180629 36 106 184751 21
+20180630 75 149 438444 34
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 1
+5mn-15mn 8
+2mn-5mn 12
+30s-2mn 22
+15mn-30mn 4
+0s-30s 1260
+30mn-1h 5
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 24
+/ 1429 2946240 1229 1107
+/xmlrpc.php 933 31265299 3 11
+/wp-login.php 449 1570576 4 7
+/MenuBar.html 147 285180 16 25
+/info.htm 134 92400 29 20
+/InfoFrame.html 96 223392 2 59
+/history.htm 38 37202 3 1
+/berrylinks.htm 34 24038 6 12
+/recipes.htm 31 23808 1 8
+/HistoryFrame.html 27 95904 3 13
+/index.php/Home/AppUpload/commentUpload 1 12996 0 1
+/RecipeText.html 13 34775 1 3
+//wp-admin/admin-ajax.php 1 2 1 1
+/Muffins.html 16 23824 2 5
+/contactus.html 20 36240 7 10
+/BerryLinksFrame.html 23 68126 4 14
+/FarmMap.htm 4 2896 0 4
+/wp-includes/wlwmanifest.xml 10 10530 1 0
+/wp-admin/admin-ajax.php 3 6 0 0
+/index.php 1 12996 0 0
+/Sauce.html 2 2804 0 2
+/Cornbread.html 3 4527 0 3
+/formbuilder/web/forms/thanks.htm 5 845 0 3
+/Cake.html 3 4806 0 3
+END_SIDER

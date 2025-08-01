@@ -1,0 +1,1174 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201506 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2553                
+POS_VISITOR 23046               
+POS_DAY 38638               
+POS_DOMAIN 3417                
+POS_LOGIN 3650                
+POS_ROBOT 3833                
+POS_WORMS 4815                
+POS_EMAILSENDER 4946                
+POS_EMAILRECEIVER 5089                
+POS_SESSION 39483               
+POS_SIDER 39692               
+POS_FILETYPES 5224                
+POS_OS 5376                
+POS_BROWSER 5588                
+POS_SCREENSIZE 6334                
+POS_UNKNOWNREFERER 6408                
+POS_UNKNOWNREFERERBROWSER 7954                
+POS_ORIGIN 8745                
+POS_SEREFERRALS 8894                
+POS_PAGEREFS 9100                
+POS_SEARCHWORDS 13033               
+POS_KEYWORDS 13344               
+POS_MISC 2217                
+POS_ERRORS 13559               
+POS_CLUSTER 3506                
+POS_SIDER_404 13737               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150701001351 10599 1970152 34365760306
+FirstTime 20150601004104
+LastTime 20150630221214
+LastUpdate 20150701022318 10599 10363 235 0 0
+TotalVisits 648                 
+TotalUnique 375                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 406                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 1 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 48 95 586007 42 43 96412
+1 43 52 194775 106 114 299215
+2 41 57 195846 55 56 117511
+3 3415 3445 12199320 81 85 181764
+4 46 63 287061 62 71 165678
+5 34 56 281030 55 61 230631
+6 48 97 436650 115 122 225662
+7 47 63 215328 67 76 206043
+8 135 292 2081737 663 669 1110495
+9 99 298 2491880 104 110 321411
+10 55 109 909751 91 92 200298
+11 49 142 970720 89 93 194912
+12 63 213 1597171 108 115 243315
+13 60 222 1800030 125 174 286720
+14 77 230 1680814 100 104 193430
+15 63 174 1138981 86 95 296725
+16 69 214 1483439 60 72 152630
+17 66 175 1145516 82 85 238203
+18 89 250 2100068 76 86 297309
+19 98 188 1021225 48 70 143833
+20 136 239 1299720 77 87 368031
+21 94 216 1650578 77 85 510572
+22 72 192 1417368 52 71 153619
+23 56 113 533645 51 55 179775
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 5003 7195 37718660
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 6606 20150616084659
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 24
+spider 500 816219 20150630084728 0
+googlebot 367 2050545 20150630223524 0
+bot[+:,\.\;\/\\-] 209 897415 20150630173827 0
+baiduspider 176 585479 20150630234342 0
+java 102 233652 20150629094411 0
+wordpress 58 3500 20150628191933 0
+yandex 55 170977 20150630095417 0
+slurp 39 73009 20150623204248 0
+sogou 27 113027 20150628215839 0
+no_user_agent 25 99360 20150629030132 0
+exabot 22 85887 20150630035355 0
+ia_archiver 3 6832 20150626114726 0
+seznambot 9 70084 20150625173243 0
+mail\.ru 2 2126 20150605003157 0
+[+:,\.\;\/\\-]bot 3 4320 20150625230732 0
+robot 14 36035 20150627055430 0
+cscrawler 1 4320 20150629092336 0
+python 2 8640 20150612042610 0
+surveybot 2 8640 20150625152235 0
+msiecrawler 1 4320 20150610185748 0
+netcraft 3 4320 20150609005149 0
+msnbot\-media 17 441693 20150615091537 0
+nutch 3 8185 20150628032107 0
+crawl 18 38109 20150630172422 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 5
+php 3783 13109275 0 0
+html 979 3328253 0 0
+jpg 663 18498510 0 0
+htm 241 184959 0 0
+gif 1529 2597663 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 17
+winxp 419
+winlong 92
+win2000 24
+winvista 255
+win95 3
+wince 1
+win2003 25
+unix 29
+winnt 9
+linuxubuntu 7
+win98 4
+linux 230
+winme 3
+macosx 1686
+win16 1
+Unknown 74
+win2008 4333
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 52
+msie6.0 100
+webcapture 1
+firefox3.6 1
+firefox4.0.1 18
+chrome 1294
+firefox26.0 4
+netscape5 8
+firefox18.0 3367
+firefox4.0 1
+firefox34.0 31
+msie11 2
+msie3.02 1
+firefox31.0 4
+netscape4.76 4
+msie8.0 25
+firefox13.0.1 1
+firefox6.0.2 4
+netscape0.91 1
+msie7.0 22
+msie2.0 1
+wget 1
+msie5.0 3
+msie9.0 67
+Unknown 19
+firefox27.0 2
+firefox11.0 1
+firefox32.0 68
+netscape4.61 2
+opera 33
+libwww 1
+firefox29.0 228
+firefox3.6.2 1
+firefox38.0 189
+msie5.5 8
+firefox7.0.1 2
+firefox12.0 2
+netscape4.79 3
+netscape0.6 1
+firefox25.0 1
+mozilla 228
+netscape5.0 5
+firefox14.0.1 9
+firefox3.6.28 4
+msie10.0 13
+firefox6.0 5
+firefox3.6.3 2
+firefox36.0 26
+firefox10.0.2 2
+firefox8.0.1 97
+firefox35.0 18
+firefox3.6.8 1
+safari 1263
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 23
+Mozilla/5 20150617032121
+Mozilla/5.0_(compatible;_SiteExplorer/1.0b;__http://siteexplorer.info/) 20150624073853
+Mozilla/0.91_Beta_(Windows) 20150603163237
+Mozilla/5.0_(compatible;_Lipperhey-Kaus-Australis/5.0;__https://www.lipperhey.com/en/about/) 20150629010836
+Opera/9.80_(J2ME/MIDP;_Opera_Mini/4.2.23449/36.2464;_U;_en)_Presto/2.12.423_Version/12.16 20150629103813
+Mechanize/2.7.2_Ruby/2.1.3p242_(http://github.com/sparklemotion/mechanize/) 20150603085649
+http://www.nominet.org.uk/privacypolicy 20150619114350
+Mozilla/0.6_Beta_(Windows) 20150615170729
+Mozilla/5.0_(compatible;_PageAnalyzer/1.5;) 20150630083817
+Mozilla/5.0_(compatible;_Add_Catalog/2.1;) 20150621152511
+Mozilla/4.0_(compatible;_Synapse) 20150609191810
+Mozilla/4.0_(compatible;_Blog_Search;) 20150628130426
+Mozilla/3.0_(compatible;_WebCapture_2.0;_Auto;_Windows) 20150603102200
+facebookexternalhit 20150623161958
+LWP::Simple/5.827_libwww-perl/5.833 20150623042011
+Microsearch.ru_Bot_1.3;http://microsearch.ru/webmasters 20150621173317
+WWW-Mechanize/1.74 20150607062523
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150629205646
+Mozilla/5.0_(en-us)_AppleWebKit/534.14_(KHTML,_like_Gecko;_Google_Wireless_Transcoder)_Chrome/9.0.597_Safari/534.14 20150617192053
+izsearch.com 20150603144008
+Goose/1.0.25 20150607210523
+Mozilla/4.0_(compatible;) 20150629114417
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150602191730
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 11
+GoogleEarth/7.1.5.1557(Macintosh;Mac_OS_X_(10.10.3);en;kml:2.2;client:Pro;type:default) 20150603202018
+facebookexternalhit 20150623161958
+Microsearch.ru_Bot_1.3;http://microsearch.ru/webmasters 20150621173317
+Mechanize/2.7.2_Ruby/2.1.3p242_(http://github.com/sparklemotion/mechanize/) 20150603085649
+http://www.nominet.org.uk/privacypolicy 20150619114350
+WWW-Mechanize/1.74 20150607062523
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150629205646
+Goose/1.0.25 20150607210523
+izsearch.com 20150603144008
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150602191730
+Airmail_2.1_rv:303_(Macintosh;_Mac_OS_X_10.10.3;_en_HK) 20150628040715
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 3959 3987
+From1 5 5
+From2 172 181
+From3 220 229
+From4 647 2793
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 6
+google 161 170
+baidu 4 4
+aol 1 1
+yandex 3 3
+ask 2 2
+yahoo 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 122
+http://100dollars-seo.com/try.php 13 13
+http://buttons-for-your-website.com 10 10
+http://www.farmfresh.org/food/farm.php 9 9
+http://www.agmrc.org/commodities__products/fruits/blueberries/ 8 8
+http://www.bing.com/search 5 5
+http://berkshiregrown.org/map-o-licious/ 4 4
+http://www.promoforum.ru 4 4
+http://doska-vsem.ru 3 3
+http://pochemychka.net 3 3
+http://altermix.ua 3 3
+http://semaltmedia.com 1 1
+http://aruplighting.com 1 1
+http://novosti-hi-tech.ru 2 2
+http://www.uasb.ru 1 1
+http://sledstvie-veli.net 2 2
+http://autovideobroadcast.com 1 1
+http://viparenda.kz/ru/ 1 1
+http://red-chair.net 1 1
+http://www.farmerdirect2you.com/farms-MA.aspx 1 1
+http://www.amt-k.ru 2 2
+http://elartedesanarte.com/wp-content/themes/echelon/lib/scripts/dl-skin.php 1 1
+http://getxd.com 2 2
+http://baladur.ru 1 1
+http://mebelcomplekt.ru 1 1
+http://online-hit.info 2 2
+http://www.rospromtest.ru 1 1
+http://taihouse.ru 1 1
+http://imperiafilm.ru 1 1
+http://www.artparquet.ru 1 1
+http://uplift.io 1 1
+http://xn----8sbhefaln6acifdaon5c6f4axh.xn--p1ai 1 1
+http://girlporn.ru 1 1
+http://rcb101.ru 1 1
+http://mirtorrent.net 2 2
+http://psa48.ru 1 1
+http://pornhub-ru.com 1 1
+http://android-style.com 1 1
+http://sady-urala.ru 2 2
+http://dostavka-v-krym.com 2 2
+http://pricheski-video.com 3 3
+http://www.gkvector.ru 2 2
+http://mir-betting.ru 1 1
+http://microsearch.ru/webmasters 1 1
+http://pozdravleniya-c.ru 2 2
+http://bag77.ru 1 1
+http://tattooha.com 1 1
+http://xn----7sbho2agebbhlivy.xn--p1ai 2 2
+http://www.qwesa.ru 1 1
+http://www.portnoff.od.ua 1 1
+http://avkzarabotok.info 1 1
+http://xn--80adaggc5bdhlfamsfdij4p7b.xn--p1ai 3 3
+http://akv.kz/ru/ 1 1
+http://ktm.afora.ru 1 1
+http://euromasterclass.ru 1 1
+http://dojki-hd.com 2 2
+http://conciergegroup.org 1 1
+http://youporn-ru.com 1 1
+http://viel.su 1 1
+http://www.knigonosha.net 1 1
+http://www.osoznanie-narkotikam.net 2 2
+http://eurosamodelki.ru 1 1
+http://cartechnic.ru 1 1
+http://www.ringporno.com 1 1
+http://bizru.info 3 3
+http://www.micasainvest.com 1 1
+http://aviva-limoux.com 1 1
+http://bif-ru.info 1 1
+http://allknow.info 1 1
+http://niki-mlt.ru 1 1
+https://reversing.cc 2 2
+http://allwomen.info 1 1
+http://video-woman.com 1 1
+http://solnplast.ru 1 1
+http://bristolhotel.com.ua 2 2
+http://konkursov.net 1 1
+http://videos-for-your-business.com 2 2
+http://vodaodessa.com 3 3
+http://cubook.supernew.org 1 1
+http://djekxa.ru 2 2
+http://forsex.info 2 2
+http://boleznikogi.com 1 1
+http://kinopolet.net 2 2
+http://sohoindia.net 1 1
+http://azartclub.org 2 2
+http://www.spravka130.ru 3 3
+http://web-betting.ru 1 1
+http://www.ziuaveche.ro/international/basarabia/colaborare-pe-prut-pentru-stoparea-contrabandei-cu-tigari-8496.html/ 1 1
+http://sosdepotdebilan.com 1 1
+http://best-seo-offer.com/try.php 2 2
+http://fsalas.com 1 1
+http://siteripz.net 3 3
+http://tomck.com 1 1
+http://edibleberkshires.com/summer-2012/pick-your-own-farms-and-farm-stands/ 3 3
+http://sibecoprom.ru 1 1
+http://bluerobot.info/nw2/frykikirevygu 1 1
+http://mobilemedia.md 1 1
+http://salutmontreal.com 2 2
+http://www.arendakvartir.kz 1 1
+http://www.akuhni.by 1 1
+http://investpamm.ru 1 1
+http://www.ispaniya-costa-blanca.ru 3 3
+http://buyantiviralwp.com 1 1
+http://arkkivoltti.net 1 1
+http://ecomp3.ru 3 3
+http://goodprotein.ru 3 3
+http://pornoforadult.com 1 1
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 8
+http://ooo-olni.ru 1 1
+http://magazinlab.ru 1 1
+http://petrovka-online.com 1 1
+http://xjrul.com 2 2
+http://rapevideosmovies.com 1 1
+http://forex-procto.ru 1 1
+http://xn--90acenikpebbdd4f6d.xn--p1ai 1 1
+http://www.bing.com/images/search 0 1
+http://orion-casino.com 1 1
+http://freewhatsappload.com 3 3
+http://www.slkrm.ru 1 1
+http://www.germes-trans.com// 2 2
+http://littleberry.ru 2 2
+http://alpharma.net 2 2
+http://success-seo.com/try.php 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 5
+blueberryhillfarm 4
+blueberry+hill+farms+and+ms 1
+blueberry+hill+farm+mt+washington+ma 1
+pick+blueberries+salisbury+ct 1
+blueberry+picking+in+blue+hill+mass 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 18
+blueberryhillfarm 4
+hill 3
+blueberry 3
+ct 1
+mt 1
+ms 1
+blue 1
+ma 1
+mass 1
+in 1
+picking 1
+blueberries 1
+farms 1
+pick 1
+salisbury 1
+farm 1
+washington 1
+and 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 8
+403 46 10107
+206 30 44844
+406 111 29761
+407 32 13280
+401 65 26065
+409 1 525
+404 711 513890
+301 37 9028
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 202
+/shared/includes/javascript/kcfinder/js/helper.js 1 -
+/admin/plugins/elfinder/php/connector.php 1 -
+/repository/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/documents/FileZilla.xml 1 -
+/admin.php 1 -
+/wp-content/plugins/wp-symposium/server/php/index.php 6 -
+/biblioteca/marco/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/RTE_popup_file_atch.asp 1 -
+/CMS/RTE_popup_file_atch.asp 1 -
+/editor/editor/ 2 -
+/wp-content/plugins/revolution-slider/release_log.txt 1 -
+/js/elfinder/php/connector.php 1 -
+/dropbox/Apps/softwarecookerbd/FileZilla.xml 1 -
+/system/fckeditor/editor/ 4 -
+/elFinder/php/connector.php 1 -
+/sysadmin/fckeditor/editor/ 2 -
+/ckeditor/editor/ 2 -
+/wp-content/themes/persuasion/lib/scripts/jquery.form.js 1 -
+/metronic/theme_rtl/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/th1s_1s_a_4o4.html 30 http://www.google.com/url
+/js/fckeditor/editor/ 2 -
+/sites/all/libraries/elfinder/php/connector.php 1 -
+/filezilla-recupero-password/FileZilla.xml 1 -
+/download/FileZilla.xml 1 -
+/js/kcfinder/js/helper.js 1 -
+/js/uploader/server/php/index.php 1 -
+/js/upload/server/php/index.php 1 -
+/misc/elfinder-connector/connector.php 1 -
+/assets/js/vendor/jquery-file-upload/server/php/index.php 1 -
+/eagle/FileZilla.xml 1 -
+/sites/all/modules/elfinder/php/connector.php 1 -
+/js/ckeditor/kcfinder/js/helper.js 1 -
+/wp-config.php.bak 1 -
+/administrator/ 2 -
+/admin/php/connector.php 1 -
+/admin/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/editorold/editor/ 2 -
+/default.php 1 http://austinfarm.com/default.php
+/Fckeditorold/editor/ 2 -
+/admin/assets/plugins/jquery-file-upload/server/php/index.php 1 -
+/phpinfo.php 1 -
+/arriba/FileZilla.xml 1 -
+/lightbox/FileZilla.xml 1 -
+/ckeditor/elfinder/php/connector.php 1 -
+/nma2013/StephKENT/FileZilla.xml 1 -
+/php/connector.php 1 -
+/filemanager/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/wp-content/plugins/revslider/release_log.txt 1 -
+/tts/FileZilla.xml 1 -
+/filemanager/plugins/editor.zoho/class.ZohoEditor.js 1 -
+//wp-content/uploads/wpallimport/uploads/6b5550107b91f27a685ab0ebbf27e4ce/cache.php 1 http://austinfarm.com//wp-admin/admin-ajax.php
+/design/_js_libs/ckeditor/kcfinder/js/helper.js 1 -
+/assets/plugins/jquery-file-upload/server/php/index.php 1 -
+/admin/kcfinder/js/helper.js 1 -
+/projects/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/wp-content/plugins/reflex-gallery/admin/scripts/FileUploader/php.php 2 -
+/admin/rte/RTE_popup_file_atch.asp 1 -
+/cgi-sys/suspendedpage.cgi 1 -
+/js/ckeditor/plugins/kcfinder/js/helper.js 1 -
+/lib/elfinder/php/connector.php 1 -
+/wp-content/uploads/wpallimport/uploads/985302f3178bed7bf0e4dab88552d8b1/info.php 1 -
+/wp-content/plugins/dzs-zoomsounds/admin/upload.php 2 -
+/BACKUP/BeUnique/lata/Desktop/FileZilla.xml 1 -
+/clients/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/metronic/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/wp-content/plugins/wp-symposium/server/php/PzjhbLVPCwGpLG.php 1 -
+/admin/EDITOR/RTE_popup_file_atch.asp 1 -
+/js/lib/upload/server/php/index.php 1 -
+/Fckeditornew/editor/ 2 -
+/admin/assets/jquery-file-upload/server/php/index.php 1 -
+/admin/js/upload/server/php/index.php 1 -
+/k/FileZilla.xml 1 -
+/php.php 1 -
+/ViK_baza/arhiv/FileZilla.xml 1 -
+/admin/MembersAreaManager/components/Editor/assetmanager/assetmanager.asp 1 -
+/assets/misc/elfinder-connector/connector.php 1 -
+/js/admin/kcfinder/js/helper.js 1 -
+/wp-content/plugins/wp-symposium/server/php/fGyXrgDeEaqRxN.php 1 -
+/includes/fckeditor/editor/ 1 -
+/typo/FileZilla.xml 1 -
+/project/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/wp-content/plugins/simple-ads-manager/sam-ajax-admin.php 2 -
+/customers/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/admin/assets/ckeditor/elfinder/php/connector.php 1 -
+/modules/tadtools/elFinder/php/connector.php 1 -
+/plugins/jquery-file-upload/server/php/index.php 1 -
+/applications/ClassifiedListingsManager/components/AssetManager/assetmanager.asp 1 -
+/test.php 1 -
+/wp-content/uploads/wpallimport/uploads/50b262f2646b851b1ddc0d8ab9dd73c6/info.php 1 -
+/administrator/index.php 2 -
+/gsdhfgdfhgfdhgsdfgfdgfindex.php 1 austinfarm.com/gsdhfgdfhgfdhgsdfgfdgfindex.php
+/admin/misc/elfinder-connector/connector.php 1 -
+/core/js/kcfinder/js/helper.js 1 -
+/file_server/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/cmw/FileZilla.xml 1 -
+/assets/jquery-file-upload/server/php/index.php 1 -
+/ftp/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/puglia2/innova/assetmanager/assetmanager.asp 1 -
+/assets/elfinder/connector.php 1 -
+/scripts/upload/server/php/index.php 1 -
+/assets/kcfinder/js/helper.js 1 -
+/scripts/uploader/server/php/index.php 1 -
+/wp-content/plugins/ultimate-product-catalogue/product-sheets/wp-supercache.php 1 -
+/js/jquery-file-upload/server/php/index.php 1 -
+/admin/fckeditor/editor/ 2 -
+/sitemap.xml 1 -
+/robots.txt 413 -
+/user 1 -
+/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/files/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/sklep/design/_js_libs/ckeditor/kcfinder/js/helper.js 1 -
+/ax/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/Fckeditor/editor/ 2 -
+/wp-content/uploads/wpallimport/uploads/e6197e7bebd2a3d8f33ed5beaab8d559/info.php 1 -
+/app/webroot/js/elfinder/php/connector.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/index.php 1 -
+/ACG-NWL/assetmanager/assetmanager.asp 1 -
+/browserconfig.xml 3 -
+/scripts/fckeditor/editor/ 2 -
+/configuration.php.bak 1 -
+/phpmyadmin/ 2 -
+/vendor/kcfinder/js/helper.js 1 -
+/wp-content/plugins/revolution-slider/rs-plugin/js/jquery.themepunch.revolution.min.js 1 -
+/FileZilla/filezilla.xml 1 -
+/wp-content/plugins/inboundio-marketing/admin/partials/csv_uploader.php 1 -
+/upload/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/FILE/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/admin/jquery-file-upload/server/php/index.php 1 -
+/admin/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/plugin/jquery-file-upload/server/php/index.php 1 -
+/admin/js/plugins/elfinder/php/connector.php 1 -
+/apple-touch-icon-120x120.png 2 -
+/pinfo.php 1 -
+/include/fckeditor/editor/ 2 -
+//user 1 -
+/admin/ckeditor/kcfinder/js/helper.js 1 -
+/Worship/FileZilla.xml 1 -
+/assets/admin/jquery-file-upload/server/php/index.php 1 -
+/metronic/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/fileshare/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/tgda/FileZilla.xml 1 -
+/apple-touch-icon-120x120-precomposed.png 2 -
+/system/kcfinder/js/helper.js 1 -
+/admin/upload/server/php/index.php 1 -
+/ajax/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/test/assets/plugins/jquery-file-upload/server/php/index.php 1 -
+/kcfinder/js/helper.js 1 -
+/MYIMPDATA/FileZilla.xml 1 -
+/docs/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/editor/fckeditor/editor/ 2 -
+/wp-content/plugins/wpshop/includes/ajax.php 1 -
+/apple-touch-icon.png 16 -
+/wp-content/plugins/wp-symposium/server/php/irSJLiWmcspKFe.php 1 -
+/common/fckeditor/editor/ 2 -
+/inc/fckeditor/editor/ 2 -
+/PortableFileZilla/FileZilla/FileZilla.xml 1 -
+/blog/ 2 http://austinfarm.com/blog/
+/ckeditor/kcfinder/js/helper.js 1 -
+/wp-config.php~ 1 -
+/office/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/kaiseki/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/images/banner/FileZilla.xml 1 -
+/fck/editor/ 2 -
+/config/FileZilla.xml 1 -
+/info.php 1 -
+/assetmanagerOLD/assetmanager.asp 1 -
+/feng/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/\"%20+%20gaJsHost%20+%20\"google-analytics.com/ga.js 4 -
+/wp-content/plugins/gravityforms/css/formsmain.css 1 -
+/xplorer/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/wp/wp-login.php 1 -
+/wp-content/plugins/revslider/js/admin.js 1 http://austinfarm.com/wp-content/plugins/revslider/js/admin.js
+/~visionpl/typo/FileZilla.xml 1 -
+/admin/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/apple-touch-icon-precomposed.png 11 -
+/public/kcfinder/js/helper.js 1 -
+/javascript:popUp('contactus.html') 4 -
+/web_97/ftp/FileZilla.xml 1 -
+/Link/FileZilla.xml 1 -
+/filemanager/php/connector.php 1 -
+/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/explorer/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/lib/js/kcfinder/js/helper.js 1 -
+/fckeditor/editor/ 2 -
+/manage/fckeditor/editor/ 2 -
+/fengoffice/public/assets/javascript/ckeditor/ckeditor.js 1 -
+/FileZilla.xml 1 -
+/wp-content/plugins/wp-symposium/server/php/tZgMINyzhXSKtH.php 1 -
+/gsdhfgdfhgfdhgsdfgfdgf 1 austinfarm.com/gsdhfgdfhgfdhgsdfgfdgf
+/share/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/v-web/counter.class 1 http://www.austinfarm.com/
+/editor1/editor/ 2 -
+/ajaxplorer/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/assets/elfinder/php/connector.php 1 -
+/js/plugins/elfinder/php/connector.php 1 -
+//templates/system/css/system.css 1 http://www.austinfarm.com//templates/system/css/system.css
+/allister/downloads/filezilla/FileZilla.xml 1 -
+/ckeditor/plugins/kcfinder-2.54/js/helper.js 1 -
+/intranet/plugins/editor.zoho/class.ZohoEditor.js 1 -
+/sites/all/libraries/kcfinder/js/helper.js 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 406
+62.210.140.103 3373 3373 11852098 20150616035807
+194.6.232.149 204 204 649601 20150610093915
+178.137.84.254 40 40 172800 20150621225308
+94.153.10.249 33 33 142560 20150622031222
+68.237.140.120 32 53 379101 20150629103402
+71.233.68.151 27 111 726806 20150630221214
+78.188.167.205 25 25 87575 20150628201958
+94.153.9.220 23 23 99360 20150621043347
+70.215.12.153 20 41 354217 20150620214224
+67.240.52.47 20 33 314301 20150620213557
+75.68.188.255 7 25 323221 20150627202926
+69.58.178.56 11 11 23826 20150602191730
+157.127.124.153 0 1 61962 
+74.70.124.211 0 2 113590 
+108.183.211.140 1 1 4320 20150628194549
+177.131.111.146 1 9 39427 20150630085521
+12.236.152.50 4 18 140814 20150629165121
+177.33.235.198 2 2 2841 20150624225540
+74.209.19.45 1 1 4320 20150630070319
+192.80.61.168 3 12 103017 20150609114534
+23.95.72.13 3 3 6 20150618140318
+69.164.111.198 2 2 8640 20150624201331
+50.117.34.171 2 2 1981 20150630183418
+70.215.25.63 1 9 39427 20150613133124
+93.170.186.121 3 3 12960 20150613203645
+177.142.218.90 1 9 39427 20150603125816
+38.100.21.66 10 10 18981 20150613214135
+80.82.65.82 2 2 8640 20150626145926
+88.249.243.205 15 15 52545 20150628202952
+46.118.119.63 12 12 18984 20150625200746
+69.35.200.188 3 17 140114 20150629144643
+208.43.225.85 4 4 3154 20150624073825
+66.87.124.234 3 12 103017 20150624132852
+167.114.209.38 5 5 7474 20150629010836
+144.76.185.173 1 1 707 20150601180811
+82.42.231.216 6 6 18918 20150620013707
+72.224.125.140 1 9 39427 20150613111908
+24.2.241.22 1 9 39427 20150606085346
+92.60.141.242 6 6 18935 20150601022818
+71.10.250.248 6 24 321281 20150612180157
+152.26.208.33 0 1 55479 
+72.248.114.66 6 14 61027 20150619133855
+198.23.182.246 2 2 7119 20150617195825
+101.226.33.224 1 1 4320 20150621063000
+199.190.159.246 0 2 113590 
+208.229.190.7 1 9 39427 20150611094702
+71.185.180.28 1 9 39427 20150606195029
+52.24.178.209 1 1 4320 20150618161025
+200.193.2.114 1 9 39427 20150611045025
+184.154.36.174 12 12 36176 20150630084727
+189.15.28.16 1 9 39427 20150629153612
+94.23.221.108 2 2 8640 20150629094835
+108.200.16.10 1 9 39427 20150612002346
+188.165.206.188 1 1 4320 20150601192846
+72.200.97.30 4 18 140814 20150608035523
+24.107.239.190 12 12 51840 20150629204551
+216.126.45.9 2 10 43747 20150619152055
+122.214.206.178 1 9 39427 20150608202951
+108.84.254.87 0 1 55904 
+68.194.90.244 8 24 209944 20150620142650
+70.209.136.93 4 18 140814 20150627130857
+96.233.42.146 5 19 145134 20150618142528
+50.118.172.205 2 2 1981 20150604134946
+69.126.61.63 12 31 391827 20150628064037
+54.84.169.83 1 1 4320 20150606115130
+69.117.121.79 4 18 140814 20150604201119
+61.135.190.219 2 2 8640 20150622180922
+70.209.67.219 1 9 39427 20150616224811
+80.122.213.138 2 2 6306 20150618042629
+65.55.212.75 1 1 3552 20150625000131
+37.115.187.54 6 6 9492 20150601231344
+210.75.99.11 1 1 4320 20150623042011
+75.168.110.220 14 35 341411 20150607092740
+66.249.83.173 1 1 4320 20150626060404
+204.148.13.194 1 9 39427 20150618154410
+106.38.241.111 0 8 35107 
+177.5.27.151 10 10 35030 20150628205507
+52.28.149.184 0 8 35107 
+166.137.252.29 3 3 5016 20150624150827
+67.158.180.85 1 9 39427 20150612222453
+50.176.154.241 5 5 7474 20150607062523
+180.153.205.252 1 1 4320 20150605061653
+76.119.173.71 5 18 283484 20150615133324
+217.73.208.27 1 1 4320 20150608104720
+200.149.80.60 1 9 39427 20150614122508
+74.192.253.219 0 1 22924 
+24.164.183.216 4 11 47939 20150624153729
+50.198.214.133 4 20 257357 20150610131832
+201.10.74.133 1 1 4320 20150621101148
+184.154.36.175 11 11 29141 20150628084800
+70.167.8.42 2 2 1400 20150603144008
+109.251.150.134 2 2 5598 20150624234030
+123.125.71.117 1 1 4320 20150605000833
+83.222.214.165 4 4 7123 20150604220943
+50.136.12.223 8 38 172586 20150609211745
+96.248.43.166 1 9 39427 20150614191127
+108.20.151.4 1 1 4320 20150615220833
+45.47.135.70 1 9 39427 20150607225309
+199.30.25.183 2 2 3429 20150625220206
+183.39.226.152 6 6 11794 20150603232203
+62.87.176.210 2 2 6317 20150601015828
+2.83.6.106 1 9 39427 20150622113700
+144.76.114.81 1 1 4320 20150617213834
+199.30.24.174 3 12 47295 20150617161138
+61.135.190.224 1 1 4320 20150610082810
+54.172.59.236 1 1 4320 20150606121034
+73.167.96.233 12 27 158198 20150626182838
+96.28.212.28 1 9 39427 20150602152337
+184.20.245.44 4 18 140814 20150614090423
+151.203.190.104 4 18 140814 20150630120942
+80.122.51.218 2 2 6306 20150621085331
+66.87.124.47 2 10 43747 20150609194513
+52.7.250.58 1 1 4320 20150614032508
+67.158.180.70 12 33 337403 20150613092343
+108.171.211.74 4 4 8640 20150619045439
+98.203.164.182 0 1 22924 
+148.251.124.42 1 1 3552 20150615181733
+71.175.20.200 11 31 335175 20150613120215
+5.9.55.166 1 1 768 20150616165240
+171.159.64.10 1 1 4320 20150605162821
+73.159.35.193 5 19 145134 20150617222202
+148.251.124.244 1 1 4320 20150619182931
+24.97.162.131 1 9 39427 20150630141557
+46.211.20.31 6 6 18947 20150624205922
+198.178.124.47 1 1 4320 20150620045306
+80.178.207.69 2 2 8640 20150623161958
+70.181.1.124 1 17 74534 20150628022210
+74.209.23.210 12 44 468355 20150628221511
+46.229.170.197 2 2 8640 20150620074655
+66.249.83.176 2 2 8640 20150619193811
+87.8.59.79 1 9 39427 20150621015510
+167.61.216.148 1 9 39427 20150603184349
+194.31.46.57 1 1 4320 20150605035832
+71.235.35.103 8 36 281628 20150622221343
+176.77.90.198 1 1 4320 20150607223142
+67.248.125.47 7 21 145830 20150613094816
+71.177.42.170 1 1 4320 20150613214303
+63.116.212.3 1 9 39427 20150609124221
+54.158.148.189 1 1 4320 20150622152947
+173.209.108.169 1 1 4320 20150630175408
+64.79.100.22 9 9 18017 20150624170020
+65.55.212.88 2 2 2919 20150625000131
+67.240.59.235 3 12 103017 20150628150815
+69.171.227.113 2 2 8640 20150618111012
+188.120.235.140 1 1 4320 20150607161649
+198.46.98.154 4 20 257357 20150611113056
+72.27.182.243 1 9 39427 20150613233928
+5.189.144.88 5 5 21600 20150611232058
+85.236.227.20 2 2 6306 20150619111949
+94.242.222.208 1 1 4320 20150627035817
+76.175.97.223 1 9 39427 20150602043112
+108.171.130.176 7 25 323221 20150601084748
+154.20.138.243 1 9 39427 20150618202623
+96.53.80.38 2 2 6306 20150620085208
+154.20.26.23 0 1 22924 
+83.173.173.137 6 6 18935 20150601040442
+68.9.161.176 0 1 58111 
+92.113.25.173 1 1 4320 20150617181824
+201.132.221.54 2 2 6317 20150601034140
+91.224.160.20 2 2 7119 20150604190328
+66.249.85.236 1 2 60487 20150617192053
+75.108.59.172 0 2 84886 
+54.212.74.78 1 1 4320 20150625225634
+213.248.211.172 2 2 4320 20150619114350
+179.184.181.218 1 9 39427 20150613085437
+73.4.227.177 0 1 58111 
+104.12.205.37 3 3 12960 20150621032442
+109.120.157.179 4 4 17280 20150621152511
+208.123.223.208 2 2 1981 20150629184256
+71.123.126.213 3 17 136494 20150623131334
+91.42.148.184 4 4 12634 20150601030637
+46.246.58.33 2 2 1981 20150610130221
+208.89.129.203 2 2 6306 20150615163745
+5.12.46.190 1 9 39427 20150606063556
+199.30.25.218 0 8 35107 
+213.47.217.101 1 1 4320 20150615180857
+37.115.185.94 1 1 4320 20150601041226
+70.215.14.44 3 12 103017 20150616120650
+137.165.163.12 1 9 39427 20150620200206
+201.41.61.77 5 5 17515 20150628195606
+176.15.4.60 1 1 4320 20150630191750
+68.191.57.133 3 12 103017 20150630094455
+87.104.11.207 2 2 6306 20150620205342
+63.88.78.4 4 9 42813 20150623165852
+213.110.133.221 3 3 12960 20150628130426
+91.183.34.102 1 1 4320 20150619071723
+72.190.65.163 0 1 22924 
+108.170.51.226 1 1 707 20150604054644
+73.143.106.69 1 9 39427 20150630095724
+24.151.72.80 8 26 325033 20150627213254
+54.161.193.54 1 9 39427 20150603085649
+24.27.48.124 1 9 39427 20150621145016
+71.174.72.183 1 9 39427 20150611200952
+70.195.10.135 4 12 45201 20150623004607
+199.30.80.126 1 1 4320 20150621040502
+27.38.24.252 5 5 7474 20150619140536
+151.243.248.113 1 9 39427 20150609191322
+68.59.92.169 4 12 45201 20150612074401
+217.92.8.222 6 6 18935 20150601012613
+201.47.155.76 15 15 52545 20150628201808
+66.249.82.169 0 1 22924 
+46.161.41.199 1 1 4320 20150614061900
+62.109.21.69 4 4 7123 20150604203149
+50.139.150.17 4 18 140814 20150630123620
+111.206.36.10 0 1 33786 
+50.138.248.243 1 9 39427 20150604191326
+201.217.218.2 0 5 25573 
+107.77.76.27 4 19 196293 20150630111225
+184.154.36.172 16 16 46218 20150629084602
+201.92.186.208 1 9 39427 20150618082358
+199.30.24.238 1 10 100377 20150617131506
+68.174.177.131 4 18 140814 20150617202321
+73.182.239.148 14 34 340191 20150610220732
+58.99.72.110 2 2 8640 20150608120436
+177.129.90.37 10 10 35030 20150628204221
+189.6.67.90 1 9 39427 20150624162553
+114.111.166.248 1 1 4320 20150606104341
+46.118.228.151 4 4 17280 20150629153556
+64.12.116.75 0 1 58111 
+24.2.240.121 8 22 150150 20150620002321
+109.120.183.24 1 1 4320 20150621173317
+106.38.241.104 1 9 39427 20150608053344
+72.224.23.117 1 9 39427 20150605192804
+52.4.90.30 0 8 35107 
+52.7.112.35 1 1 4320 20150610215341
+172.56.34.216 17 38 347882 20150616142106
+151.237.238.22 1 1 4320 20150627194647
+70.192.10.137 8 24 209944 20150617191720
+69.33.122.131 1 1 4320 20150629133924
+216.81.74.66 5 5 21600 20150628221747
+181.215.122.116 1 1 4320 20150609085826
+65.51.23.34 3 17 136494 20150605092044
+69.74.165.132 1 1 4320 20150622082826
+189.142.62.153 1 9 39427 20150607140254
+101.226.65.104 1 1 4320 20150603061641
+46.44.146.91 6 6 18935 20150601035726
+98.110.152.8 5 19 145134 20150615132646
+96.233.163.180 3 17 136494 20150624100303
+24.135.231.55 1 1 4320 20150615145414
+107.77.76.126 1 1 4320 20150626181720
+45.47.131.11 1 9 39427 20150622113159
+162.72.9.250 5 21 261677 20150607162324
+66.249.85.239 1 2 4677 20150617192053
+104.162.213.9 18 39 349694 20150616173544
+173.18.27.194 4 18 140814 20150621055351
+75.71.64.12 1 9 39427 20150626230939
+61.92.199.144 1 1 4320 20150628040715
+84.0.64.38 2 2 6317 20150601025100
+93.102.178.191 1 1 4320 20150619164603
+37.145.34.125 1 1 4320 20150626105937
+69.195.49.173 10 28 328237 20150607155111
+70.113.10.57 1 9 39427 20150610195727
+75.144.188.178 1 9 39427 20150605142029
+98.114.93.10 7 25 323221 20150607100021
+173.74.166.218 4 12 45201 20150624123010
+70.215.8.16 3 12 103017 20150615134400
+107.77.72.91 1 9 39427 20150626165555
+198.27.67.197 6 6 25920 20150630030017
+73.177.109.116 1 9 39427 20150609144136
+67.248.8.43 4 18 140814 20150623145829
+104.166.74.18 1 1 4320 20150607210523
+162.193.53.166 7 23 150956 20150611084231
+41.158.34.59 1 9 39427 20150620032957
+82.237.8.47 1 9 39427 20150614155921
+69.35.201.186 3 12 103017 20150616143514
+187.240.35.201 1 9 39427 20150603185516
+119.147.146.189 1 1 4320 20150614062031
+184.53.4.140 1 1 700 20150629144642
+180.153.214.176 1 1 4320 20150607063048
+176.125.109.32 1 1 4320 20150606104430
+172.56.34.86 1 9 39427 20150616164250
+46.118.239.173 10 10 43200 20150622164847
+195.200.78.252 1 1 4320 20150611051808
+50.172.119.194 4 12 45201 20150628145152
+107.23.56.124 2 2 8640 20150611183740
+66.249.83.209 1 1 4320 20150615110222
+204.15.185.22 2 2 6306 20150618150850
+112.198.103.143 6 6 18935 20150601004238
+213.239.213.40 1 1 4320 20150623192140
+65.55.210.29 1 1 1940 20150628033756
+69.35.200.182 5 11 105703 20150613120632
+71.181.48.44 7 21 145830 20150610220346
+190.26.203.2 1 4 13854 20150605170437
+208.123.223.53 1 1 1812 20150603165431
+62.210.251.69 6 6 17284 20150618134310
+5.56.60.47 1 1 4320 20150604150656
+69.171.227.114 1 1 4320 20150625000916
+131.253.24.150 1 1 4320 20150605231917
+70.121.178.144 11 34 311767 20150616165920
+70.215.66.85 4 18 140814 20150621173452
+173.76.200.59 5 18 283484 20150615140831
+83.3.102.158 2 2 6317 20150601030951
+61.135.190.102 1 1 4320 20150606072843
+66.87.125.158 1 9 39427 20150608221415
+208.43.225.84 6 6 11794 20150624073853
+69.142.140.225 0 1 22924 
+8.28.16.254 5 5 13656 20150629114418
+123.125.71.72 1 1 4320 20150622061514
+52.17.254.206 1 1 4320 20150618050150
+65.55.210.69 1 10 43561 20150622233146
+187.75.54.179 1 9 39427 20150627212518
+5.189.144.124 4 4 17280 20150630083817
+187.35.196.107 1 6 36708 20150625101732
+208.90.57.196 16 16 26558 20150605022125
+71.235.159.13 4 18 140814 20150626124317
+71.181.48.2 1 9 39427 20150615192806
+116.30.23.35 6 6 11794 20150604215306
+50.49.126.243 1 9 39427 20150627144024
+70.172.201.16 1 9 39427 20150606064600
+32.216.145.49 1 9 39427 20150606153146
+211.36.142.205 0 1 55479 
+68.199.185.246 13 32 334087 20150624182344
+37.115.189.89 11 11 47520 20150628202745
+68.237.142.33 1 1 4320 20150626161914
+78.98.50.190 0 8 35107 
+183.209.249.3 1 1 4320 20150606022649
+24.241.213.17 1 9 39427 20150601112327
+184.154.36.173 10 10 28635 20150624085025
+66.87.69.68 0 1 22924 
+74.209.25.240 4 18 140814 20150626150612
+101.226.33.223 1 1 4320 20150623061716
+208.99.255.14 7 23 150956 20150620091454
+85.52.193.116 10 10 35030 20150628193924
+24.179.119.55 1 9 39427 20150602215646
+176.8.91.130 13 13 56160 20150629114104
+66.87.125.84 4 18 140814 20150619222155
+81.213.206.174 7 7 24634 20150628204808
+69.171.227.115 1 1 4320 20150629205646
+91.121.141.219 2 2 3624 20150617111849
+99.48.4.122 0 1 22924 
+69.117.69.67 11 30 331269 20150625181406
+50.144.2.34 1 9 39427 20150626213428
+67.240.61.196 3 11 45699 20150616084659
+178.168.62.23 6 6 18935 20150601033922
+74.91.22.74 2 2 8640 20150623154910
+166.137.118.123 0 1 61962 
+46.246.54.143 2 2 1981 20150608172851
+177.255.219.132 1 1 4320 20150619214559
+93.148.211.176 1 9 39427 20150624183616
+74.209.24.164 5 27 180241 20150626214939
+70.199.1.20 0 1 55479 
+180.153.214.152 1 1 4320 20150610061644
+125.54.84.209 1 1 4320 20150617051016
+65.196.147.17 5 18 122210 20150629114532
+54.92.250.65 1 1 4320 20150604210116
+73.218.142.53 1 9 39427 20150629110329
+66.87.125.68 5 18 283484 20150619180041
+92.83.107.207 1 1 4320 20150601132159
+54.212.69.175 1 1 4320 20150624030355
+37.1.222.114 2 2 7119 20150624174747
+173.80.41.58 1 9 39427 20150628212957
+180.153.206.18 1 1 4320 20150629063101
+91.121.100.66 1 1 4320 20150624074901
+66.249.84.215 1 1 4320 20150628040717
+74.209.19.133 6 20 141510 20150630175638
+93.161.113.70 2 2 6306 20150621022209
+184.153.108.30 4 18 140814 20150627092618
+73.222.114.232 4 18 140814 20150622180224
+181.23.29.212 1 1 4320 20150623191748
+67.247.32.54 1 9 39427 20150629124546
+134.255.50.218 2 2 6317 20150601023238
+113.116.234.90 3 3 12960 20150626154440
+216.227.81.91 1 1 4320 20150607163824
+151.42.97.28 1 9 39427 20150606063453
+62.45.27.141 1 9 39427 20150612135942
+184.154.36.176 6 6 20518 20150606085547
+66.249.83.152 1 1 700 20150617192052
+79.157.37.159 1 9 39427 20150622194741
+200.140.244.110 1 9 39427 20150624165727
+72.79.213.201 3 12 103017 20150620131627
+46.246.55.35 2 2 1981 20150612143941
+184.53.48.193 1 9 39427 20150622135105
+23.120.224.166 0 8 35107 
+107.77.70.22 4 18 140814 20150624151151
+84.82.110.102 4 4 8640 20150620113326
+70.172.194.249 4 20 257357 20150603124910
+199.116.169.254 3 3 5727 20150605162830
+70.209.129.41 0 2 113590 
+96.240.224.91 4 4 9336 20150630205952
+178.137.84.13 11 11 47520 20150629053804
+108.49.252.69 3 10 101719 20150615193311
+67.240.51.237 4 18 140814 20150610083128
+91.217.90.38 1 1 4320 20150601123305
+199.30.24.18 1 6 37797 20150617161139
+67.240.53.109 4 18 140814 20150619085311
+201.173.132.53 6 6 18935 20150601015834
+107.167.112.91 0 1 22924 
+107.77.76.123 5 27 180241 20150627172512
+220.181.108.144 1 1 4320 20150605001350
+157.55.2.135 1 1 3027 20150605194948
+47.20.179.197 1 9 39427 20150627091007
+68.70.13.194 1 9 39427 20150623165113
+172.56.6.172 3 12 47295 20150608233835
+180.153.206.22 1 1 4320 20150609061708
+95.239.154.81 1 9 39427 20150626104404
+67.240.57.63 4 18 140814 20150611004952
+96.232.87.107 15 61 491982 20150628170727
+173.162.136.217 1 9 39427 20150603085132
+66.249.85.173 1 1 4320 20150616165257
+207.134.153.156 0 1 61962 
+71.229.14.80 1 9 39427 20150603202018
+74.76.30.210 1 9 39427 20150622123504
+62.50.24.243 2 2 6306 20150620153307
+83.254.147.27 1 9 39427 20150615062935
+173.48.132.233 3 11 44906 20150609172933
+5.9.44.13 1 1 4320 20150626094029
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20150601 92 118 623432 33
+20150602 30 54 195508 15
+20150603 47 126 787626 26
+20150604 51 75 344387 24
+20150605 46 85 440857 29
+20150606 29 85 360989 24
+20150607 67 156 1433306 26
+20150608 37 99 493573 21
+20150609 58 132 635914 22
+20150610 149 222 1336013 21
+20150611 30 101 773746 18
+20150612 24 74 523244 15
+20150613 59 152 1141189 17
+20150614 18 56 303002 14
+20150615 38 110 1053794 20
+20150616 3442 3552 13372651 19
+20150617 45 149 1214422 21
+20150618 26 66 435199 17
+20150619 54 114 891424 25
+20150620 107 245 1911777 22
+20150621 36 91 672821 22
+20150622 29 115 674463 20
+20150623 33 91 567478 18
+20150624 82 209 1197582 33
+20150625 37 81 742325 17
+20150626 45 142 844064 23
+20150627 46 174 1575861 14
+20150628 134 212 1054957 32
+20150629 74 170 1062425 23
+20150630 38 139 1054631 17
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 4
+5mn-15mn 2
+0s-30s 585
+30s-2mn 32
+2mn-5mn 14
+15mn-30mn 8
+30mn-1h 3
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 25
+/wp-login.php 3758 13103331 82 79
+/ 552 2363040 495 403
+/MenuBar.html 179 347260 6 16
+/info.htm 118 82600 27 7
+/InfoFrame.html 113 268488 2 70
+/history.htm 47 46013 4 3
+/HistoryFrame.html 40 142080 2 12
+/berrylinks.htm 36 25452 5 12
+/recipes.htm 27 20736 7 1
+/Muffins.html 24 35736 1 8
+/family/FamilyFrame.htm 1 5378 0 1
+/family/index.htm 1 701 1 0
+/wp-login.php/ 1 2799 0 1
+/RecipeText.html 19 50825 0 3
+/contactus.html 16 28992 9 7
+/BerryLinksFrame.html 24 72648 1 11
+/FarmMap.htm 4 2896 0 2
+/Pie.html 2 2832 0 0
+/wp-admin/admin-ajax.php 18 36 1 1
+/wp-login.php/wp-login.php 1 2799 1 0
+/xmlrpc.php 6 3109 4 0
+/Sauce.html 2 2804 0 1
+/Cornbread.html 5 7545 0 3
+/formbuilder/web/forms/thanks.htm 7 1183 0 6
+/Cake.html 2 3204 0 1
+END_SIDER

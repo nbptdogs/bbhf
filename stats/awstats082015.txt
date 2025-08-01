@@ -1,0 +1,4343 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201508 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2554                
+POS_VISITOR 31404               
+POS_DAY 157092              
+POS_DOMAIN 3500                
+POS_LOGIN 3736                
+POS_ROBOT 3919                
+POS_WORMS 4963                
+POS_EMAILSENDER 5094                
+POS_EMAILRECEIVER 5237                
+POS_SESSION 158032              
+POS_SIDER 158247              
+POS_FILETYPES 5372                
+POS_OS 5544                
+POS_BROWSER 5780                
+POS_SCREENSIZE 6576                
+POS_UNKNOWNREFERER 6650                
+POS_UNKNOWNREFERERBROWSER 8142                
+POS_ORIGIN 9278                
+POS_SEREFERRALS 9429                
+POS_PAGEREFS 9640                
+POS_SEARCHWORDS 12582               
+POS_KEYWORDS 13111               
+POS_MISC 2217                
+POS_ERRORS 13357               
+POS_CLUSTER 3592                
+POS_SIDER_404 13564               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150901000514 30513 6208045 40056326432
+FirstTime 20150801000627
+LastTime 20150831233824
+LastUpdate 20150901021942 30513 30186 326 0 0
+TotalVisits 4502                
+TotalUnique 3187                
+MonthHostsKnown 0                   
+MonthHostsUnknown 3278                
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 16 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 437 484 1825322 145 150 451159
+1 522 599 2502119 207 211 372018
+2 576 618 2029879 117 122 252077
+3 568 602 2149074 181 184 325281
+4 585 587 1918061 104 111 188291
+5 675 732 2544719 303 308 395012
+6 758 1001 4883253 149 165 412052
+7 812 1385 7929611 136 157 332785
+8 1050 1753 10349114 757 785 1260311
+9 979 1604 9480687 151 167 235305
+10 989 1603 8669757 305 324 329380
+11 958 1545 8662071 146 163 291791
+12 923 1369 7159529 158 163 288736
+13 922 1375 6997339 148 166 409120
+14 972 1525 8423090 337 433 570482
+15 690 1057 6121432 178 184 300795
+16 614 965 5286493 154 164 453597
+17 494 738 3980181 199 204 315297
+18 495 841 4799128 137 143 286993
+19 467 786 4365441 111 118 159217
+20 494 859 4933709 115 121 221610
+21 539 967 6113370 107 108 179667
+22 901 1235 6166989 99 107 245126
+23 523 796 4363080 116 125 483741
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 16943 25026 131653448
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 6606 20150805101026
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 26
+googlebot 541 2574031 20150831234916 0
+spider 521 876087 20150831084944 0
+bot[+:,\.\;\/\\-] 302 1564452 20150831174312 0
+slurp 212 621965 20150831193818 0
+java 147 236957 20150826140837 0
+baiduspider 137 365209 20150828204538 0
+crawl 55 108367 20150830095301 0
+wordpress 54 700 20150831201440 0
+yandex 53 183268 20150828095409 0
+nutch 47 101045 20150829112224 0
+exabot 7 21220 20150824072329 0
+no_user_agent 39 120990 20150829220808 0
+ia_archiver 2 5021 20150817121108 0
+y!j 1 4321 20150814075154 0
+seznambot 15 48173 20150831193440 0
+mail\.ru 11 247362 20150802225548 0
+[+:,\.\;\/\\-]bot 2 0 20150818114828 0
+checkbot 1 0 20150819173115 0
+robot 31 54675 20150831041638 0
+python 2 8642 20150823201822 0
+surveybot 2 8642 20150819161911 0
+psbot 1 4321 20150806194523 0
+archive\.org_bot 10 18220 20150817235343 0
+msiecrawler 1 4321 20150829181628 0
+netcraft 2 8642 20150806164319 0
+sogou 21 87126 20150830005520 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+php 12941 40899941 0 0
+html 2982 8663112 0 0
+jpg 2431 72390884 0 0
+htm 1019 729608 0 0
+txt 1 15606 0 0
+gif 5652 8954297 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 18
+winlong 7141
+winxp 372
+win2000 13
+winvista 694
+winunknown 21
+win95 2
+wince 1
+win2003 6
+unix 144
+winnt 75
+linuxubuntu 5
+linux 1158
+bsdfreebsd 1
+winme 1
+macosx 7275
+win16 1
+Unknown 162
+win2008 7954
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 54
+msie6.0 48
+firefox5.0 1
+firefox20.0 1
+firefox4.0.1 2
+chrome 8858
+firefox26.0 5
+firefox3.0.1 7
+firefox4.0 1
+firefox34.0 6697
+firefox24.0 7
+msie3.02 1
+firefox31.0 7
+firefox3.5.0 3
+netscape4.76 1
+msie8.0 67
+firefox6.0.2 13
+netscape3.0 1
+msie7.0 7
+firefox16.0 13
+firefox23.0 1
+firefox9.0.1 24
+msie5.0 1
+msie9.0 224
+firefox27.0 2
+Unknown 81
+firefox32.0 6
+firefox3.5.6 1
+netscape4.61 1
+firefox17.0 1
+firefox40.0 426
+opera 335
+firefox21.0 3
+firefox29.0 37
+firefox38.0 29
+msie5.5 6
+firefox7.0.1 2
+firefox12.0 27
+firefox3.0.2.1 2
+nokia 22
+firefox33.0 47
+firefox1.0 1
+firefox25.0 2
+firefox39.0 622
+mozilla 1035
+firefox37.0 33
+firefox14.0.1 9
+firefox22.0 2
+msie10.0 26
+firefox3.6.3 2
+firefox8.0.1 15
+firefox36.0 3
+firefox35.0 3
+safari 6254
+firefox3.6.13 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 21
+visionutils/0.2 20150807133152
+Domain_Re-Animator_Bot_(http://domainreanimator.com)_-_support@domainreanimator.com 20150811154844
+Mozilla/5.0_(compatible;_DomainAppender_/1.0;__http://www.profound.net/domainappender) 20150831070048
+Mozilla/5.0_(Windows_Phone_8.1;_ARM;_Trident/7.0;_Touch;_rv:11.0;_IEMobile/11.0;_NOKIA;_Lumia_635)_like_Gecko 20150814183548
+DialogSearch.com_Bot_1.4;http://dialogsearch.com/webmasters 20150829172203
+Mozilla/5.0_(Android;_Mobile;_rv:40.0)_Gecko/40.0_Firefox/40.0 20150821194525
+Xenu_Link_Sleuth/1.3.8 20150816131025
+Mozilla/5.0_(compatible;_Lipperhey-Kaus-Australis/5.0;__https://www.lipperhey.com/en/about/) 20150809184059
+Google_favicon 20150830141526
+http://www.nominet.org.uk/privacypolicy 20150812143819
+M 20150805005454
+Mozilla/5.0_(Windows;_N;_;_en-US)_AppleWebKit/532.4_(KHTML,_like_Gecko)_Google_Earth/7.1.5.1557_Safari/532.4 20150822111908
+Pinterest/0.2_(_http://www.pinterest.com/) 20150814063523
+IE20 20150815052532
+DialogSearch.com_Bot_1.0;http://dialogsearch.com/webmasters 20150807172238
+Typhoeus_-_https://github.com/typhoeus/typhoeus 20150806034114
+Riddler_(http://riddler.io/about) 20150815051421
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150831174114
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150802153030
+Mozilla/4.0_(compatible;) 20150807091005
+BLABLUBB 20150816125304
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 17
+GoogleEarth/7.1.5.1557(Windows;Microsoft_Windows_(6.1.7601.1);en;kml:2.2;client:Pro;type:default) 20150806140433
+visionutils/0.2 20150807133152
+Domain_Re-Animator_Bot_(http://domainreanimator.com)_-_support@domainreanimator.com 20150811154844
+DialogSearch.com_Bot_1.4;http://dialogsearch.com/webmasters 20150829172203
+Xenu_Link_Sleuth/1.3.8 20150816131025
+Google_favicon 20150830141526
+http://www.nominet.org.uk/privacypolicy 20150812143819
+M 20150805005454
+Pinterest/0.2_(_http://www.pinterest.com/) 20150814063523
+GoogleEarth/7.1.5.1557(Windows;Microsoft_Windows_(6.2.9200.0);en;kml:2.2;client:Free;type:default) 20150822111726
+IE20 20150815052532
+DialogSearch.com_Bot_1.0;http://dialogsearch.com/webmasters 20150807172238
+Typhoeus_-_https://github.com/typhoeus/typhoeus 20150806034114
+Riddler_(http://riddler.io/about) 20150815051421
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20150831174114
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20150802153030
+BLABLUBB 20150816125304
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 9709 9781
+From1 0 0
+From2 536 576
+From3 219 253
+From4 6479 14416
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 6
+google 513 553
+baidu 1 1
+search 1 1
+yandex 3 3
+ask 1 1
+yahoo 17 17
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 86
+http://success-seo.com/try.php 30 30
+http://www.farmfresh.org/food/farm.php 22 30
+http://www.bing.com 18 18
+https://duckduckgo.com/html+austinfarm.com 10 10
+http://buttons-for-website.com 8 8
+https://www.facebook.com 7 7
+http://www.agmrc.org/commodities__products/fruits/blueberries/ 6 6
+http://dialogsearch.com/webmasters 6 6
+http://m.facebook.com 6 6
+http://www.bing.com/search 5 5
+http://highlandmedia.net/tags/ 2 2
+http://freshnewengland.com/from-land-and-sea/new-england-pick-your-own/ 2 2
+http://chcu.net/porno-video-2015/ 1 1
+https://dg-s.ru 2 2
+http://www.farmerdirect2you.com/farms-MA.aspx 4 4
+http://berkshiregrown.org/map-o-licious/ 2 2
+http://raskrasok.net 1 1
+http://purchasepillsnorx.com 1 1
+http://womantouch.ru 1 1
+http://APOSTOLATMILITAIREINTERNATIONAL.COM 1 1
+http://www.afganistanvizesi.com 1 1
+http://mebel-alait.ru 1 1
+http://topmira.com 1 1
+http://18pluss.ru 1 1
+http://burger-imperia.com 1 1
+http://igrobuy.com 1 1
+http://x360-torrent.net 1 1
+https://www.bing.com/search 1 1
+http://video--production.com 3 3
+http://uplift.io 1 1
+http://mazda-roadsters.com 1 1
+http://en.wikipedia.org/wiki/Jehovah 1 1
+https://www.eshop.md 3 3
+http://krasivoe-hd.com 1 1
+http://doeco.ru 1 1
+http://poisk-zakona.ru 1 1
+http://fitness-video.net 1 1
+http://amilogic.com 1 1
+http://link.ac 1 1
+http://rp9.ru 1 1
+http://bag77.ru 1 1
+http://masterline.pro 3 3
+http://pozdrawleniya.su 1 1
+http://map.atccloud.org/map/basic.html 1 1
+http://brothers-smaller.ru 1 1
+http://conciergegroup.org 1 1
+http://amilogic.com 1 1
+http://ortodont23.ru 1 1
+http://lawgibb.com/tags/ 3 3
+http://school-diplomat.ru 1 1
+http://avtomatoff.com 1 1
+http://ru.webcams18.ru 1 1
+http://vintovye-svai-perm.ru 1 1
+http://pizza-tycoon.com 1 1
+http://mebel-alait.ru 1 1
+http://balashihaevakuator.ru 1 1
+http://hvd-store.com 1 1
+http://golden-praga.ru/gimnazii-chehii 1 1
+http://www.saiding-plus.ru 1 1
+http://video-woman.com 1 1
+http://canadianmedicaments.com 2 2
+http://www.worldhistory.biz 1 1
+http://videos-for-your-business.com 2 2
+http://cardano.ru 1 1
+http://idkredit.com/tags/ 1 1
+http://www.spy-sts.com 1 1
+http://hamelius.ru 3 3
+http://l.facebook.com/l.php 2 2
+http://utrolive.ru 1 1
+http://domik-derevne.ru 1 1
+http://jarestaurant.com/farmfriends/ 2 2
+http://v-chelyabinske.com 1 1
+http://pizza-imperia.com 1 1
+http://edibleberkshires.com/summer-2012/pick-your-own-farms-and-farm-stands/ 4 4
+http://serpuhov-protvino.ru 1 1
+http://exchange.cx 1 1
+http://virtuallawer.com 1 1
+http://vukuhd.com 2 2
+http://gdcentre.ru 1 1
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 22
+http://www.bing.com/images/search 0 4
+http://vigilsitics.com 1 1
+https://duckduckgo.com 1 1
+http://massnrc.org/farmlocator/mobile-map.aspx 1 1
+http://prohoster.info 3 3
+https://mawords.com/austinfarm.com 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 12
+blueberry+hill+farm 4
+bishbash+blueberyy+farm 1
+blueberry+hill+farm+massachusetts 1
+blueberry+hill+massachusetts 1
+austin+farm+mt+washington 1
+mt+washington+ma+blueberries 1
+blueberryhillfarm 1
+blueberry+picking+at+mt+washington+ma 1
+blueberry+hill+washington+ma 1
+blueberry+hill+mount+washington+ma 1
+blueberry+hill+farm+mt+washington+ma 1
+strawberry+picking+in+berkshires 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 18
+blueberry 10
+hill 9
+farm 8
+washington 6
+ma 5
+mt 4
+picking 2
+massachusetts 2
+strawberry 1
+austin 1
+in 1
+at 1
+blueberries 1
+blueberryhillfarm 1
+mount 1
+berkshires 1
+blueberyy 1
+bishbash 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 10
+403 70 15267
+206 60 115091
+406 989 260688
+407 28 11620
+401 87 34887
+302 22 7513
+409 1 525
+500 8 2864
+404 1342 1023178
+301 59 14453
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 511
+/wordpress/ 2 -
+/wp-includes/pomo/cache_checkexpress.php5 1 -
+/Editor/assetmanager/assetmanager.asp 2 -
+/admin.php 1 -
+/index.rdf 2 -
+/images/2_11.gif 1 -
+/wp-content/uploads/2013/05/wso.php 1 -
+/wp-content/218.php 2 -
+/phpcms/ 1 -
+/CuteSoft_Client/CuteEditor/Images/log.gif 1 -
+/KEdit/ 1 -
+/new_gb/help/images/usage/3.3.gif 1 -
+/include/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/include/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/fckeditor/fckeditor.js 1 -
+/common/common.js 1 -
+/rss.xml 2 -
+/index.xml 2 -
+/Admin/Images/LoginImages/admin_top.gif 1 -
+/API/DW/Dwplugin/TemplateManage/manage_site.htm 1 -
+/Images/login/lefttu.jpg 1 -
+/install2/ 1 -
+/install/ 1 -
+/wp-includes/pomo/ss.php 1 -
+/Images/login/mainlogo.gif 1 -
+/wp-includes/pomo.php 1 -
+/wp-includes/fonts/wso.php 1 -
+/admin/edit/default_image.aspx 2 -
+/SiteEngineManager/components/Editor/assetmanager/assetmanager.asp 2 -
+/fckeditor/editor/filemanager/connectors/php/upload.php 1 AUSTINFARM.com/fckeditor/editor/filemanager/connectors/php/upload.php
+/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/member/space/company/info.txt 1 -
+/data/atom 2 -
+/wp-content/plugins/dzs-videogallery/ajax.php 2 -
+/wp-includes/pomo/cache_checkexpreses.php 1 -
+/wp-config.swp 1 -
+/wp-admin/includes/ww.php 1 -
+/siteserver/upgrade/default.aspx 1 -
+/th1s_1s_a_4o4.html 31 http://www.google.com/url
+/wp-includes/pomo/pomo.php 1 -
+/tmp/wso.php 1 -
+/administrator/manifests/files/joomla.xml 1 -
+/administrator/SiteEngineManager/components/Editor/assetmanager/assetmanager.asp 2 -
+/wp-includes/wp-xml.php 3 -
+/index.cgi 1 -
+/wp-content/plugins/dzs-videogallery/admin/upload.php 1 -
+/doku.php 1 -
+/wp-content/themes/yakimabait/download.php 1 -
+/administrator/ 3 -
+/message_for_oss.pdf 2 -
+/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/editor/filemanager/browser/default/connectors/test.html
+/plus/img/wbg.gif 1 -
+/apple-touch-icon-152x152-precomposed.png 1 -
+/docs.css 1 -
+/wp-content/plugins/revslider/temp/update_extract/samplc.php 1 -
+/edit/default_image.asp 1 -
+/data/rss 2 -
+/admin/inc/xml.xslt 1 -
+/inc/rsd.php 1 -
+/system/ 2 -
+/wp-includes/Iicense.php 1 -
+/wp-includes/ss.php 1 -
+/User/Login.aspx 1 -
+/kindeditor.js 1 -
+/counter 3 -
+/libs/ 1 -
+/bencandy.php 1 -
+/UserCenter/css/admin/bgimg/admin_all_bg.png 1 -
+/jcms/index_jcms.jsp 1 -
+/configuration.php.old 1 -
+/wp-content/plugins/reflex-gallery/admin/scripts/FileUploader/php.php 4 -
+/images/zh-CN/logo.ico 1 -
+/shop/ 3 -
+/admin/SouthidcEditor/ButtonImage/standard/componentmenu.gif 1 -
+/Images/login/biaoti.jpg 1 -
+/edit/default_image.aspx 2 -
+/components/com_creativecontactform/fileupload/index.php 1 http://austinfarm.com/components/com_creativecontactform/fileupload/index.php
+/wp-log.php 2 -
+/%77%70%2D%63%6F%6E%74%65%6E%74/%70%6C%75%67%69%6E%73/%64%7A%73%2D%76%69%64%65%6F%67%61%6C%6C%65%72%79/%61%64%6D%69%6E/%61%64%6D%69%6E%2E%63%73%73 1 http://www.google.de/url
+/wp-content/uploads/wp-cache.php 2 -
+/verycms/ 1 -
+/archiver/ 1 -
+/plug/publish 1 -
+/license.php 2 -
+/cmseasy/ 1 -
+/wp-includes/css/ss.php 1 -
+/cgi/index.cgi 1 -
+/wp-content/uploads/407.php 2 -
+/wp-admin/hh.php 2 -
+/cmsms/install/ 1 -
+/shop/install/templates/main_page/stylesheet.css 1 -
+/wp-includes/pomo/wso.php 1 -
+/wp-content/uploads/2013/05/ww.php 1 -
+/history.txt 1 -
+/wp-includes/xlog.php 1 -
+/setup.php 2 -
+/log/ 1 -
+/wp-config.phpBAK 1 -
+/addons/theme/stv1/_static/ts2/layout.css 1 -
+/tpl/login/user/images/login_bg_1.jpg 1 -
+/wp-content/uploads/2013/05/ss.php 1 -
+/deptWebsiteAction.do 1 -
+/wp-admin/maint/index.php 1 -
+/webmail/ 3 -
+/php-ofc-library/ofc_upload_image.php 1 http://austinfarm.com/php-ofc-library/ofc_upload_image.php
+/plus/sitemap.html 1 -
+/wp-includes/ww.php 1 -
+/dede/ 1 -
+/rss.aspx 1 -
+/images/login-page.gif 1 -
+/wp-admin/wp-log.php 2 -
+/system/language/zh-cn.xml 1 -
+/wp-includes/wpimg.php 1 -
+/cms/install/ 1 -
+/includes/general.js 1 -
+/dedecms/ 1 -
+/wp-content/uploads/_wp_cache.php 4 -
+/kindeditor-min.js 1 -
+/addons/theme/stv2/_static/ts2/layout.css 1 -
+/manager/status 2 -
+/wp-includes/fonts/cache_checkexpress.php5 1 -
+/default/css/em_css.css 1 -
+/test/install/ 1 -
+/cms/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/cms/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/jcms/index.jsp 1 -
+/tmp/ss.php 1 -
+/wp-admin/includes/wso.php 1 -
+/catalog/install/templates/main_page/stylesheet.css 1 -
+/editor/js/fckeditorcode_ie.js 1 -
+/system/skins/default/system.login.htm 1 -
+/app/images/login/toplogo.gif 1 -
+/Template/Default/Skin/user/images/login_back.jpg 1 -
+/mail/ 3 -
+/wp-includes/wp-sys.php 1 -
+/admin/fckeditor/editor/ 1 -
+/wp-content/themes/epic/includes/download.php 1 -
+/wp-content/topnews/license.php 2 -
+/robots.txt 551 -
+/archive/archive.css 1 -
+/app/home/skins/default/style.css 1 -
+/fckeditor/editor/dtd/fck_dtd_test.html 1 -
+/manage/ 2 -
+/images/hwem.css 1 -
+/wp-includes/ms-default-base.php 4 -
+/wp-content/uploads/wso.php 1 -
+/configuration.php.save 1 -
+/forum/ 3 -
+/admin/edit/default_image.asp 2 -
+/admin/editor/default_Image.aspx 2 -
+/feed/ 2 -
+/alimail/ 1 -
+/admin/default_image.asp 2 -
+/wp-includes/xml.php 2 -
+/shell.php 2 -
+/lang/en.js 1 -
+/admin/SiteEngineManager/components/Editor/assetmanager/assetmanager.aspx 2 -
+/dvbbs/ 1 -
+/console/js/CWCMDialogHead.js 1 -
+/examples/index.html 1 -
+/zcms/ 1 -
+/admin/SiteEngineManager/components/Editor/assetmanager/assetmanager.asp 2 -
+/blog/feed 2 -
+/wp-content/plugins/revslider/temp/update_extract/ 6 -
+/admin/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/admin/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/ids/admin/userhome/forgetPwd.jsp 1 -
+/wp-config.swo 1 -
+/editor/dtd/ 2 -
+/ckfinder/install.txt 1 -
+/403.php 1 -
+/admin/assetmanager/assetmanager.aspx 2 -
+/Search.html 1 -
+/Admin/Login.aspx 1 -
+/Prompt/images/P_Wrong.gif 1 -
+/template/home.htm 1 -
+/default/images/logo.gif 1 -
+/m 2 -
+/plus/rssmap.html 1 -
+/wp-admin/includes/images.php 1 -
+/wp-content/plugins/wp-symposium/server/php/tskANXNTlFqvKU.php 1 -
+/wp-content/themes/mTheme-Unus/css/css.php 1 -
+/ww.php 6 -
+/wp-includes/theme-compat/cache_checkexpress.php 1 -
+/wp-includes/pomo/cache_checkexpress.php 1 -
+/administrator 1 -
+/fangmail/ 1 -
+/go 2 -
+/docs/ 1 -
+/leadbbs/ 1 -
+/wp-content/uploads/shwso.php 2 -
+/wp-includes/fonts/cache_checkexpress.php 1 -
+/wp-content/uploads/license.php 2 -
+/admin/editor/default_Image.asp 2 -
+/images/zh-CN/winisp.gif 1 -
+/admin/ 3 -
+/wp-content/plugins/wp-symposium/server/php/ypxtHsqKJovQeF.php 1 -
+/issmall 1 -
+/wp-content/ww.php 1 -
+/wp-content/plugins/recent-backups/download-file.php 1 -
+/apple-touch-icon.png 28 -
+/404.php 2 -
+/wp-content/uploads/ss.php 1 -
+/images/login/eyoumail.gif 1 -
+/admin/assetmanager/default.asp 2 -
+/admin/fckeditor/editor/filemanager/connectors/php/upload.php 1 AUSTINFARM.com/admin/fckeditor/editor/filemanager/connectors/php/upload.php
+/wp-includes/banner/txo201501.php 2 -
+/wp-content/themes/NativeChurch/download/download.php 2 -
+/ckeditor/ckeditor.js 1 -
+/redirect.php 2 -
+/Install/logo.gif 1 -
+/blog/ 5 -
+/wp-includes/rss-info.php 1 -
+/wp-config.php~ 1 -
+/next/img/logo.gif 1 -
+/wp/ 2 -
+/media/market.php 2 -
+/wp-includes/class.salt.php 2 -
+/wp-includes/var.php 1 -
+/plugins/editor.zoho/agent/save_zoho.php 1 -
+/archiver 3 -
+/digg.php 1 -
+/maintlogin.jsp 1 -
+/ofrzeditor/assetmanager/assetmanager.asp 2 -
+/wp-includes/cache_checkexpress.php 1 -
+/adminsoft/templates/images/login_bg_top.jpg 1 -
+/asp.net/README.txt 1 -
+/plugins/filemanager/filemanager/js 1 -
+/apple-touch-icon-precomposed.png 20 -
+/inc/Templates/rss.xslt 1 -
+/javascript:popUp('contactus.html') 4 -
+/API/DW/Dwplugin/SystemLabel/SiteConfig.htm 1 -
+/fckeditor/editor/ 1 -
+/wp-content/plugins/ultimate-product-catalogue/product-sheets/wp-links-ompt.php 2 -
+/wp-config.php-bak 1 -
+/extman/default/images/logo.gif 1 -
+/API/DW/Dwplugin/ThirdPartyTags/SiteFactory.xml 1 -
+/admin 1 -
+/cgi-mod/header_logo.cgi 1 -
+/master/login.aspx 1 -
+/extern.php 1 -
+/admin/login.aspx 1 -
+/wp-includes/theme-compat/wso.php 1 -
+/console/include/not_login.htm 1 -
+/tools/rss.aspx 1 -
+/wp-content/plugins/aspose-doc-exporter/aspose_doc_exporter_download.php 1 -
+/fckeditor/editor/js/fckeditorcode_ie.js 2 -
+/wp-content/plugins/formcraft/file-upload/server/php/upload.php 3 -
+/wp-includes/fonts/ww.php 1 -
+/away.php 1 -
+/ewebeditor/ 1 -
+/feeds/posts/default 2 -
+/wp-includes/pomo/was-wp.php 1 -
+/go.php 2 -
+/apps/admin/_static/image/login_box_bg.png 1 -
+/wp-content/uploads/samplc.php 2 -
+/admin/includes/ 1 -
+/admin/eWebEditor/ 1 -
+/wp-content/uploads/wp_config.php 2 -
+/install/templates/main_page/stylesheet.css 1 -
+/stylesheet.css 1 -
+/Help 1 -
+/wp-content/uploads/gravity_forms/_input_1_.php5 1 -
+/feed.asp 1 -
+/webedit/ 1 -
+/wp-content/lib.php 2 -
+/shops/ 3 -
+/examples/file-manager.html 1 -
+/coremail/common/help/images/helplogo.gif 1 -
+/drupal/ 1 -
+/CuteSoft_Client/CuteEditor/ImageEditor/listfiles.aspx 1 -
+/ckeditor/ckfinder/install.txt 1 -
+/wp-content/plugins/wp-symposium/server/php/index.php 6 -
+/siteserver/login.aspx 1 -
+/images/login/logo.gif 1 -
+/help/ch_gb/images/help-title.gif 1 -
+/wp-content/plugins/mp3-jplayer/download.php 1 -
+/wp-admin/includes/ss.php 1 -
+/wp-admin/license.php 2 -
+/wp-content/plugins/download-zip-attachments/download.php 1 -
+/wp-content/wso.php 1 -
+/wp-content/plugins/wp-mon/assets/download.php 1 -
+/API/DW/Dwplugin/TemplateManage/login_site.htm 1 -
+/Admin/Common/HelpLinks.xml 1 -
+/Editor.js 1 -
+/examples/readonly.html 1 -
+/wp-config.php.save 2 -
+/ids/admin/login.jsp 1 -
+/wcm/ 1 -
+/admin/start/index.php 1 -
+/FCK/fckeditor.js 1 -
+/statics/ 1 -
+/CuteSoft_Client/CuteEditor/Style/IE.css 1 -
+/wp-includes/pomo/config_options.php 1 -
+/wp-config.php.old 1 -
+/logs/ 1 -
+/wp-includes/cache_checkexpress.php5 1 -
+/installqwe/ 1 -
+/joomla/ 1 -
+/wp-includes/wp-css.php 3 -
+/dialog/dialog.js 1 -
+/admin/assetmanager/assetmanager.asp 2 -
+/whir_system/login.aspx 1 -
+/configuration.php.orig 1 -
+/ch/ 1 -
+/wp-update.php 2 -
+/apple-touch-icon-152x152.png 1 -
+/eWebEditor/ 1 -
+/500.php 1 -
+/extmail/ 1 -
+/6kbbs/ 1 -
+/images/branding/logo.gif 1 -
+/wp-includes/fonts/ss.php 1 -
+/ecshop/ 1 -
+/wp-content/plugins/se-html5-album-audio-player/download_audio.php 1 -
+/app/js/source/wcmlib/WCMConstants.js 1 -
+/jxcms/ 1 -
+/wp-includes/cache_checkexpreses.php 1 -
+/wp-content/ss.php 1 -
+/sites/all/libraries/elfinder/elfinder.html 1 -
+/eshop/ 3 -
+/kindeditor/ 1 -
+/wp-includes/config_options.php 1 -
+/themes/README.txt 1 -
+/API/DW/Dwplugin/TemplateManage/save_template.htm 1 -
+/data/admin/ver.txt 1 -
+/plugins/anchor/anchor.js 1 -
+/CuteSoft_Client/CuteEditor/Help/default.htm 1 -
+/Editor/assetmanager/assetmanager.aspx 2 -
+/README.txt 1 -
+/wp-content/uploads/wp-cmd.php 2 -
+/wp-content/plugins/dzs-zoomsounds/admin/upload.php 2 -
+/components/com_creativecontactform/fileupload/files/samplc.php 1 -
+/coremail/common/help/images/helplogo_zh.gif 1 -
+/administrator/Editor/assetmanager/assetmanager.asp 2 -
+/wp-content/uploads/2015/03/info.php 1 -
+/away 1 -
+/admin/js/IdSUtil.js 1 -
+/tmp/ 1 -
+/e/master/login.aspx 1 -
+/manage/fckeditor/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/manage/fckeditor/editor/filemanager/browser/default/connectors/test.html
+/skin/frontend/default/modern/css/styles.css 1 -
+/wp-content/plugins/ss.php 1 -
+/metinfo/ 1 -
+/admin-console 1 -
+/themes/default/default.css 1 -
+/tmp/ww.php 1 -
+/wp-content/plugins/simple-ads-manager/sam-ajax-admin.php 1 -
+/anon_ftp/ 1 -
+/eweb/ 1 -
+/rss 4 -
+/wp-content/uploads/wp-admin-cache.php 2 -
+/kesion/ 1 -
+/wp-includes/wso.php 1 -
+/mall/ 3 -
+/images/login/icon-up.gif 1 -
+/weblog/ 3 -
+/samplc.php 1 -
+/wp-content/plugins/candidate-application-form/downloadpdffile.php 1 -
+/admin/SouthidcEditor/ewebeditor.asp 1 -
+/FCK/editor/js/fckeditorcode_ie.js 1 -
+/wp-content/plugins/wpallimport/samplc.php 1 -
+/administrator/index.php 4 -
+/wp-content/uploads/_tmp_cache.php 4 -
+/wp-content/plugins/zip-attachments/download.php 1 -
+/kingcms/ 1 -
+/blog/2009/02/new-blog---first-post-and-a-little-history-on-surf2phonecom.html 1 -
+/js/ajax_x.js 1 -
+/install 1 -
+/images/default/post_bt.gif 1 -
+/empirecms/ 1 -
+/js/close.gif 1 -
+/images/powered_by.gif 1 -
+/wp-content/themes/ProjectTheme/lib/upload_main/upload.php 1 http://austinfarm.com/wp-content/themes/ProjectTheme/lib/upload_main/upload.php
+/ss.php 6 -
+/fckeditor.js 1 -
+/fckeditor/license.txt 1 -
+/wp-includes/fonts/common_configuration.php 1 -
+/wp-includes/fonts/cache_checkexpreses.php 1 -
+/wp-content/plugins/history-collection/download.php 1 -
+/phpmyadmin/docs.css 1 -
+/fckeditor/fckconfig.js 1 -
+/ycportal/webpublish/module.main 1 -
+/whir_system/module/security/login.aspx 1 -
+/wp-includes/theme-compat/config_options.php 1 -
+/wso.php 7 -
+/admin/Editor/assetmanager/assetmanager.asp 2 -
+/admin/default_image.aspx 2 -
+/wp-includes/pomo/ww.php 1 -
+/aspcms/ 1 -
+/wp-admin/css/css.php 2 -
+/wp-includes/theme-compat/cache_checkexpreses.php 1 -
+/uploadify/uploadify.php 1 http://austinfarm.com/uploadify/uploadify.php
+/admin/fckeditor/editor/filemanager/connectors/php/upload.phpindex.php 1 AUSTINFARM.com/admin/fckeditor/editor/filemanager/connectors/php/upload.phpindex.php
+/wp-content/uploads/2015/03/ 1 -
+/wp-content/plugins/simple-image-manipulator/controller/download.php 1 -
+/licence.txt 1 -
+/web-console 1 -
+/console/js/CTRSRequestParam.js 1 -
+/admin/SouthidcEditor/Dialog/dialog.js 1 -
+/admin/index.php 1 -
+/max-templates/classic/styles/app.css 1 -
+/server/php/files/samplc.php 1 -
+/changelog.txt 1 -
+/wp-content/src.php 2 -
+/app/images/login/logo.png 1 -
+/inc/playerKinds.xml 1 -
+/Admin/Images/LoginImages/admin_text.gif 1 -
+/fckeditor/editor/filemanager/connectors/uploadtest.html 1 -
+/wp-content/plugins/robotcpa/f.php 1 -
+/wp-content/uploads/wpallimport/uploads/fff459503761f4cbc8ea067d284bf027/db.php 1 -
+/fckeditor/editor/filemanager/connectors/php/upload.phpindex.php 1 AUSTINFARM.com/fckeditor/editor/filemanager/connectors/php/upload.phpindex.php
+/fluxbb/ 1 -
+/wp-content/plugins/wp-symposium/server/php/cvrZFqjLKokUKO.php 1 -
+/browserconfig.xml 6 -
+/wp-includes/wp-con1ent.php 1 -
+/cache/ 1 -
+/wp-includes/common_configuration.php 1 -
+/phpmyadmin/ 1 -
+/fck/editor/filemanager/browser/default/connectors/test.html 1 http://austinfarm.com/fck/editor/filemanager/browser/default/connectors/test.html
+/list.php 1 -
+/wp-content/plugins/ww.php 1 -
+/phpwind/ 1 -
+/SiteEngineManager/components/Editor/assetmanager/assetmanager.aspx 2 -
+/wp-includes/theme-compat/ss.php 1 -
+/wp-content/setup.php 2 -
+/wp-includes/pomo/common_configuration.php 1 -
+/feed 2 -
+/login/Jeecms.do 1 -
+/api/api_user.xml 1 -
+/wp-content/plugins/inboundio-marketing/admin/partials/csv_uploader.php 4 -
+/wp-content/plugins/wp-custom-pages/wp-download.php 1 -
+/wp-includes/theme-compat/cache_checkexpress.php5 1 -
+/wp-includes/css/wso.php 1 -
+/apple-touch-icon-120x120.png 6 -
+/wp-content/uploads/ww.php 1 -
+/wp-content/plugins/website-contact-form-with-file-upload/lib/wide-image/image-processor.php 2 -
+/includes/ 1 -
+/wp-content/plugins/filedownload/download.php/ 1 -
+/wp-content/plugins/wso.php 1 -
+/tmp-upload-images/samplc.php 1 -
+/wp-admin/includes/image-import.php 1 http://austinfarm.com/wp-admin/includes/image-import.php
+/phpbb/ 1 -
+/apple-touch-icon-120x120-precomposed.png 6 -
+/ycportal/js/wbTextBox/showimg.jsp 1 -
+/bbsmax/ 1 -
+/ymail/images/index_r1_c4.jpg 1 -
+/ckfinder/ckfinder.html 1 -
+/oecms/ 1 -
+/assetmanager/assetmanager.aspx 2 -
+/discuz/ 2 -
+/web2/login_template/1.files/Logo1.jpg 1 -
+/console/auth/reg_newuser.jsp 1 -
+/wp-content/themes/estrutura-basica/scripts/download.php 1 -
+/images/login_03.gif 1 -
+/rss.php 2 -
+/README.md 1 -
+/wp-content/plugins/wpshop/includes/ajax.php 2 -
+/text/javascript 1 -
+/wp-includes/css/ww.php 1 -
+/Error.aspx 1 -
+/editor/assetmanager/assetmanager.asp 2 -
+/wp-includes/pomo/was-wry.php 1 -
+/wso2.php 2 -
+/wp-includes/fonts/config_options.php 1 -
+/maxcms/ 1 -
+/wp-includes/theme-compat/common_configuration.php 1 -
+/images/login9/login_33.jpg 1 -
+/admin/Editor/assetmanager/assetmanager.aspx 2 -
+/wp-config.php-s 1 -
+/wp-includes/wp-var.php 1 -
+/install/index.php 1 -
+/helpnew/faq/faq_simple_zh_CN.jsp 1 -
+/bbs/ 3 -
+/clientscript/vbulletin_ajax_htmlloader.js 1 -
+/info.php 2 -
+/wp-config.php- 1 -
+/admin/template/article_more/config.htm 1 -
+/wp-content/plugins/gravityforms/css/formsmain.css 2 -
+/\"%20+%20gaJsHost%20+%20\"google-analytics.com/ga.js 5 -
+/common/help/images/helplogo.gif 1 -
+/foosun/ 1 -
+/zblog/ 1 -
+/wp-content/force-download.php 2 -
+/wp-content/wp-admin.php 2 -
+/CHANGELOG.txt 1 -
+/lazycms/ 1 -
+/License.txt 3 -
+/wp-includes/fonts/ 1 -
+/server/php/ 1 http://austinfarm.com/server/php/
+/ckeditor/ckfinder/ckfinder.html 1 -
+/wp-content/plugins/wptf-image-gallery/lib-mbox/ajax_load.php 1 -
+/wp-content/plugins/gi-media-library/download.php 1 -
+/app/login.jsp 1 -
+/common/help/images/helplogo_zh.gif 1 -
+/editor/ 3 -
+/wp-content/plugins/justified-image-grid/download.php 3 -
+/v-web/counter.class 1 http://austinfarm.com/
+/200.php 1 -
+/coremail/ 1 -
+/plus/heightsearch.php 1 -
+/system/Login.aspx 1 -
+/tpl/user/tpl1/css/skins/blue.css 1 -
+/manager/html 1 -
+/wp-includes/theme-compat/ww.php 1 -
+/plug// 1 -
+/cms/ 3 -
+/atom.xml 2 -
+/wp-content/plugins/aspose-cloud-ebook-generator/aspose_posts_exporter_download.php 1 -
+/auth/login 2 -
+/farmmap.htm 5 -
+/js/buttons.js 1 -
+/assetmanager/assetmanager.asp 2 -
+/Ntalker/lawfirm.aspx 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 3278
+89.248.167.219 4727 4727 14913755 20150818182852
+37.236.216.65 372 372 1133829 20150819221600
+54.153.72.157 252 252 795894 20150827013553
+46.216.11.214 140 140 441254 20150825145026
+83.215.182.193 113 113 353599 20150820122337
+52.17.22.135 99 99 348249 20150826181543
+54.191.15.185 99 99 348249 20150815135428
+96.245.48.66 97 97 304991 20150802050718
+54.153.112.59 96 96 337696 20150823003350
+193.201.227.57 86 86 265916 20150811121552
+222.253.157.247 2 2 6340 20150823185752
+178.205.193.84 4 4 12680 20150825090503
+77.120.211.70 4 4 12664 20150825054338
+91.243.232.76 4 4 12648 20150824114720
+176.210.2.5 2 2 6340 20150825015453
+213.87.248.108 4 4 12664 20150824140344
+46.188.125.104 4 4 12664 20150824085945
+100.2.34.119 4 18 140887 20150811181022
+46.161.58.162 1 1 4321 20150831001517
+183.89.119.64 2 2 6324 20150824072330
+188.19.18.67 2 2 6340 20150824071554
+37.29.74.236 1 1 4321 20150811165623
+66.87.125.216 4 18 140887 20150823203036
+109.126.254.166 2 2 6324 20150825094955
+91.238.49.13 2 2 6324 20150824072649
+212.92.189.48 4 4 12648 20150825084306
+83.139.133.88 2 2 6340 20150825031344
+188.126.39.46 4 4 12680 20150824043639
+213.87.132.154 2 2 6324 20150824151841
+145.255.181.59 2 2 6340 20150823221909
+91.230.151.158 4 4 12664 20150825114754
+85.140.2.65 2 2 6340 20150825011825
+96.240.250.29 0 2 113590 
+176.194.24.177 6 6 19020 20150825141230
+188.143.234.82 10 10 31610 20150824083404
+178.166.202.231 2 2 6340 20150825041710
+93.185.23.152 2 2 6324 20150824145659
+173.252.112.115 0 2 45848 
+88.147.152.243 2 2 6324 20150824112949
+67.252.30.223 6 20 145290 20150801160536
+70.209.141.247 4 16 79989 20150805204950
+46.148.143.70 2 2 6340 20150824093538
+188.0.189.236 2 2 6340 20150824012026
+24.105.241.25 3 8 38565 20150818091443
+95.72.197.39 2 2 6340 20150825130141
+87.255.2.221 2 2 6324 20150825102553
+201.170.124.251 20 20 63320 20150825130948
+176.50.91.82 4 4 12664 20150824094313
+176.119.103.204 2 2 6340 20150824081741
+37.23.112.95 2 2 6340 20150824070357
+178.92.56.157 2 2 6324 20150824154001
+74.67.17.61 4 4 9409 20150812075305
+128.75.176.116 2 2 6340 20150824035051
+75.133.114.115 8 22 150246 20150807123136
+217.23.186.152 2 2 6324 20150824110304
+176.115.138.166 10 10 31668 20150825044404
+217.23.187.13 2 2 6324 20150825024341
+88.242.58.222 4 4 12648 20150824065254
+113.166.11.77 2 2 6340 20150824075741
+151.0.51.58 2 2 6324 20150825125432
+188.186.28.60 2 2 6324 20150825112529
+176.241.153.112 2 2 6324 20150825125856
+209.201.52.210 11 52 384554 20150826150812
+131.253.25.178 0 9 98001 
+123.23.165.129 2 2 6340 20150825144759
+188.234.11.219 4 4 12664 20150825131100
+94.77.160.54 2 2 6340 20150824073824
+70.209.132.124 4 18 140887 20150813111033
+178.44.172.145 2 2 6340 20150824035635
+46.23.149.115 2 2 6324 20150824100229
+31.181.97.176 2 2 6340 20150824024107
+62.152.95.70 2 2 6340 20150824055801
+195.238.119.58 2 2 6340 20150824134451
+74.76.31.221 3 12 47230 20150816125229
+37.29.21.138 6 6 19020 20150825065651
+178.123.55.80 2 2 6340 20150824024419
+217.118.78.105 4 4 12664 20150825082616
+50.188.74.185 6 19 84415 20150827130242
+95.32.71.137 2 2 6340 20150824013535
+67.87.226.126 1 9 39428 20150821234010
+109.207.80.120 4 4 12664 20150825121241
+23.240.168.146 40 64 319595 20150807103014
+37.204.22.190 6 6 19020 20150825130916
+188.162.38.142 4 4 12680 20150825063420
+94.245.130.11 2 2 6340 20150824002621
+107.77.76.53 10 20 116077 20150802174804
+145.255.21.190 2 2 6340 20150825135730
+213.87.141.133 2 2 6340 20150824015847
+108.8.235.236 7 25 323294 20150813143906
+96.240.251.118 17 38 346542 20150812074244
+178.45.48.15 2 2 6340 20150825133303
+84.18.120.87 2 2 6340 20150824104636
+96.228.116.117 4 9 42886 20150821234009
+78.81.134.103 6 6 19020 20150825024829
+107.77.76.96 7 12 47974 20150822082449
+187.94.31.30 1 9 39428 20150817154503
+5.167.104.89 2 2 6340 20150824132713
+173.209.211.211 0 1 55479 
+85.255.179.163 6 6 19020 20150825100050
+188.16.196.163 2 2 6324 20150825103828
+89.178.131.205 4 4 12664 20150825132037
+68.237.140.71 0 2 113590 
+188.190.64.94 2 2 6340 20150824120738
+46.160.21.217 2 2 6340 20150825130411
+109.187.109.224 2 2 6324 20150825063103
+109.60.205.164 6 6 19004 20150825124556
+37.215.32.96 4 4 12664 20150824200704
+74.90.136.31 4 18 140887 20150818144732
+109.165.82.71 2 2 6340 20150824061918
+84.18.126.152 2 2 6340 20150824103534
+188.68.142.107 2 2 6340 20150825094419
+46.109.118.117 4 4 12664 20150824163406
+109.191.121.135 2 2 6340 20150825043610
+46.49.52.99 2 2 6340 20150824165217
+54.201.188.141 2 2 5021 20150831070048
+67.240.56.175 4 18 140887 20150813004252
+72.79.234.222 12 40 291133 20150812222458
+92.38.173.181 2 2 6324 20150824150441
+177.103.203.244 1 6 37798 20150817170015
+37.144.207.164 6 6 19004 20150825051619
+46.52.220.6 2 2 6340 20150825081431
+92.255.226.45 4 4 12664 20150824140926
+78.36.135.116 2 2 6340 20150824024337
+178.234.92.169 2 2 6324 20150825115623
+73.186.122.31 6 24 206178 20150827222717
+84.18.119.25 2 2 6340 20150824055536
+128.68.129.51 2 2 6340 20150824121245
+89.169.5.108 2 2 6324 20150825024550
+95.190.70.104 2 2 6340 20150824224733
+178.69.253.108 4 4 12680 20150825084134
+85.192.189.49 2 2 6340 20150824013020
+5.228.120.152 2 2 6340 20150825115012
+108.4.139.119 1 9 39428 20150807213348
+5.138.47.126 2 2 6340 20150824124930
+176.125.71.184 2 2 6340 20150824010748
+176.115.37.157 2 2 6340 20150824144944
+184.20.42.27 24 87 726711 20150825203047
+113.175.0.191 8 8 25344 20150825014859
+107.77.70.92 4 18 140837 20150806214854
+188.164.178.9 2 2 6340 20150825052834
+46.167.66.209 2 2 6340 20150824104828
+191.250.233.26 2 2 6324 20150824135020
+95.32.10.84 2 2 6340 20150825143510
+95.105.106.71 2 2 6340 20150825041320
+88.147.153.14 2 2 6324 20150824113919
+178.44.112.209 2 2 6324 20150824125826
+176.215.204.26 2 2 6324 20150823222027
+178.184.163.24 4 4 12664 20150824094948
+2.61.39.233 2 2 6324 20150824103843
+69.37.134.22 20 38 325461 20150807131029
+108.183.175.204 1 9 39428 20150811192725
+5.165.169.17 6 6 19004 20150824062552
+212.253.162.128 2 2 6340 20150824121229
+5.138.176.66 2 2 6340 20150824112619
+70.215.20.93 4 18 140887 20150809230334
+85.26.235.177 2 2 6340 20150825132844
+94.41.224.45 4 4 12648 20150825074238
+94.181.233.90 2 2 6340 20150824121051
+178.213.119.246 6 6 19004 20150824232722
+104.236.196.7 1 1 4321 20150804150508
+91.229.177.231 2 2 6340 20150825004841
+36.47.167.10 6 6 11796 20150812051338
+107.77.70.30 3 3 5088 20150821112151
+95.78.195.162 2 2 6324 20150825144605
+71.181.48.115 7 22 143756 20150826180244
+107.77.76.63 4 18 140894 20150801235923
+77.232.140.228 4 4 12680 20150825054005
+2.132.85.18 2 2 6324 20150824044034
+213.87.120.5 4 4 12664 20150825132311
+74.76.153.179 4 18 140887 20150829085231
+77.40.116.144 4 4 12664 20150825121705
+175.176.173.30 1 1 0 20150828105913
+128.71.42.110 2 2 6340 20150824104628
+14.170.118.138 2 2 6340 20150824104341
+84.51.92.39 2 2 6340 20150824030309
+89.251.155.202 2 2 6340 20150825121316
+90.188.144.99 4 4 12664 20150824130852
+146.127.253.44 6 20 145175 20150806153252
+178.212.225.14 2 2 6340 20150825123535
+78.156.234.149 2 2 6340 20150825115443
+217.118.81.27 2 2 6340 20150825140141
+46.61.242.4 4 4 12680 20150825083928
+188.68.139.168 6 6 19004 20150824144244
+176.15.201.6 2 2 6340 20150824131133
+213.135.95.114 4 4 12664 20150825082012
+194.135.16.202 2 2 6340 20150824071956
+74.209.19.166 7 7 14447 20150807134934
+191.34.29.170 1 9 39428 20150817024237
+68.14.31.117 14 29 221337 20150802085830
+46.8.38.102 2 2 6324 20150824235331
+178.207.101.237 2 2 6340 20150824043027
+31.132.176.135 2 2 6324 20150824061337
+193.238.132.76 6 6 18988 20150825124827
+5.141.236.36 2 2 6340 20150824100705
+158.255.52.74 4 4 12680 20150823224831
+70.193.210.92 4 4 9359 20150807100634
+91.210.55.134 2 2 6340 20150824105430
+176.8.122.151 2 2 6340 20150824110738
+71.161.165.204 13 33 338459 20150815180357
+71.164.70.173 1 6 37798 20150810103815
+199.30.24.105 0 2 24094 
+193.33.241.251 2 2 6340 20150825092223
+37.147.167.69 2 2 6340 20150824113448
+107.77.76.91 4 18 140894 20150801101040
+95.153.131.85 4 4 12680 20150824110012
+37.194.255.166 2 2 6324 20150824002230
+88.247.212.213 6 6 19004 20150825012855
+31.47.142.18 2 2 6340 20150825073043
+192.92.196.150 1 1 2962 20150804082537
+31.163.254.205 2 2 6340 20150825031447
+46.165.13.38 4 4 12680 20150825085630
+108.8.200.49 6 15 108177 20150820122002
+178.77.247.254 4 4 12664 20150825083151
+178.211.187.161 2 2 6324 20150824112639
+173.68.158.232 0 1 55479 
+92.126.60.246 2 2 6340 20150824020528
+94.178.251.142 2 2 6340 20150825111344
+204.60.125.226 4 10 105780 20150813132248
+77.240.175.185 1 1 2799 20150823163243
+69.203.89.61 9 42 296686 20150812185103
+1.54.79.157 2 2 6340 20150824103830
+67.240.50.133 10 25 151953 20150807230628
+178.234.61.254 2 2 6340 20150824064900
+178.35.23.49 4 4 12648 20150824001104
+85.140.34.48 4 4 12664 20150825024035
+150.70.97.119 1 1 2799 20150823204024
+178.218.107.193 2 2 6340 20150825091438
+96.236.112.157 1 9 39428 20150829142855
+192.169.202.99 4 4 9409 20150830105133
+52.0.89.236 1 1 4321 20150818053618
+24.2.241.236 14 31 164100 20150812053050
+188.44.107.221 4 4 12664 20150825044521
+201.94.236.139 1 9 39428 20150825071121
+95.78.40.62 2 2 6340 20150825041458
+177.193.235.28 1 9 39428 20150808062846
+176.65.127.134 2 2 6324 20150823214446
+95.190.43.120 4 4 12664 20150824014938
+74.76.72.242 4 18 140887 20150822221805
+178.92.59.91 4 4 12664 20150825075844
+83.220.238.126 2 2 6340 20150825093726
+70.215.13.199 3 17 136516 20150806091834
+176.15.244.107 6 6 18988 20150825120310
+83.237.47.76 4 4 12680 20150824014929
+177.19.69.214 1 9 39428 20150828094925
+209.239.182.78 13 41 373747 20150806134905
+46.191.152.55 2 2 6340 20150824060911
+178.124.23.163 10 10 31668 20150824235229
+95.17.231.228 4 4 12664 20150825113935
+77.51.61.238 2 2 6340 20150825123236
+91.204.176.13 2 2 6340 20150825040209
+213.171.58.222 2 2 6324 20150825124808
+50.187.219.149 4 18 140887 20150819223231
+176.126.252.12 1 1 4321 20150828205810
+95.72.220.183 4 4 12664 20150824200621
+46.181.145.171 2 2 6324 20150824145458
+54.78.149.241 1 1 4321 20150811071327
+74.209.21.204 4 18 140837 20150805103120
+62.232.8.82 1 1 4321 20150824035736
+77.45.161.154 2 2 6340 20150823222022
+37.99.217.155 2 2 6324 20150824144236
+188.186.11.6 2 2 6340 20150825090336
+37.79.11.92 2 2 6324 20150824151110
+67.248.9.15 8 18 292508 20150808073202
+94.245.180.49 2 2 6340 20150824000702
+31.173.85.88 2 2 6324 20150824044736
+178.166.209.181 6 6 18988 20150823230233
+95.81.218.192 2 2 6340 20150825114309
+67.240.57.193 32 137 1142472 20150830094043
+5.141.220.143 2 2 6324 20150824115110
+91.218.136.17 1 1 2799 20150824100546
+85.253.93.225 2 2 6324 20150824140457
+74.76.75.184 3 3 5088 20150822084955
+188.234.0.45 2 2 6340 20150825043120
+46.61.20.22 8 8 25328 20150825073232
+199.19.249.196 2 2 5598 20150824025450
+14.162.133.70 4 4 12664 20150824171130
+178.72.99.237 2 2 6340 20150824130948
+166.137.252.21 4 18 140887 20150825123233
+67.240.54.116 3 12 103089 20150811193802
+52.2.11.142 1 1 700 20150828164455
+94.180.223.73 1 1 4321 20150813120259
+188.162.38.72 2 2 6324 20150824135940
+58.187.147.40 2 2 6340 20150824202132
+173.252.79.118 0 1 1019 
+5.164.232.46 2 2 6340 20150825090547
+178.72.99.232 4 4 12664 20150825041836
+174.236.37.135 3 12 103089 20150816142445
+70.215.7.198 1 9 39428 20150808115050
+70.215.9.80 7 21 145975 20150830144306
+95.29.217.225 4 4 12664 20150824144737
+87.119.230.213 2 2 6324 20150825144109
+173.252.79.116 0 1 530 
+159.253.172.179 2 2 6324 20150825003959
+213.87.143.234 4 4 12669 20150824040827
+62.210.251.69 6 6 12 20150812224601
+37.19.167.191 2 2 6324 20150825044107
+190.102.61.174 2 2 6340 20150824062356
+46.201.33.7 2 2 6340 20150824091849
+176.111.101.179 8 8 25328 20150824131449
+92.100.3.5 2 2 6340 20150824062504
+90.154.69.164 4 4 12664 20150824112041
+62.78.40.146 2 2 6340 20150824102700
+107.77.76.114 3 3 5088 20150808082331
+178.45.145.156 2 2 6340 20150825125308
+90.188.128.141 2 2 6340 20150825075826
+66.31.166.65 5 5 10109 20150809111354
+71.235.159.13 6 36 219743 20150827185232
+109.174.1.74 2 2 6340 20150824145818
+173.9.111.61 0 1 530 
+5.228.250.28 2 2 6324 20150824083755
+195.191.59.208 2 2 6340 20150825081020
+78.85.191.138 6 6 19004 20150825091943
+213.233.147.84 0 1 22924 
+46.147.76.124 6 6 19004 20150824111218
+46.138.89.15 1 1 4321 20150806013104
+195.88.58.197 2 2 6340 20150825145207
+212.253.106.34 2 2 6340 20150825101602
+94.100.192.46 6 6 19004 20150825053513
+108.44.53.6 5 17 227660 20150802192153
+213.87.129.126 3 3 9139 20150824014730
+24.105.241.199 11 39 286862 20150827205821
+70.209.142.38 4 18 140887 20150826073103
+91.236.199.1 2 2 6340 20150824131657
+85.26.164.87 2 2 6340 20150824164922
+83.219.151.211 4 4 12680 20150825142426
+213.129.32.152 2 2 6340 20150824235726
+95.189.98.227 4 4 12680 20150824232454
+5.141.195.161 2 2 6340 20150824125537
+72.79.210.73 4 18 140887 20150822212647
+31.8.31.84 2 2 6324 20150825055455
+95.68.146.87 2 2 6340 20150825102533
+213.138.86.11 4 4 12664 20150824155934
+95.105.58.90 2 2 6324 20150825065104
+72.79.235.170 4 18 140887 20150812071503
+91.202.85.53 2 2 6340 20150824045104
+178.184.135.102 2 2 6340 20150823200043
+37.230.243.70 2 2 6340 20150824041144
+37.55.167.169 2 2 6340 20150824093823
+5.142.110.85 2 2 6340 20150824134139
+95.72.191.1 2 2 6340 20150825040414
+67.158.180.113 3 12 103089 20150818090418
+24.62.30.144 0 1 55479 
+37.1.222.114 10 10 31510 20150806202450
+108.8.229.94 3 16 135404 20150801105908
+5.166.12.170 2 2 6340 20150824061055
+176.77.97.61 4 4 12648 20150824171434
+217.118.91.54 4 4 12680 20150824223611
+87.225.26.37 2 2 6324 20150825005354
+95.83.190.99 2 2 6340 20150823181316
+166.137.252.120 15 25 305238 20150823162152
+95.70.71.254 6 6 19004 20150824222326
+109.188.127.9 2 2 6340 20150824101905
+83.149.37.159 2 2 6340 20150824110457
+201.3.154.95 2 2 6340 20150825084150
+85.236.21.171 5 5 15479 20150824183703
+37.55.4.74 2 2 6340 20150825113727
+46.250.123.184 2 2 6324 20150824102515
+67.240.50.241 23 71 650636 20150807215117
+188.164.188.153 2 2 6340 20150825110212
+83.69.0.66 12 12 38040 20150825103718
+5.133.161.122 6 6 18988 20150825033634
+212.118.42.185 4 4 12664 20150825063207
+91.237.205.126 2 2 6340 20150823193128
+95.29.221.4 2 2 6324 20150825053114
+37.193.129.130 4 4 12664 20150824085608
+85.140.0.85 2 2 6324 20150825023600
+108.20.205.27 1 9 39428 20150808223410
+178.41.70.247 1 1 2799 20150824060951
+213.87.120.47 4 4 12680 20150825090208
+69.35.200.62 12 54 422675 20150817223709
+176.197.183.29 2 2 6340 20150825085412
+5.164.58.239 2 2 6340 20150824103838
+62.183.85.218 6 6 18988 20150825145351
+103.246.38.196 5 5 13680 20150828105914
+62.85.36.53 2 2 6324 20150825113341
+92.51.116.123 2 2 6340 20150824045939
+178.136.206.60 2 2 6340 20150825145042
+31.8.164.25 2 2 6324 20150824103209
+101.108.100.184 1 6 37798 20150830131240
+66.152.203.51 3 12 47230 20150814215010
+31.41.62.46 6 6 18988 20150824183245
+82.208.100.37 2 2 6340 20150824094707
+78.25.121.253 2 2 6340 20150824174346
+213.87.138.137 2 2 6340 20150825110420
+213.138.94.159 4 4 12680 20150825104303
+213.88.105.136 10 10 31668 20150825085330
+85.115.248.222 2 2 6324 20150824050410
+46.39.34.184 4 4 12680 20150825054326
+85.140.246.7 2 2 6340 20150824115540
+88.147.142.226 8 8 25344 20150825062806
+85.192.189.14 2 2 6324 20150824064634
+2.40.48.181 15 29 164793 20150820014918
+217.77.215.143 2 2 6340 20150825113023
+179.183.209.53 1 9 39428 20150813134434
+88.244.66.47 2 2 6340 20150824075625
+108.176.65.34 7 30 243983 20150810164029
+128.70.98.56 4 4 12664 20150825080200
+188.35.14.12 4 4 12680 20150824184137
+46.211.220.186 4 4 12680 20150825131131
+46.241.70.92 4 4 12664 20150824110441
+150.70.173.14 1 1 2799 20150825121055
+85.203.18.66 2 2 1981 20150801143619
+94.181.14.224 2 2 6324 20150824035721
+46.229.140.145 2 2 6340 20150825095212
+213.177.101.9 4 4 12680 20150824130812
+85.174.77.68 2 2 6324 20150825091159
+109.205.249.18 10 10 31684 20150825035546
+46.50.195.47 2 2 6340 20150824052703
+52.20.97.145 1 1 768 20150829030014
+46.185.117.31 3 3 12963 20150830054107
+95.37.238.49 2 2 6324 20150824105022
+212.174.30.208 2 2 6324 20150825114845
+71.181.48.186 4 4 9359 20150803165408
+93.80.233.152 2 2 6340 20150824070138
+94.19.6.249 4 4 12680 20150824172222
+85.174.77.227 4 4 12680 20150825010826
+217.118.95.68 2 2 6324 20150825052830
+95.72.23.236 2 2 6340 20150824042548
+91.226.166.70 2 2 6340 20150824023610
+46.146.78.4 2 2 6324 20150825124007
+5.141.197.208 2 2 6324 20150824032620
+85.26.241.249 2 2 6340 20150825011807
+91.202.105.57 2 2 6340 20150825052141
+70.209.131.96 4 18 140887 20150828185216
+83.149.34.143 2 2 6324 20150825043759
+37.190.63.45 12 12 38008 20150825080508
+189.105.82.57 1 9 39428 20150819074819
+80.240.219.87 4 4 12648 20150824060302
+46.229.140.149 2 2 6340 20150824140631
+71.195.150.183 4 12 41578 20150818191635
+83.169.196.147 4 4 12664 20150824032857
+46.73.20.19 2 2 6340 20150824115105
+95.32.129.219 2 2 6340 20150824133726
+78.36.230.189 2 2 6340 20150824150851
+85.26.235.12 2 2 6340 20150824052022
+74.76.30.31 4 18 140894 20150801071909
+162.245.233.166 5 27 180315 20150821101931
+31.23.173.212 4 4 12648 20150825080856
+181.137.50.204 1 9 39428 20150810230236
+84.53.226.107 2 2 6340 20150824075026
+206.116.185.254 0 1 22924 
+178.120.25.44 2 2 6340 20150824122454
+46.175.38.101 2 2 6340 20150824222632
+178.206.37.3 2 2 6340 20150825101125
+166.137.252.87 4 18 140887 20150827143802
+185.16.136.250 2 2 6340 20150824085544
+171.233.13.44 2 2 6340 20150825023453
+189.155.234.112 4 4 12680 20150824235705
+123.17.145.7 8 8 25360 20150825044700
+93.79.213.161 8 8 25328 20150825081949
+217.118.79.21 2 2 6340 20150824060702
+31.41.110.199 2 2 6340 20150825061653
+178.65.198.238 2 2 6340 20150824061711
+194.8.147.85 8 8 25328 20150824205304
+77.247.239.212 2 2 6324 20150824104351
+31.23.83.74 2 2 6340 20150824142238
+150.70.188.169 1 1 2799 20150824045209
+93.158.243.132 4 4 12664 20150824161518
+95.8.42.42 2 2 6340 20150824163251
+67.240.60.180 2 10 43749 20150823210503
+70.209.149.131 4 18 140887 20150821125547
+94.73.155.10 1 1 4320 20150801125707
+67.248.14.89 12 38 287464 20150814070713
+31.132.176.177 2 2 6340 20150823183714
+66.220.146.30 0 1 22924 
+88.135.80.21 2 2 6324 20150825021250
+113.182.2.121 2 2 6340 20150824011107
+178.134.241.235 2 2 6340 20150824053425
+91.246.112.181 4 4 12680 20150824200316
+176.194.242.193 2 2 6340 20150825124337
+37.215.19.40 2 2 6340 20150824142931
+74.106.67.124 23 35 257267 20150815150556
+31.40.86.141 2 2 6340 20150823213206
+213.88.20.44 2 2 6324 20150824211258
+81.163.49.101 2 2 6340 20150825142708
+91.79.91.225 4 4 12680 20150825111127
+91.229.240.90 2 2 6324 20150825040435
+176.8.90.218 13 13 56173 20150825232717
+81.20.205.80 2 2 6340 20150824203926
+62.245.45.46 2 2 6324 20150824112351
+213.24.134.187 2 2 6324 20150824130118
+213.87.139.119 2 2 6340 20150825050359
+32.217.30.37 4 4 9409 20150816121248
+178.123.168.25 2 2 6340 20150824050219
+2.93.225.159 6 6 19004 20150825104130
+177.230.14.47 2 2 6324 20150824121534
+62.181.50.202 4 4 12664 20150824145332
+83.139.133.78 2 2 6324 20150825130935
+94.158.47.182 2 2 6340 20150823230421
+72.79.207.31 4 18 140894 20150802010903
+178.121.230.205 2 2 6340 20150824114409
+94.50.156.130 2 2 6324 20150825085916
+76.118.1.197 1 9 39428 20150823145348
+188.163.75.88 6 6 19004 20150825013851
+78.162.44.211 2 2 6340 20150823191741
+5.76.224.111 6 6 18988 20150825050214
+5.143.207.6 2 2 6324 20150824171014
+213.87.121.141 2 2 6340 20150824081106
+125.27.105.247 4 4 12664 20150825092339
+188.162.36.27 2 2 6324 20150825022610
+178.158.236.60 6 6 18988 20150825095255
+46.165.14.203 2 2 6340 20150825012104
+1.55.191.205 4 4 12680 20150825110841
+109.169.255.221 4 4 12648 20150825113556
+217.66.152.49 2 2 6324 20150824162510
+128.68.99.161 4 4 12664 20150825133046
+5.140.87.91 2 2 6324 20150825082322
+201.37.160.53 1 9 39428 20150807103356
+95.70.96.239 2 2 6340 20150825081749
+24.60.203.97 2 17 55930 20150802145022
+77.222.97.72 2 2 6340 20150825134305
+68.237.136.67 4 18 140887 20150829141656
+109.254.254.37 4 4 12680 20150825061433
+37.1.130.47 4 4 12664 20150825143944
+37.122.84.231 2 2 6324 20150825065255
+78.85.73.254 2 2 6340 20150824123027
+109.161.13.197 4 4 12664 20150825100639
+46.164.187.82 2 2 6324 20150825123516
+178.95.20.92 8 8 25344 20150824232704
+194.169.217.152 2 2 1981 20150812020309
+150.70.97.98 1 1 2799 20150825060416
+69.195.60.16 1 2 5339 20150802124727
+70.215.4.24 3 12 103097 20150801161559
+72.79.226.182 4 13 103789 20150816171852
+212.253.247.138 16 16 50664 20150825003051
+74.76.153.41 8 12 133657 20150810102345
+95.154.151.64 2 2 6340 20150825142430
+178.217.40.98 2 2 6324 20150825101917
+188.186.32.35 6 6 18988 20150824124639
+77.35.235.240 4 4 12648 20150825101408
+216.165.95.71 3 3 5088 20150820121315
+77.87.101.93 2 2 6340 20150824180604
+46.147.136.19 2 2 6324 20150824131023
+37.204.240.94 2 2 6324 20150824032124
+178.74.64.3 2 2 6340 20150825031230
+88.147.153.226 4 4 12664 20150824063132
+109.86.11.197 2 2 6340 20150825072841
+217.118.83.155 2 2 6340 20150824133338
+70.109.237.123 4 18 140894 20150802180112
+126.64.100.76 2 2 6340 20150825101245
+88.8.65.254 4 4 12648 20150824020747
+95.153.128.234 2 2 6340 20150824104132
+5.128.10.79 6 6 19020 20150825084350
+108.8.236.81 1 9 39428 20150814072920
+109.225.49.4 6 6 19020 20150825140917
+216.227.57.135 12 25 99747 20150822124225
+82.112.181.18 2 2 6340 20150825032345
+176.104.156.149 2 2 6340 20150824052309
+5.141.229.202 4 4 12680 20150824015435
+188.113.8.178 2 2 6340 20150824182429
+96.240.253.167 5 5 13730 20150829085330
+54.146.76.6 3 3 12960 20150803113555
+5.2.57.70 2 2 6324 20150825085449
+193.33.240.96 4 4 12648 20150825141034
+188.0.174.198 2 2 6340 20150825070742
+5.166.200.252 2 2 6324 20150824160255
+188.190.83.52 6 6 18988 20150824201951
+74.76.152.224 4 4 9416 20150802093844
+107.77.76.24 3 12 47230 20150814155126
+113.183.199.42 2 2 6340 20150824041713
+217.145.24.151 4 4 12680 20150825000421
+91.237.203.1 2 2 6340 20150825103849
+178.44.187.247 2 2 6340 20150825042842
+54.191.7.8 3 3 9919 20150820064159
+24.2.240.51 17 70 473128 20150828163106
+72.79.202.230 4 9 42886 20150812101445
+91.204.150.176 6 6 18988 20150824234218
+77.51.57.237 2 2 6340 20150824064119
+67.240.61.228 8 36 281774 20150828194012
+95.71.197.127 2 2 6340 20150824151051
+107.77.76.120 6 6 10176 20150816085442
+178.207.42.66 4 4 12680 20150825044639
+145.255.21.185 2 2 6324 20150824072438
+178.218.107.239 2 2 6324 20150824235734
+41.101.127.159 2 2 6324 20150824093421
+82.146.36.157 1 1 4321 20150806192358
+67.83.217.84 8 36 281774 20150817210503
+167.114.172.225 5 5 7475 20150809184059
+96.233.162.224 7 7 14497 20150815155445
+176.112.13.185 2 2 6324 20150824070349
+174.236.35.169 3 12 103089 20150808095438
+176.213.171.63 2 2 6324 20150825031257
+178.207.32.104 4 4 12664 20150824112341
+46.229.140.197 2 2 6340 20150825143842
+178.72.71.56 4 4 12680 20150824062826
+178.78.54.14 2 2 6324 20150824021719
+178.45.119.177 4 4 12648 20150824134455
+94.41.5.124 2 2 6340 20150824214000
+194.169.217.218 2 2 1981 20150814233408
+213.251.253.210 2 2 6340 20150825063957
+65.55.210.155 1 12 216641 20150822031133
+109.162.91.105 2 2 6340 20150824015432
+125.24.159.114 4 4 12680 20150825125641
+104.168.32.221 6 6 22167 20150812092032
+70.209.144.220 4 4 9409 20150815101721
+92.50.139.186 4 4 12664 20150824220843
+54.68.111.124 1 1 4321 20150804133257
+109.62.230.192 2 2 6340 20150825052609
+176.100.223.209 2 2 6340 20150824100421
+31.8.31.201 2 2 6324 20150824231052
+176.125.209.2 2 2 6324 20150824173545
+188.68.139.156 2 2 6340 20150825125036
+54.191.6.207 1 1 3507 20150820093836
+85.140.0.157 4 4 12680 20150824090133
+173.252.112.114 0 1 22924 
+24.105.201.137 0 1 58111 
+85.26.186.121 2 2 6340 20150824053533
+78.160.238.103 2 2 6340 20150824142249
+185.3.35.69 2 2 6340 20150823214709
+89.178.20.2 6 6 19020 20150825103527
+46.39.54.3 2 2 6340 20150824151001
+188.233.155.128 2 2 6340 20150825131103
+89.204.69.12 2 2 6340 20150825023209
+14.162.21.124 2 2 6324 20150824022719
+67.248.15.194 4 4 9409 20150818113342
+31.130.198.49 2 2 6324 20150825043554
+70.215.1.220 4 4 9359 20150805185229
+95.106.17.129 2 2 6340 20150824153845
+171.249.65.48 2 2 6324 20150824041514
+178.207.7.250 2 2 6340 20150824035732
+84.52.73.186 2 2 6340 20150825084850
+5.141.192.127 2 2 6340 20150825034918
+188.191.169.231 4 4 12680 20150825050031
+68.237.141.90 11 11 23906 20150809083418
+83.149.9.67 2 2 6324 20150824012643
+173.252.112.102 0 1 22924 
+45.47.205.19 4 5 8048 20150817094324
+23.27.44.186 2 2 1981 20150809142748
+93.113.14.200 6 6 19004 20150824183252
+37.113.168.40 2 2 6324 20150825032059
+107.77.161.1 5 19 145208 20150829074126
+111.206.36.138 0 1 22924 
+5.141.88.118 2 2 6340 20150825102319
+184.154.36.172 7 7 22375 20150829085046
+145.255.2.76 2 2 6324 20150825054033
+185.15.62.134 2 2 6340 20150824052420
+46.16.228.254 4 4 12664 20150824150833
+91.121.179.219 1 1 707 20150814074848
+46.164.245.134 2 2 6340 20150824073006
+79.172.117.134 2 2 6324 20150824184828
+37.235.132.224 2 2 6324 20150824093412
+185.57.31.149 2 2 6324 20150824105603
+91.246.113.35 2 2 6324 20150824125002
+195.184.207.176 2 2 6340 20150824160410
+96.236.112.223 12 26 159705 20150813141554
+183.60.243.187 5 5 22165 20150823143408
+196.23.22.4 2 2 7120 20150820041803
+46.166.75.192 2 2 6340 20150825043114
+108.8.204.244 8 27 183773 20150825100043
+95.73.174.243 2 2 6340 20150825064027
+188.255.116.166 2 2 6340 20150823184814
+92.38.160.91 2 2 6324 20150825114304
+173.252.90.80 0 1 7208 
+31.173.240.175 2 2 6324 20150825000954
+92.126.37.192 2 2 6340 20150825100756
+85.93.59.171 2 2 6340 20150825055136
+46.229.140.61 2 2 6324 20150825085026
+145.255.3.27 4 4 12680 20150823211657
+74.76.166.246 1 9 39428 20150804072712
+94.29.57.132 4 4 12680 20150825135557
+52.21.1.93 9 9 31659 20150820145603
+37.215.50.16 2 2 6324 20150825100237
+2.94.120.223 6 6 19004 20150824160157
+171.250.22.216 2 2 6340 20150825003342
+5.8.206.7 2 2 6324 20150825100748
+189.31.184.129 5 5 17515 20150823091427
+213.87.123.100 4 4 12680 20150825030926
+67.85.221.221 5 19 141594 20150801144741
+73.149.56.162 2 10 43749 20150826145721
+83.220.236.76 2 2 6340 20150825014437
+50.111.151.253 27 47 367710 20150809114338
+70.199.196.43 0 1 55479 
+190.238.90.111 1 9 39428 20150824144359
+83.220.238.83 2 2 6340 20150824152503
+188.18.14.190 2 2 6324 20150824102346
+74.76.31.83 18 47 299998 20150814124614
+24.92.40.50 1 6 37798 20150810192018
+52.22.138.179 1 1 979 20150828164455
+62.106.108.219 2 2 6324 20150824100439
+95.190.87.81 2 2 6340 20150824130933
+67.240.49.97 11 35 195380 20150808161403
+166.137.252.60 1 1 4321 20150826203158
+112.64.235.253 1 1 4321 20150820063002
+89.223.47.213 4 4 12664 20150825125122
+213.242.49.193 4 4 12680 20150824093204
+89.237.51.208 2 2 6340 20150824064344
+166.137.252.25 3 12 103089 20150814151557
+208.87.232.180 3 7 182407 20150828104424
+128.71.23.250 4 4 12680 20150825112549
+128.70.207.167 2 2 6324 20150824081341
+136.169.249.145 2 2 6324 20150824120053
+199.168.151.87 1 9 39428 20150812113944
+46.148.18.226 2 2 6010 20150808091933
+213.142.53.192 4 4 12664 20150825085322
+24.48.209.91 4 4 12680 20150824230505
+176.125.43.209 2 2 6324 20150824150150
+37.113.188.30 2 2 6340 20150825104638
+178.47.243.156 2 2 6340 20150824042501
+213.24.135.175 2 2 6340 20150824162417
+69.35.201.186 4 18 140887 20150816102145
+85.108.88.78 2 2 6340 20150823223918
+95.86.226.250 6 6 19004 20150825071642
+74.209.22.10 3 3 5096 20150802000621
+69.195.60.150 4 18 140887 20150809074149
+80.76.106.209 4 4 12664 20150825085154
+46.138.38.21 2 2 6324 20150824041037
+217.118.78.41 2 2 6340 20150825012410
+173.252.79.112 0 2 1100 
+31.204.6.8 2 2 6324 20150823235845
+94.75.44.57 2 2 6340 20150824215946
+8.224.4.158 1 9 39428 20150811062741
+5.139.252.227 4 4 12664 20150825044041
+31.44.61.29 2 2 6340 20150825061321
+89.178.92.250 2 2 6340 20150824023744
+109.191.155.111 2 2 6340 20150824035040
+31.148.88.130 2 2 6340 20150824140500
+75.65.78.107 0 1 22924 
+31.13.144.1 2 2 6340 20150825045237
+5.44.168.56 10 10 31652 20150825013643
+31.163.150.10 4 4 12680 20150824125302
+95.25.64.26 2 2 6340 20150824051759
+91.195.2.144 2 2 6340 20150824044838
+212.34.122.133 4 4 12648 20150824145058
+5.167.156.56 2 2 6324 20150824094113
+71.181.48.158 8 8 20201 20150815121222
+188.232.232.61 2 2 6324 20150825032452
+5.138.62.124 2 2 6340 20150825130221
+83.149.35.143 2 2 6324 20150824074922
+95.190.112.32 2 2 6324 20150824103741
+91.215.78.132 2 2 6340 20150824005035
+213.87.101.110 2 2 6340 20150825075610
+213.24.135.246 2 2 6340 20150825124357
+109.252.47.181 6 6 19004 20150825123320
+85.25.12.33 1 1 4321 20150805083218
+37.146.255.168 2 2 6340 20150825115121
+125.60.156.208 2 2 6340 20150825045613
+108.8.238.173 4 18 140887 20150827212738
+85.117.121.130 4 4 12680 20150824172854
+172.249.230.136 1 9 39428 20150805234410
+31.8.0.221 2 2 6340 20150823225056
+176.212.227.107 2 2 6340 20150824101538
+85.26.164.152 2 2 6340 20150823193250
+89.28.165.189 2 2 6340 20150825040930
+128.74.209.225 2 2 6340 20150825021125
+188.168.215.24 4 4 12680 20150825084003
+2.135.74.89 2 2 6340 20150824040353
+31.41.60.113 2 2 6324 20150824151518
+94.254.193.102 2 2 6340 20150824044433
+161.202.72.171 1 1 4321 20150817153026
+176.65.127.131 2 2 6340 20150825120634
+70.215.9.184 3 17 136566 20150809095708
+217.65.89.9 1 1 2799 20150825022214
+173.252.74.118 0 1 22924 
+94.28.191.113 2 2 6340 20150825021945
+176.125.136.201 2 2 6340 20150824094740
+178.207.139.117 2 2 6340 20150823235852
+31.173.80.191 2 2 6340 20150825143736
+14.142.45.18 2 2 6324 20150824143355
+188.162.229.10 2 2 6324 20150825022203
+213.24.126.174 2 2 6340 20150824082320
+85.115.248.230 2 2 6340 20150824001102
+178.167.109.237 2 2 6324 20150825100024
+2.94.117.175 2 2 6340 20150825100428
+178.49.76.74 2 2 6340 20150825091248
+95.153.128.62 2 2 6340 20150824073732
+213.155.203.6 2 2 6340 20150824133656
+178.93.149.74 6 6 19020 20150825023917
+109.248.83.164 8 8 25328 20150824205040
+192.92.196.247 1 1 4321 20150821141124
+217.118.81.20 2 2 6340 20150824073625
+96.233.173.223 3 17 136566 20150823094011
+69.171.227.115 4 4 17284 20150820015147
+93.124.31.222 2 2 6340 20150824001459
+89.23.16.245 4 4 12664 20150825074743
+216.227.63.140 4 18 140887 20150826172146
+93.156.20.172 2 2 6324 20150824150635
+166.137.252.93 3 12 103089 20150821135149
+69.41.14.160 0 1 1170 
+66.102.6.162 0 1 527 
+67.183.7.112 8 8 25312 20150825135507
+81.177.127.82 2 2 6340 20150825062831
+178.216.222.8 2 2 6340 20150825080724
+91.185.95.112 2 2 6340 20150825102705
+54.87.125.103 1 1 4321 20150830105728
+5.141.192.23 2 2 6324 20150825143644
+78.111.187.138 3 3 9139 20150825085449
+192.92.196.126 1 1 1940 20150804082535
+95.52.168.38 4 4 12664 20150825115238
+91.241.153.168 2 2 6340 20150825061948
+69.171.228.119 0 1 1170 
+188.0.189.119 2 2 6324 20150825064052
+166.137.252.90 4 18 140887 20150819102343
+212.35.171.57 8 8 25328 20150825142958
+83.30.31.183 2 2 6340 20150825140918
+201.146.140.193 16 16 50672 20150825132455
+95.153.134.12 2 2 6340 20150824091941
+109.187.5.11 2 2 6324 20150825100427
+216.227.60.153 3 12 103089 20150815144101
+88.200.136.143 2 2 6324 20150824115243
+96.224.6.143 1 1 4321 20150817180825
+46.0.55.52 4 4 12680 20150823212443
+108.44.7.248 4 18 140887 20150823193806
+31.173.84.249 2 2 6340 20150824012712
+176.115.137.84 2 2 6340 20150825071903
+5.18.190.206 2 2 6324 20150825074320
+37.215.147.190 2 2 6324 20150825122739
+84.18.119.79 2 2 6324 20150825035141
+184.154.36.176 11 11 30270 20150830085233
+109.184.122.221 2 2 6340 20150825104032
+188.113.21.159 2 2 6340 20150824062258
+109.87.246.98 4 4 12680 20150824094324
+92.47.164.116 2 2 6340 20150824115057
+176.196.230.66 2 2 6324 20150824131245
+213.87.224.160 2 2 6324 20150825113744
+176.125.38.226 4 4 12664 20150824092143
+91.219.35.3 4 4 12680 20150824123344
+128.70.69.207 6 6 19020 20150825123256
+85.95.178.78 2 2 6340 20150824134303
+213.24.127.99 2 2 6324 20150825143201
+78.139.80.18 2 2 6340 20150825042525
+70.209.132.89 5 19 145158 20150807083716
+67.240.63.47 4 18 140887 20150810103821
+94.75.50.207 2 2 6340 20150824111858
+71.164.66.15 7 25 323294 20150809072005
+177.245.11.232 1 6 37798 20150814235314
+178.66.5.81 4 4 12680 20150824062659
+178.184.240.56 2 2 6340 20150825092610
+74.209.21.99 4 12 44516 20150808112740
+54.201.36.199 2 2 7120 20150824135228
+87.117.37.19 2 2 6340 20150825142901
+91.185.245.6 2 2 6324 20150825042301
+5.141.195.207 2 2 6340 20150824023128
+89.222.164.13 2 2 6340 20150824174018
+79.54.64.7 1 9 39428 20150818024956
+91.205.128.8 6 6 19020 20150825091708
+213.87.101.107 2 2 6324 20150825072040
+46.172.211.181 2 2 6340 20150824051338
+95.190.120.106 4 4 12648 20150825025749
+178.34.17.228 2 2 6324 20150825021724
+91.204.252.142 6 6 19004 20150824151330
+166.137.252.123 3 3 5088 20150827171546
+94.45.75.21 2 2 6340 20150825060558
+95.32.30.20 2 2 6340 20150824083128
+107.77.70.87 4 18 140887 20150807132106
+213.87.122.104 4 4 12680 20150825055203
+176.101.245.5 2 2 6340 20150825060654
+109.252.83.200 2 2 6324 20150823232356
+188.234.28.32 4 4 12680 20150825143619
+77.243.119.58 2 2 6340 20150825013901
+46.98.98.192 2 2 6324 20150824152417
+97.127.186.183 0 1 22924 
+42.112.84.26 2 2 6340 20150825024542
+71.197.242.51 7 25 323294 20150823140628
+77.40.116.9 2 2 6340 20150825060218
+179.176.100.29 12 12 37992 20150825145025
+107.77.70.63 4 9 42886 20150830101357
+5.141.211.81 2 2 6340 20150824070817
+47.20.179.197 4 18 140894 20150801060013
+178.215.84.27 2 2 6324 20150825120042
+69.124.145.238 3 3 5088 20150808134632
+212.34.107.101 4 4 12680 20150825030620
+92.101.179.162 2 2 6340 20150825125459
+93.183.248.79 4 4 12648 20150825122612
+95.79.254.223 2 2 6324 20150825084752
+77.122.39.183 6 6 19020 20150825122552
+89.106.198.60 2 2 6340 20150825094033
+71.192.247.131 4 18 140887 20150827080248
+32.218.130.227 4 18 140887 20150808134101
+70.215.20.48 1 6 30523 20150830141839
+101.226.51.228 1 1 4321 20150829062930
+95.191.209.225 4 4 12664 20150825015718
+74.108.37.69 3 17 136516 20150806222110
+72.89.83.83 4 18 140887 20150819074122
+72.70.236.41 29 72 481354 20150829122621
+213.24.134.27 2 2 6340 20150825051612
+68.237.138.59 4 10 105780 20150817175407
+185.24.57.128 2 2 6340 20150824113107
+171.96.167.202 2 2 6324 20150824015315
+5.44.168.89 8 8 25360 20150825084953
+176.15.246.250 6 6 19004 20150824144228
+94.254.144.223 2 2 6340 20150824073153
+124.120.4.102 2 2 6340 20150824044134
+213.24.133.131 4 4 12664 20150825142404
+213.24.125.62 8 8 25360 20150825034008
+78.25.123.172 2 2 6340 20150824070718
+116.105.95.153 4 4 12664 20150824222702
+178.186.139.208 2 2 6340 20150824012210
+82.149.141.108 2 2 6340 20150824142511
+167.114.156.198 5 5 7475 20150811154844
+37.48.112.74 1 1 4321 20150815052532
+176.51.170.134 2 2 6340 20150824012651
+130.0.233.146 25 25 87675 20150828064220
+85.117.118.14 2 2 6324 20150825010806
+209.239.181.178 1 1 4321 20150824094915
+90.189.25.105 2 2 6340 20150824140528
+90.154.70.33 2 2 6340 20150825110629
+85.140.2.52 2 2 6340 20150824123355
+32.215.144.202 28 88 639090 20150831182044
+189.47.128.100 4 4 12664 20150825063052
+117.254.75.205 0 1 22924 
+186.251.16.212 1 9 39428 20150820103928
+178.234.22.139 2 2 6340 20150825101127
+62.33.234.2 2 2 6340 20150825122059
+121.54.54.39 2 2 6340 20150824213442
+89.179.4.178 2 2 6340 20150824102046
+70.215.19.188 4 18 140887 20150821070422
+109.172.59.201 2 2 6340 20150825085956
+117.214.104.34 1 1 4321 20150815154505
+175.101.68.49 2 2 6340 20150824031601
+107.77.76.124 13 31 333470 20150815065524
+91.197.64.49 2 2 6324 20150824123047
+62.76.21.16 2 2 6324 20150824043103
+68.192.130.95 3 12 103089 20150817064406
+88.200.136.147 2 2 6324 20150824112310
+31.202.180.8 2 2 6340 20150824090523
+5.138.150.252 2 2 6340 20150824000253
+31.132.176.189 2 2 6340 20150824112816
+91.246.112.226 3 3 9123 20150824131236
+66.220.156.117 0 1 22924 
+74.76.74.29 4 18 140887 20150817100918
+95.153.131.210 2 2 6340 20150824091447
+178.218.107.152 4 4 12664 20150825105753
+178.212.225.152 2 2 6340 20150824051203
+123.25.59.85 4 4 12680 20150825114355
+176.116.213.43 2 2 6340 20150823181555
+46.16.228.164 2 2 6324 20150824134647
+85.26.233.99 6 6 19004 20150824144427
+31.180.60.106 2 2 6324 20150824101235
+109.226.88.3 2 2 6324 20150824212641
+188.227.44.241 2 2 6340 20150825040420
+37.215.190.251 2 2 6324 20150825131609
+109.60.166.94 2 2 6340 20150824113615
+5.141.230.95 2 2 6340 20150825065459
+59.120.179.76 1 1 4321 20150831004215
+176.195.129.10 2 2 6340 20150824083947
+176.116.212.39 4 4 12680 20150825131851
+217.118.91.53 4 4 12680 20150824030351
+212.119.233.44 2 2 6340 20150824094125
+78.170.65.179 2 2 6340 20150824210610
+37.122.48.116 2 2 6340 20150824060422
+202.46.56.66 1 1 2448 20150830164131
+173.252.120.114 0 1 22924 
+90.151.46.186 4 4 12664 20150824082718
+91.204.252.84 2 2 6340 20150825022125
+70.215.3.94 0 2 113590 
+37.115.129.90 18 18 56014 20150811061750
+78.85.73.51 2 2 6340 20150824054132
+37.112.110.248 8 8 25328 20150824231648
+85.174.196.23 2 2 6324 20150824114612
+208.123.223.231 2 2 1981 20150812215313
+46.173.5.97 2 2 6340 20150825114522
+79.31.152.237 1 9 39428 20150812100629
+166.137.252.52 8 36 281774 20150823073128
+94.29.57.65 6 6 19020 20150824165136
+46.201.220.12 2 2 6340 20150824041718
+46.158.148.159 2 2 6340 20150825033005
+92.125.21.168 2 2 6340 20150824070349
+209.239.187.114 4 18 140837 20150805165009
+46.39.54.232 4 4 12680 20150825133008
+95.54.24.118 2 2 6324 20150824144842
+213.24.125.136 2 2 6324 20150824155305
+62.76.78.2 2 2 6324 20150823213634
+185.5.63.37 1 9 39428 20150824075138
+70.109.254.250 4 18 140887 20150828114705
+92.100.246.193 4 4 12680 20150825063323
+171.233.247.134 2 2 6340 20150825054523
+62.183.86.105 2 2 6324 20150825091521
+176.115.120.128 2 2 6340 20150825035305
+108.8.116.197 4 18 140887 20150815220821
+31.180.211.174 4 4 12680 20150825095814
+71.127.4.217 3 3 5088 20150816103302
+188.17.94.182 6 6 19004 20150825030612
+78.25.123.215 4 4 12664 20150825144008
+92.38.43.216 4 4 12680 20150825122916
+95.32.4.240 2 2 6340 20150825142049
+95.79.219.235 4 4 12680 20150824053841
+52.21.140.86 1 1 707 20150827115828
+45.47.135.70 4 18 140837 20150805075918
+173.252.73.117 0 1 7208 
+85.140.0.194 2 2 6340 20150825132422
+46.150.225.163 4 4 12664 20150823235119
+87.117.37.145 2 2 6340 20150824112526
+121.54.54.53 1 1 2799 20150824103123
+37.213.129.240 2 2 6324 20150824122758
+178.65.92.168 2 2 6340 20150824225231
+190.79.201.200 1 9 39428 20150810074051
+92.43.4.248 2 2 6324 20150824024405
+24.105.241.90 17 40 264652 20150824101121
+128.73.176.158 2 2 6340 20150824053646
+83.174.252.8 2 2 6340 20150824001612
+108.8.231.5 36 120 1037706 20150822080117
+145.255.171.53 2 2 6340 20150825114041
+62.122.208.190 2 2 6340 20150825121945
+212.109.30.217 4 4 12664 20150825132756
+183.81.13.106 2 2 6340 20150824022245
+5.166.245.71 2 2 6340 20150825025736
+77.35.54.177 4 4 12664 20150824211447
+79.165.189.152 2 2 6324 20150824092511
+77.34.45.88 2 2 6340 20150825052840
+32.217.17.35 4 18 140887 20150829143332
+134.249.130.26 6 6 18972 20150825010156
+42.113.159.197 2 2 6324 20150824032343
+85.95.179.199 2 2 6340 20150824132345
+95.72.87.144 2 2 6324 20150825070336
+84.18.119.76 2 2 6340 20150824032726
+187.65.228.28 1 9 39428 20150826160626
+178.22.199.216 2 2 6340 20150825111235
+71.235.64.124 6 36 219750 20150831191317
+174.236.0.202 3 6 6718 20150826164915
+178.122.136.212 2 2 6324 20150825043043
+37.144.184.132 2 2 6340 20150824080209
+189.82.183.151 1 9 39428 20150830181647
+128.69.66.37 2 2 6340 20150825132030
+79.126.60.232 1 1 4320 20150801173440
+5.101.130.139 8 8 25360 20150824225103
+85.192.189.5 2 2 6340 20150824081456
+184.153.119.93 9 27 211216 20150830130147
+31.132.176.215 2 2 6340 20150824173157
+23.94.191.234 3 3 4324 20150803051630
+213.87.128.85 2 2 6340 20150825112051
+193.107.140.128 2 2 6324 20150824064720
+128.74.120.220 2 2 6324 20150825093600
+46.229.140.239 2 2 6324 20150825130543
+109.74.222.233 2 2 6340 20150824055235
+5.141.91.241 4 4 12664 20150825023731
+93.185.192.91 2 2 6324 20150824061035
+128.70.207.169 2 2 6340 20150825124113
+94.29.124.78 8 8 25296 20150824231700
+91.226.190.87 2 2 6340 20150825140530
+5.141.189.85 2 2 6324 20150823223152
+178.66.93.47 2 2 6340 20150824095813
+27.77.113.140 2 2 6340 20150825023602
+124.107.149.48 2 2 6340 20150824090822
+87.94.84.5 4 4 12664 20150825143426
+31.223.145.247 2 2 6340 20150824080932
+178.215.108.9 4 4 12664 20150825145257
+216.227.83.147 10 28 328382 20150809102301
+188.162.229.6 4 4 12680 20150825015907
+188.124.45.171 2 2 6340 20150824130409
+176.120.40.86 2 2 6340 20150824185002
+213.87.128.154 2 2 6340 20150825074255
+37.75.200.249 8 8 25360 20150825051518
+109.100.228.214 1 1 4321 20150816131025
+107.77.76.54 6 6 18001 20150806131324
+5.227.15.172 2 2 6340 20150824091221
+5.166.225.170 2 2 6340 20150824053053
+194.60.77.183 2 2 6340 20150824053855
+176.110.225.206 2 2 6340 20150825114849
+5.44.168.245 4 4 12680 20150825104015
+95.27.170.130 2 2 6324 20150824040617
+37.55.189.35 4 4 12648 20150825015111
+88.135.245.244 2 2 6324 20150824063631
+174.236.39.17 1 1 4321 20150830024827
+178.211.189.41 2 2 6340 20150824071924
+178.234.58.47 4 4 12680 20150825141237
+216.227.63.187 4 18 140887 20150830092340
+178.44.134.165 2 2 6324 20150824085607
+178.206.30.98 4 4 12680 20150824025850
+78.36.145.57 2 2 6340 20150824095045
+37.212.44.173 2 2 6324 20150824052415
+96.233.179.11 6 24 206178 20150826090013
+85.26.164.199 2 2 6340 20150824052629
+62.140.244.33 2 2 6324 20150824162715
+193.35.96.28 2 2 6340 20150824063859
+212.90.60.236 2 2 6324 20150824020128
+194.48.218.137 4 4 12664 20150823234957
+77.39.14.59 2 2 6340 20150825045150
+46.148.253.214 2 2 6340 20150825114837
+37.131.218.35 2 2 6340 20150824074700
+188.162.166.14 2 2 6340 20150824064635
+78.25.121.16 2 2 6340 20150825100957
+5.128.177.29 2 2 6340 20150824165557
+188.122.234.102 4 4 12664 20150824160617
+109.169.137.251 2 2 6340 20150824041932
+89.232.118.201 2 2 6340 20150824064839
+194.44.62.70 2 2 6340 20150824065538
+74.70.133.111 16 58 432070 20150831113234
+188.16.198.124 2 2 6324 20150825095658
+178.141.7.243 2 2 6340 20150824084741
+74.71.236.160 6 24 321361 20150802123548
+178.206.222.224 2 2 6324 20150824115906
+31.131.81.83 2 2 6324 20150825004702
+107.77.70.117 4 18 140887 20150821192924
+46.147.82.141 2 2 6340 20150824101237
+37.1.128.199 2 2 6340 20150825002618
+109.110.67.13 4 4 12680 20150825120418
+69.195.52.77 4 4 9416 20150802101919
+87.244.18.18 2 2 6324 20150823232848
+31.162.44.25 4 4 12664 20150824143527
+69.35.201.183 7 21 145975 20150812210357
+109.120.51.154 4 4 12680 20150824145004
+72.229.61.99 4 18 140887 20150815174918
+178.206.26.247 2 2 6340 20150825132039
+213.87.137.73 2 2 6324 20150825081316
+176.62.182.94 6 6 19004 20150825125920
+5.141.194.59 2 2 6340 20150825073728
+67.240.61.222 3 12 103097 20150801162349
+107.77.76.31 4 12 44516 20150823082742
+82.208.101.103 2 2 6324 20150825121237
+5.141.196.166 2 2 6324 20150824080033
+70.192.35.81 1 9 39428 20150828164856
+91.205.209.155 2 2 6324 20150824062643
+27.3.255.59 2 2 6340 20150824072135
+109.172.98.8 2 2 6340 20150824060911
+72.79.196.123 32 53 171717 20150807133116
+59.145.102.130 2 2 6340 20150825032611
+109.95.75.48 4 4 12680 20150825135142
+70.209.133.54 7 21 145975 20150815104322
+176.212.210.12 4 4 12680 20150825075855
+185.78.113.234 4 4 12680 20150825092754
+133.130.49.166 5 5 7475 20150822141125
+5.141.205.136 2 2 6324 20150824044512
+170.28.128.49 4 18 140837 20150807091005
+92.246.188.150 2 2 6340 20150824170506
+91.219.165.248 4 4 12664 20150825073513
+5.44.172.69 6 6 19020 20150825101400
+14.166.39.24 6 6 18988 20150824111914
+212.35.177.206 2 2 6324 20150824095039
+176.193.174.246 2 2 6340 20150824154058
+188.232.188.8 4 4 12680 20150825120051
+95.67.150.160 2 2 6324 20150825061128
+95.129.239.243 2 2 6324 20150824033342
+108.6.180.46 31 84 612790 20150813201901
+5.44.168.5 2 2 6324 20150824133819
+113.182.195.70 2 2 6324 20150824083219
+31.129.115.229 2 2 6324 20150824032129
+95.142.108.155 2 2 1981 20150824231603
+67.240.57.35 7 23 150964 20150823173346
+82.114.227.59 2 2 6340 20150825130707
+213.87.120.219 2 2 6324 20150824233005
+174.236.4.2 5 18 283556 20150816081550
+194.165.0.6 2 2 6340 20150824131256
+95.161.253.84 2 2 6340 20150825043419
+190.55.208.194 2 2 6340 20150824090201
+95.57.182.7 2 2 6340 20150824081141
+117.196.8.144 2 2 6324 20150824043658
+97.118.231.135 0 1 55479 
+96.237.166.128 4 18 140894 20150801090900
+176.49.159.100 2 2 6324 20150824011431
+94.178.16.46 4 4 12680 20150825084316
+74.76.152.168 3 3 5038 20150803174153
+123.23.31.14 2 2 6324 20150824022433
+213.87.133.43 2 2 6324 20150824230428
+187.153.20.49 1 1 4321 20150831161029
+14.166.144.225 1 1 2799 20150824014240
+185.17.135.100 2 2 6340 20150824183937
+178.216.252.176 2 2 1981 20150805205607
+176.50.137.90 2 2 6340 20150825061054
+113.186.64.1 2 2 6324 20150824234623
+23.246.86.130 2 10 43749 20150818112352
+85.93.59.3 2 2 6340 20150825103149
+46.63.184.163 2 2 6340 20150824085757
+78.111.186.193 2 2 6324 20150824045313
+31.180.89.213 2 2 6340 20150824102117
+32.217.30.89 3 12 103039 20150804105903
+83.149.35.249 2 2 6340 20150824153308
+185.29.57.115 2 2 6340 20150823223408
+188.232.228.20 2 2 6340 20150825033342
+174.236.37.13 4 17 117963 20150826133056
+78.111.187.161 2 2 6340 20150824145340
+45.116.77.58 1 1 4321 20150812025411
+85.115.248.34 2 2 6340 20150824082052
+75.67.15.122 7 25 323294 20150816092810
+188.17.60.155 2 2 6340 20150824042808
+37.131.198.223 2 2 6324 20150824090951
+5.141.238.166 2 2 6324 20150824121113
+91.200.54.10 2 2 6340 20150825074026
+198.45.133.150 7 25 323294 20150817085915
+85.140.0.77 2 2 6340 20150824150140
+71.181.49.72 4 18 140887 20150816073511
+5.141.221.63 2 2 6340 20150825133849
+95.27.83.233 2 2 6324 20150824005938
+46.165.8.44 4 4 12648 20150825112952
+176.97.45.119 2 2 6340 20150824135702
+113.175.196.89 4 4 12664 20150824185445
+46.146.135.137 2 2 6324 20150825114603
+1.52.35.87 4 4 12680 20150825122913
+91.202.85.69 2 2 6324 20150824114245
+94.41.16.206 2 2 6340 20150825142559
+95.10.72.80 2 2 6340 20150824182908
+178.216.200.70 1 1 0 20150820053631
+192.162.212.1 4 4 12664 20150824082752
+32.209.252.26 4 18 140837 20150805131026
+69.41.14.215 0 4 32307 
+141.105.33.157 8 8 25360 20150825104856
+159.224.66.216 2 2 6324 20150824014236
+176.121.192.73 2 2 6340 20150824000755
+113.163.68.18 6 6 19004 20150825065019
+92.126.53.192 2 2 6340 20150823200308
+94.198.234.209 2 2 6324 20150824141044
+67.240.61.196 21 41 354157 20150810071608
+118.68.132.149 2 2 6340 20150824202539
+108.8.204.192 7 25 323294 20150809080117
+31.180.89.168 2 2 6340 20150825134910
+95.153.129.28 2 2 6340 20150825141126
+70.209.143.185 6 22 146643 20150829114043
+78.85.16.5 2 2 6340 20150825060927
+101.57.118.179 2 2 6340 20150824081950
+188.187.24.2 4 4 12680 20150824081031
+37.79.74.232 2 2 6340 20150824151202
+31.131.106.245 2 2 6324 20150824162922
+108.8.210.136 13 14 31187 20150816093246
+78.25.121.196 2 2 6340 20150824083756
+91.76.130.109 2 2 6340 20150824053201
+5.167.144.4 2 2 6324 20150824003619
+178.218.23.206 2 2 6324 20150825073800
+217.66.157.11 8 8 25344 20150825104613
+109.202.59.128 2 2 6324 20150825130455
+37.79.249.171 2 2 6340 20150824125606
+62.76.12.124 4 4 12680 20150824075744
+173.62.5.48 3 3 5038 20150804104110
+107.77.76.84 4 6 70207 20150805192531
+95.188.10.233 4 4 12664 20150824132239
+95.105.26.120 2 2 6340 20150824045812
+83.24.69.58 2 2 4321 20150813111526
+188.17.4.86 2 2 6340 20150824073418
+31.148.113.148 8 8 25328 20150824063451
+37.21.32.198 2 2 6340 20150824103904
+46.146.4.32 2 2 6340 20150823212739
+216.82.243.84 4 18 140887 20150820082626
+113.170.183.244 6 6 19020 20150825034711
+95.70.36.201 2 2 6340 20150823205104
+213.87.100.75 2 2 6340 20150824133333
+72.197.160.142 0 1 58111 
+5.165.192.63 2 2 6340 20150824085344
+188.233.95.141 2 2 6324 20150823221131
+5.139.105.219 2 2 6340 20150824010844
+70.40.229.167 1 9 39428 20150831102840
+96.89.208.17 1 9 39428 20150818134206
+89.18.134.83 2 2 6340 20150824142736
+123.28.236.164 2 2 6324 20150824143850
+107.188.0.132 4 18 140887 20150814170621
+84.59.155.164 1 9 39428 20150819160231
+89.151.179.198 2 2 6324 20150825090126
+185.57.29.251 4 4 12680 20150825010558
+85.26.235.136 2 2 6340 20150824143809
+62.192.250.107 2 2 6340 20150825025007
+176.212.70.139 2 2 6340 20150825140803
+93.80.111.17 2 2 6340 20150825144807
+176.96.252.228 2 2 6340 20150825052607
+46.118.190.84 4 4 12664 20150825141455
+5.141.222.143 2 2 6340 20150824143414
+121.54.54.134 1 1 3541 20150824103124
+78.36.59.190 4 4 12664 20150824150830
+178.46.111.64 4 4 12664 20150824071711
+176.210.126.237 4 4 12664 20150825001813
+69.193.29.46 4 18 140887 20150815210945
+95.53.52.151 6 6 18988 20150824142253
+176.107.217.21 2 2 6340 20150824073243
+67.248.14.54 4 4 9409 20150816090440
+54.155.47.32 1 1 4321 20150807132047
+36.248.115.227 5 5 7474 20150803092059
+37.55.207.20 2 2 6340 20150824122925
+5.35.153.44 2 2 6340 20150824194543
+193.150.103.195 2 2 6324 20150825145213
+66.37.33.42 4 4 9409 20150828110903
+46.35.247.30 4 4 12648 20150825095457
+95.153.128.153 2 2 6324 20150824085333
+111.206.36.146 0 2 1683 
+95.32.214.255 2 2 6324 20150824055237
+198.38.4.253 16 60 492925 20150827154243
+46.165.13.165 2 2 6340 20150825035715
+101.226.33.225 1 1 4321 20150818062949
+5.141.230.143 2 2 6340 20150824133902
+54.205.24.172 1 1 4321 20150824172741
+67.218.90.4 7 33 335876 20150817130045
+77.40.113.25 2 2 6324 20150824012407
+46.0.216.15 2 2 6340 20150825134204
+54.153.5.221 3 3 9919 20150813094409
+90.63.208.146 18 18 56980 20150825002855
+187.11.43.208 1 9 39428 20150808170421
+67.240.48.165 5 5 13730 20150815091457
+108.44.60.82 3 12 103089 20150816221415
+46.146.234.52 2 2 6324 20150825083833
+91.122.123.176 2 2 6324 20150823220716
+195.246.106.122 2 2 6324 20150825075741
+216.227.61.109 4 4 9409 20150822095818
+94.153.10.71 13 13 56173 20150825145114
+190.113.191.8 1 9 39428 20150829211704
+178.64.53.10 4 4 12680 20150825113155
+72.79.200.59 4 18 140887 20150810105428
+64.206.87.148 4 18 140887 20150817090615
+62.176.13.187 2 2 6340 20150825121034
+2.62.155.6 2 2 6340 20150824042058
+46.32.85.131 2 2 6340 20150823192649
+192.162.35.240 2 2 6340 20150824135348
+69.35.200.188 7 30 243976 20150816175936
+113.170.94.231 2 2 6340 20150825023005
+190.43.244.54 1 9 39428 20150829002120
+70.209.137.76 3 12 103039 20150804094603
+31.180.66.178 2 2 6340 20150824023203
+97.34.196.54 1 9 39428 20150814101938
+187.112.26.96 1 9 39428 20150804071205
+67.240.59.122 6 20 145275 20150823214811
+178.34.39.8 2 2 6340 20150824141242
+5.141.231.214 4 4 12664 20150825114841
+31.8.18.103 2 2 6340 20150824084008
+188.17.4.94 4 4 12664 20150825071739
+89.254.194.211 4 4 12680 20150824181543
+78.183.161.211 6 6 19004 20150825082241
+77.222.98.16 2 2 6324 20150824035318
+69.41.14.130 2 2 1981 20150818191504
+46.159.188.79 4 4 12680 20150825115346
+194.58.163.100 2 2 6340 20150824144830
+213.87.121.171 2 2 6324 20150824230603
+107.77.76.20 4 18 140887 20150813090608
+5.166.228.120 2 2 6340 20150825002535
+213.87.120.133 2 2 6324 20150823183704
+94.41.211.26 6 6 18988 20150824095743
+161.202.72.150 1 1 4321 20150817062847
+72.79.234.56 11 34 253385 20150813105332
+178.186.183.76 4 4 12664 20150825134726
+77.121.85.86 2 2 6340 20150824154832
+89.250.166.26 3 3 9123 20150825102720
+173.252.110.119 0 2 45848 
+5.79.149.89 2 2 6340 20150825013555
+92.112.124.241 2 2 6324 20150824034243
+67.240.55.85 4 18 140894 20150801144550
+66.30.142.43 7 21 145975 20150827105417
+58.186.211.97 4 4 12648 20150824122604
+71.164.64.77 1 9 39428 20150819163445
+62.133.162.86 2 2 6324 20150824124101
+5.142.216.80 4 4 12664 20150824231931
+200.138.203.63 0 8 35107 
+217.10.38.208 2 2 6324 20150824132659
+93.80.36.209 2 2 6340 20150824061731
+70.199.108.7 3 3 5038 20150805204619
+212.57.180.211 2 2 6340 20150825043312
+66.249.83.173 6 10 21557 20150830141526
+217.66.157.57 2 2 6340 20150825062019
+46.0.68.14 2 2 6324 20150825033045
+150.70.173.46 1 1 2799 20150825143039
+96.240.225.240 10 15 53062 20150808114527
+67.240.62.29 0 8 35107 
+46.191.215.173 2 2 6340 20150824074346
+72.79.196.254 8 22 150246 20150807104002
+178.95.109.244 2 2 6340 20150824172447
+5.141.222.114 6 6 19020 20150824171416
+85.202.228.93 2 2 6340 20150824154003
+88.147.153.30 2 2 6340 20150824171647
+91.240.190.178 8 8 25328 20150825051729
+81.161.24.102 2 2 6340 20150824075536
+5.228.114.118 6 6 18988 20150825121918
+24.60.9.0 3 12 47230 20150823161048
+31.23.219.80 2 2 6340 20150824172606
+176.212.236.173 2 2 6324 20150824153847
+109.120.8.202 2 2 6340 20150825102938
+146.247.32.189 2 2 6340 20150825144832
+201.75.190.43 1 9 39428 20150818205158
+89.20.132.90 4 4 12664 20150824095625
+92.54.203.122 2 2 6324 20150823235751
+123.27.222.219 4 4 12664 20150824154541
+77.108.124.164 2 2 6324 20150824080031
+213.80.147.92 2 2 6324 20150825024916
+91.215.192.7 2 2 6340 20150825070420
+90.151.17.236 8 8 25344 20150825033124
+96.236.120.54 16 57 455242 20150830090833
+107.77.76.113 3 12 103089 20150822114008
+109.198.82.5 6 6 19020 20150825100755
+132.177.184.150 3 14 219560 20150813084523
+95.73.66.45 2 2 6340 20150825040031
+107.77.70.114 4 18 140887 20150829132715
+174.236.37.179 4 18 140887 20150811142112
+31.148.151.179 2 2 6340 20150824120639
+188.163.108.46 2 2 6324 20150824144023
+212.96.109.178 4 4 12680 20150825053744
+217.66.152.72 2 2 6340 20150825142016
+81.193.153.212 4 4 12648 20150825135635
+93.80.96.27 2 2 6324 20150825082820
+117.4.156.65 2 2 6340 20150823214141
+178.34.161.239 4 4 12664 20150824023722
+212.90.61.177 2 2 6340 20150824041301
+166.137.252.63 3 3 5088 20150823105316
+176.49.158.79 2 2 6340 20150825044920
+46.158.105.77 2 2 6340 20150825144352
+84.244.37.122 2 2 6324 20150824051150
+91.202.85.101 4 4 12664 20150824071749
+188.186.208.91 2 2 6324 20150825025553
+94.180.239.91 10 10 31684 20150825050159
+46.180.202.13 2 2 6324 20150825124127
+46.63.78.208 4 4 12680 20150824092520
+178.234.202.98 2 2 6340 20150825082321
+91.185.228.222 2 2 6340 20150825060019
+95.71.137.114 2 2 6324 20150825133553
+95.72.26.3 4 4 12664 20150824090242
+91.185.24.214 2 2 6340 20150825004014
+217.66.158.113 2 2 6340 20150825111308
+177.202.225.156 1 9 39428 20150830184900
+178.34.160.71 2 2 6340 20150824110143
+176.104.126.4 2 2 6324 20150824025718
+178.216.123.241 2 2 6324 20150824053251
+134.249.53.230 1 1 4321 20150811080546
+46.160.96.83 2 2 6340 20150824214529
+92.101.68.91 2 2 6340 20150824063134
+178.205.42.7 2 2 6340 20150824152755
+66.220.146.20 0 2 45848 
+213.193.4.172 2 2 6340 20150824055359
+178.45.114.242 2 2 6324 20150824060707
+109.202.45.14 2 2 6340 20150825093915
+213.132.92.53 2 2 6340 20150824022800
+71.232.27.4 8 24 151671 20150823155211
+116.101.164.74 2 2 6340 20150824033459
+185.52.140.97 2 2 6340 20150825091545
+108.44.7.45 4 18 140837 20150807100058
+213.108.42.119 2 2 6340 20150824122755
+81.177.254.143 2 2 6324 20150824120943
+213.33.200.122 6 6 19020 20150824104421
+178.160.200.165 2 2 6340 20150825092338
+173.9.106.205 3 4 7490 20150803081450
+95.188.242.122 4 4 12664 20150825104747
+5.141.200.136 2 2 6324 20150824141334
+70.209.149.132 1 1 4321 20150814184007
+193.232.52.204 2 2 6324 20150825103610
+88.200.136.144 2 2 6324 20150824075507
+213.242.59.39 2 2 6340 20150824142129
+95.189.62.64 2 2 6340 20150824234708
+5.164.75.86 6 6 19004 20150824180534
+83.139.144.101 2 2 6340 20150824050504
+5.44.168.8 6 6 19004 20150825095611
+14.133.103.52 2 2 6340 20150825133945
+83.220.237.111 2 2 6324 20150824041337
+91.246.112.32 2 2 6340 20150824044141
+85.93.58.142 2 2 6340 20150824114250
+5.140.203.175 2 2 6324 20150825140151
+46.181.90.22 6 6 18988 20150825134550
+87.117.13.180 2 2 6340 20150824031359
+217.118.78.36 4 4 12664 20150824024855
+178.184.65.75 2 2 6340 20150824012103
+109.188.127.12 2 2 6324 20150824031300
+95.55.27.38 2 2 6340 20150825142233
+96.236.122.54 10 19 230974 20150801182012
+66.87.124.83 8 8 18818 20150816095249
+92.255.181.150 3 3 9123 20150824121730
+90.151.204.254 2 2 6340 20150824054558
+95.164.18.19 4 4 12648 20150825135520
+85.26.165.18 2 2 6340 20150825101810
+5.18.191.29 4 4 12664 20150824171310
+72.79.219.164 6 6 10184 20150812083854
+195.114.147.48 6 6 19020 20150825141653
+98.216.50.26 2 15 77226 20150805203858
+201.41.61.77 5 5 17515 20150823091504
+84.18.120.90 2 2 6340 20150825045956
+217.118.93.89 2 2 6340 20150825052111
+109.248.188.79 2 2 6324 20150825044543
+31.8.205.70 4 4 12680 20150825100102
+95.153.133.238 2 2 6324 20150825022204
+1.4.183.240 2 2 6340 20150824005919
+176.209.238.44 4 4 12680 20150825120506
+96.40.97.87 15 31 309704 20150806162601
+109.252.14.83 2 2 6340 20150824125723
+213.87.129.78 2 2 6340 20150824182207
+37.55.165.125 2 2 6340 20150825115244
+178.140.157.22 2 2 6340 20150824072611
+178.126.215.218 4 4 12648 20150824143712
+213.242.23.185 4 4 12664 20150825044100
+5.141.195.95 2 2 6340 20150825034332
+176.107.217.240 2 2 6324 20150825090801
+5.250.141.108 4 4 12664 20150825053638
+37.190.52.63 2 2 6324 20150825030137
+81.163.99.17 2 2 6340 20150825120730
+5.164.244.18 4 4 12664 20150824102051
+69.193.100.243 7 21 145975 20150808085707
+188.255.125.186 2 2 6324 20150824061758
+176.212.178.199 2 2 6340 20150824083449
+178.151.69.52 2 2 6324 20150824141526
+46.148.98.69 6 6 19020 20150824071436
+80.234.56.170 2 2 6340 20150825094443
+67.248.41.122 4 9 42886 20150825113939
+37.146.187.26 4 4 12680 20150825015203
+5.18.53.0 2 2 6340 20150825141456
+217.118.95.92 2 2 6340 20150824164546
+67.240.58.153 4 11 43353 20150803083533
+186.2.20.238 2 2 6340 20150824213237
+188.17.15.251 2 2 6340 20150824133254
+62.133.162.120 2 2 6340 20150825070219
+178.71.105.47 2 2 6324 20150824054847
+185.7.155.21 2 2 6340 20150824123445
+95.161.252.68 2 2 6324 20150824192353
+83.69.30.69 2 2 6340 20150824065858
+145.255.176.170 2 2 6340 20150824073853
+212.109.6.182 6 6 19020 20150825141640
+173.48.66.32 4 18 140887 20150822084318
+176.113.31.254 4 4 12664 20150825053743
+209.194.162.30 3 17 136516 20150806123637
+50.17.2.226 3 3 12963 20150831201441
+89.179.93.23 4 4 12648 20150824171130
+37.122.88.158 2 2 6340 20150824060258
+67.248.42.163 1 8 32220 20150807085456
+46.42.131.66 2 2 6324 20150824100930
+46.4.39.9 2 2 8642 20150803182325
+87.117.12.36 2 2 6340 20150824044427
+85.93.58.165 2 2 6324 20150825035758
+174.236.6.177 1 4 13226 20150831132958
+202.46.48.149 1 1 700 20150830164130
+146.255.251.189 4 4 12680 20150825074206
+176.15.239.32 4 4 12664 20150825033921
+193.176.251.166 2 2 6324 20150824151549
+83.246.253.238 2 2 6324 20150824115502
+178.35.166.184 2 2 6340 20150825091251
+31.180.125.232 2 2 6340 20150824050822
+128.122.200.55 5 27 180265 20150804121949
+118.68.34.157 4 4 12680 20150825014758
+83.149.9.59 2 2 6340 20150824000616
+178.76.204.147 2 2 6340 20150825110318
+91.247.76.80 2 2 1981 20150810171044
+85.93.59.137 2 2 6340 20150825105642
+83.69.0.31 4 4 12664 20150825001941
+94.181.207.167 2 2 6340 20150825121054
+5.139.87.24 2 2 6340 20150825141431
+168.8.56.7 1 9 39428 20150831141431
+94.28.202.180 2 2 6340 20150824142037
+185.93.35.49 2 2 1981 20150817221510
+178.44.196.242 2 2 6340 20150824130429
+176.101.230.220 2 2 6324 20150824172353
+80.78.168.2 1 9 39427 20150801102154
+199.30.25.75 1 9 39818 20150817033407
+23.21.37.147 1 1 4321 20150811201639
+172.56.40.51 1 9 39428 20150814193812
+46.45.235.150 2 2 6324 20150824093934
+95.68.175.111 2 2 6340 20150824144628
+93.80.179.163 2 2 6340 20150824065110
+109.169.239.244 2 2 6340 20150825131602
+96.228.117.101 3 3 5096 20150802095923
+103.30.41.62 1 1 4320 20150801000627
+199.30.25.113 0 9 98001 
+46.72.215.59 2 2 6340 20150824192236
+66.87.125.208 4 18 140887 20150814175325
+91.250.7.1 2 2 6340 20150825075212
+5.139.223.76 2 2 6340 20150824145921
+104.193.9.161 1 1 4321 20150819174737
+87.117.189.59 2 2 6324 20150824021227
+123.98.234.56 2 2 6324 20150823203935
+176.50.108.138 2 2 6340 20150824104753
+188.0.189.244 2 2 6340 20150825062838
+67.240.55.87 4 18 140887 20150807182525
+176.117.216.248 2 2 6340 20150824001023
+31.40.83.1 2 2 6324 20150824023042
+95.37.89.252 2 2 6340 20150824160946
+208.123.223.223 2 2 1981 20150820195901
+91.226.190.245 4 4 12648 20150824101243
+191.36.165.155 2 2 6324 20150824143254
+5.167.68.127 2 2 6324 20150825072523
+111.206.36.145 0 1 1170 
+79.35.145.57 4 4 12648 20150824064238
+62.28.73.109 11 27 302072 20150805121701
+74.209.25.13 7 30 243976 20150822085249
+109.187.137.10 2 2 6340 20150825070234
+88.200.137.149 4 4 12664 20150825144757
+188.18.242.88 2 2 6340 20150824042850
+212.74.198.15 2 2 6340 20150825102457
+91.228.12.88 2 2 6324 20150825091407
+141.105.52.148 2 2 6340 20150825004103
+75.172.71.36 0 2 8364 
+37.151.96.71 6 6 19004 20150825131514
+188.168.215.3 6 6 18988 20150824083219
+37.230.223.186 2 2 6340 20150825041918
+178.129.88.14 2 2 6340 20150824165609
+128.75.224.163 4 4 12680 20150824191147
+150.70.173.11 2 2 5598 20150825074449
+174.236.9.13 3 12 103089 20150816154334
+46.164.242.66 2 2 6324 20150824185555
+66.249.83.179 0 2 4468 
+5.141.226.184 6 6 18988 20150824203824
+125.26.224.232 4 4 12680 20150825070011
+68.237.142.3 3 12 103089 20150823134159
+67.248.45.4 6 22 149024 20150831081051
+95.32.163.52 8 8 25344 20150824200240
+78.191.13.216 6 6 18988 20150825115847
+74.76.75.196 3 12 103097 20150801081546
+84.18.120.16 2 2 6340 20150824041912
+31.130.255.26 2 2 6324 20150824153115
+37.192.101.101 2 2 6340 20150824032740
+65.110.136.155 4 18 140887 20150809143626
+109.163.234.4 1 1 4321 20150828043403
+23.235.26.132 3 12 103089 20150811143556
+208.125.81.53 24 36 261849 20150812165342
+67.240.57.111 19 63 373830 20150820204156
+24.92.41.126 9 27 326342 20150806070603
+188.17.61.214 2 2 6340 20150825075718
+46.211.19.146 17 17 54035 20150831022334
+100.4.155.178 11 25 155384 20150828145736
+91.105.177.89 2 2 6340 20150824030631
+63.143.226.87 3 3 5088 20150809100812
+188.0.188.0 2 2 6340 20150825115039
+185.93.187.77 10 10 22890 20150825093539
+192.99.3.226 1 1 4321 20150829104306
+109.200.155.34 2 2 6340 20150825090757
+65.55.218.57 1 1 4321 20150825223802
+91.218.90.186 2 2 6340 20150824015411
+5.141.91.142 2 2 6340 20150824035514
+83.237.111.97 2 2 6340 20150824030259
+93.185.20.210 2 2 6324 20150825010520
+113.181.149.40 2 2 6340 20150824234410
+74.76.25.97 4 18 140887 20150809065614
+178.187.49.144 2 2 6340 20150824003921
+94.253.89.112 2 2 6340 20150824095257
+78.36.223.58 3 3 9139 20150825084531
+95.190.74.238 2 2 6340 20150824052723
+82.162.0.195 2 2 6340 20150824051115
+70.215.3.40 3 3 5088 20150822101136
+67.85.169.237 4 18 140894 20150802205801
+113.162.2.234 2 2 6340 20150825105445
+78.81.67.161 2 2 6324 20150824053351
+98.110.166.83 23 64 526054 20150815203042
+177.42.101.49 1 9 39428 20150822164502
+74.76.16.60 7 9 76695 20150826102812
+31.184.245.1 2 2 6324 20150824134154
+78.85.163.187 2 2 6340 20150825085133
+217.67.64.232 2 2 6340 20150824072837
+67.240.48.174 4 18 140837 20150805073516
+199.30.80.125 1 1 4321 20150811043232
+95.83.11.146 2 2 6324 20150824113651
+178.72.70.128 2 2 6324 20150825125951
+67.240.60.58 5 16 111226 20150816124957
+73.159.198.148 8 32 190392 20150821185544
+178.207.249.13 6 6 19004 20150824122726
+71.88.58.186 4 18 140887 20150827111750
+5.248.63.26 2 2 6340 20150824061429
+92.52.164.2 2 2 6340 20150824160500
+199.30.25.42 0 5 33477 
+178.187.29.64 2 2 6324 20150824021034
+24.105.240.188 4 18 140894 20150802092151
+109.169.130.124 2 2 6324 20150824035505
+176.109.145.120 6 6 18988 20150825091539
+77.41.107.131 2 2 6324 20150824173902
+72.79.196.34 12 48 355398 20150818171709
+95.32.206.87 2 2 6340 20150825040946
+37.79.249.243 2 2 6340 20150825095600
+95.153.128.21 2 2 6340 20150824131220
+95.79.219.123 2 2 6340 20150824050941
+78.47.15.196 8 8 34568 20150816125304
+91.200.44.122 2 2 6324 20150824092837
+5.139.53.224 2 2 6340 20150824033839
+88.147.185.119 2 2 6324 20150824163727
+178.141.49.57 2 2 6340 20150825081658
+116.105.57.31 2 2 6340 20150823235919
+84.18.126.79 2 2 6324 20150824160324
+116.100.70.182 2 2 6340 20150824005254
+37.72.72.173 2 2 6324 20150824080316
+145.255.2.112 2 2 6340 20150824061346
+174.236.34.166 1 9 39428 20150825181601
+178.206.36.112 2 2 6324 20150824025937
+176.209.200.105 4 4 12648 20150825120959
+85.26.233.217 2 2 6324 20150825121545
+67.240.48.119 10 33 249064 20150831070726
+70.209.141.17 3 3 5088 20150810112430
+63.141.227.74 1 1 4321 20150830052434
+85.173.179.42 2 2 6340 20150825145333
+178.140.42.17 4 4 12680 20150824134557
+95.25.115.208 2 2 6324 20150825002231
+71.164.71.166 4 18 140887 20150823202056
+164.215.91.176 2 2 6324 20150824221210
+93.81.128.106 8 8 25328 20150825035820
+5.44.172.245 2 2 6340 20150824190025
+91.121.83.118 1 1 4321 20150811120933
+173.63.14.140 4 9 42886 20150827222815
+123.125.71.111 1 1 4321 20150804121209
+95.67.200.61 2 2 6340 20150824064921
+72.79.210.124 13 32 218215 20150809205915
+77.222.97.48 6 6 19004 20150824120037
+70.210.131.211 1 1 4321 20150804210741
+37.200.78.21 2 2 6340 20150824231051
+208.87.234.201 0 1 55479 
+213.87.241.132 2 2 6340 20150825013000
+37.23.250.204 2 2 6340 20150824082121
+178.206.18.192 2 2 6340 20150824070838
+176.112.108.1 1 1 2799 20150825041603
+95.67.165.127 2 2 6324 20150825112344
+95.25.3.228 8 8 25360 20150824025940
+70.215.19.95 0 1 55479 
+213.87.248.32 2 2 6324 20150824201306
+68.195.112.129 1 9 39428 20150828211122
+208.123.223.230 2 2 1981 20150818225901
+96.232.87.107 38 137 1058482 20150829102001
+31.185.5.2 4 4 12664 20150824120204
+94.180.76.131 4 4 12680 20150824124317
+109.169.177.91 2 2 6324 20150824105349
+46.149.186.1 2 2 6340 20150825022211
+188.244.226.145 4 4 12664 20150825100908
+71.181.10.42 4 12 44516 20150821133453
+47.88.18.200 1 1 4321 20150815165728
+194.190.2.2 2 2 6340 20150824150249
+24.105.240.75 10 30 247334 20150823082823
+173.252.79.113 0 1 22924 
+68.116.18.174 0 8 35107 
+78.85.73.50 2 2 6340 20150824121253
+93.124.103.77 2 2 6340 20150824044710
+130.255.15.197 2 2 6340 20150825132120
+72.227.82.171 4 12 45201 20150814070514
+217.66.159.41 2 2 6340 20150824153055
+88.147.152.244 2 2 6340 20150824152852
+24.188.69.49 4 10 105780 20150822110452
+80.234.49.69 2 2 6340 20150825041513
+178.19.251.5 4 4 12680 20150824113527
+70.209.128.128 15 34 336290 20150809144332
+176.110.212.105 2 2 6340 20150825023304
+84.51.87.241 2 2 6340 20150824114251
+212.21.2.101 2 2 6324 20150825075002
+83.4.142.58 2 2 6340 20150825015540
+113.183.111.94 8 8 25344 20150825062305
+5.138.181.106 2 2 6340 20150825081708
+173.162.169.161 2 7 65646 20150817130045
+178.206.11.104 2 2 6340 20150824130700
+95.153.128.4 2 2 6340 20150825110117
+178.215.108.96 2 2 6340 20150824062929
+213.87.130.64 2 2 6340 20150824162300
+177.81.132.153 2 2 6340 20150825115600
+95.134.2.249 2 2 6340 20150824104133
+85.26.232.87 2 2 6324 20150825110625
+62.133.162.111 2 2 6340 20150825122756
+94.253.14.146 2 2 6340 20150824050523
+94.198.0.47 2 2 6324 20150824033717
+100.40.138.139 10 27 156484 20150806145735
+118.172.230.67 6 6 19004 20150824065241
+24.105.199.2 4 18 140894 20150801221428
+83.149.34.242 2 2 6340 20150823221844
+46.216.22.228 2 2 6324 20150825123843
+207.182.140.210 1 1 4321 20150805005454
+32.217.21.182 4 11 103734 20150821131438
+37.193.139.135 2 2 6324 20150825040240
+188.18.253.48 4 4 12680 20150824235047
+178.93.186.97 4 4 12648 20150824095336
+62.133.162.145 2 2 6340 20150825125359
+50.22.11.32 1 1 4320 20150801064321
+113.184.210.122 4 4 12664 20150824193016
+42.113.159.74 6 6 19020 20150825073812
+37.79.19.241 2 2 6340 20150825043804
+178.120.129.213 4 4 12664 20150824094120
+75.106.181.154 4 18 140887 20150809112911
+74.209.22.104 0 2 113590 
+213.167.43.54 4 4 12680 20150825082428
+71.234.177.120 6 22 149024 20150814183548
+71.164.69.175 12 19 204652 20150806113133
+74.67.18.11 4 18 140887 20150810164944
+150.70.173.45 1 1 2799 20150824091656
+90.151.45.241 2 2 6340 20150825092337
+80.251.112.195 2 2 6340 20150824011043
+108.210.29.50 1 1 4321 20150817040517
+173.75.83.188 0 1 33786 
+91.226.209.190 6 6 19004 20150825033154
+109.126.200.38 2 2 6324 20150825063616
+178.184.174.253 2 2 6340 20150825093352
+46.158.167.119 2 2 6324 20150825125216
+213.87.132.46 2 2 6340 20150823185838
+46.19.118.63 2 2 6324 20150825101752
+188.165.206.188 1 1 4321 20150823022317
+188.162.38.130 2 2 6340 20150825133657
+176.8.231.136 2 2 6340 20150825050810
+185.23.64.10 8 8 25328 20150824204923
+37.113.246.90 2 2 6324 20150823194926
+166.137.252.24 8 36 225915 20150819094649
+95.188.221.211 4 4 12648 20150825072253
+95.31.63.111 2 2 6340 20150825072638
+178.121.70.116 2 2 6340 20150825145217
+172.56.37.251 5 19 145208 20150815122843
+89.178.247.136 4 4 12664 20150825134640
+24.164.141.61 6 6 10176 20150810165605
+184.153.60.61 10 24 154634 20150826085520
+176.196.230.74 2 2 6340 20150825054842
+212.48.215.122 4 4 12680 20150825105310
+5.141.221.40 2 2 6340 20150825091023
+176.15.207.245 2 2 6340 20150824062534
+37.52.165.49 2 2 6340 20150825143133
+74.209.25.137 4 4 9409 20150813120210
+171.224.122.77 2 2 6340 20150824043816
+188.0.189.43 2 2 6324 20150824135701
+32.213.208.89 7 16 112498 20150825154441
+208.123.223.245 2 2 1981 20150802132107
+113.183.37.128 2 2 6324 20150825045647
+5.9.121.120 1 1 4321 20150815051421
+78.29.7.9 2 2 6324 20150824121416
+92.245.36.109 2 2 6340 20150825000609
+74.71.234.14 4 4 9409 20150829092823
+176.114.216.2 4 4 12648 20150824140355
+150.70.188.170 1 1 4321 20150809104605
+176.117.217.196 4 4 12664 20150825092005
+178.206.47.163 2 2 6340 20150824140605
+69.35.201.184 3 12 103089 20150827080242
+74.70.171.213 20 41 351445 20150806211230
+93.183.125.68 4 4 12648 20150824061719
+184.154.36.175 22 22 65541 20150831084942
+62.231.176.36 2 2 6340 20150825010740
+176.99.202.188 2 2 6340 20150824164851
+31.162.129.195 6 6 19020 20150824211246
+109.229.141.238 4 4 12680 20150824054019
+178.204.124.182 2 2 6340 20150824035950
+76.23.175.15 3 17 136574 20150801221510
+96.233.171.50 5 11 110107 20150802134724
+72.231.130.204 7 35 277460 20150809095241
+37.215.174.59 6 6 19020 20150825030955
+194.150.233.227 2 2 6340 20150824024448
+109.234.35.172 1 1 4321 20150807002520
+46.219.244.92 2 2 6324 20150825014239
+213.87.132.8 2 2 6340 20150824022142
+50.206.146.18 2 2 6306 20150830224824
+213.87.131.74 4 4 12664 20150824010450
+67.248.11.241 7 19 226923 20150816144049
+76.23.172.21 17 46 303402 20150806082837
+193.0.152.9 4 4 12664 20150824132326
+128.73.101.244 4 4 12664 20150825123702
+89.251.156.74 4 4 12664 20150824033650
+5.138.103.60 2 2 6340 20150825140927
+178.169.87.1 4 4 12664 20150825080821
+85.174.172.201 2 2 6324 20150825140117
+188.254.110.215 2 2 6324 20150824051539
+107.77.76.35 1 1 4321 20150812120649
+176.110.248.139 8 8 25344 20150824100824
+46.39.244.108 2 2 6340 20150825055702
+94.253.50.104 6 6 19020 20150824191614
+65.55.212.87 2 2 2640 20150814115723
+37.55.248.151 2 2 6340 20150824141432
+73.159.35.193 10 16 53084 20150816104209
+208.123.223.151 2 2 1981 20150813212518
+176.50.185.236 2 2 6340 20150824234117
+89.151.179.80 2 2 6340 20150825052508
+66.249.83.176 3 11 103664 20150821120412
+82.193.140.189 2 2 6340 20150824093427
+94.75.141.46 2 2 6324 20150824071831
+31.223.1.35 2 2 6340 20150824163135
+100.43.160.60 1 1 4321 20150826025223
+88.200.136.148 2 2 6340 20150825035658
+91.235.7.19 2 2 6340 20150824053023
+67.240.56.56 4 4 9409 20150808091845
+96.233.168.62 3 12 47230 20150812191943
+24.188.226.197 4 18 140887 20150826201032
+70.215.25.195 1 9 39428 20150823164745
+109.172.59.150 6 6 19020 20150825024253
+178.216.123.28 2 2 6340 20150824101152
+70.215.2.190 7 7 14497 20150814083927
+70.209.128.31 3 5 65936 20150809110717
+62.76.12.84 2 2 6340 20150825034825
+113.170.17.90 2 2 6340 20150824015256
+91.191.226.44 2 2 6340 20150824054437
+176.107.230.34 2 2 6340 20150823211116
+50.139.170.211 4 18 140887 20150818210914
+178.204.176.196 2 2 6324 20150824134445
+109.187.124.176 2 2 6324 20150825103430
+37.145.186.92 2 2 6340 20150824172521
+46.42.173.133 2 2 6324 20150825090609
+107.77.70.29 1 1 4320 20150802060227
+202.46.57.79 1 1 1940 20150830164131
+70.192.33.67 3 5 10142 20150802114508
+188.19.25.128 1 1 2799 20150825061543
+31.8.14.157 6 6 19004 20150825112835
+128.74.64.246 2 2 6324 20150824091345
+176.194.7.28 2 2 6340 20150825093227
+176.101.210.1 8 8 25360 20150824083742
+85.95.178.100 2 2 6324 20150825121954
+64.233.172.246 5 21 259274 20150822145457
+68.175.115.37 12 26 159605 20150827232425
+67.247.62.80 4 4 9409 20150826085044
+100.4.158.122 3 12 103089 20150813210443
+80.254.155.83 2 2 6340 20150824071050
+83.167.21.190 2 2 6340 20150824024751
+178.217.27.120 6 6 19004 20150825100955
+5.141.96.88 2 2 6324 20150824003131
+176.52.41.148 4 4 12680 20150825101400
+95.134.217.125 2 2 6324 20150825131958
+91.205.161.73 2 2 6340 20150825143950
+60.49.72.223 2 2 6324 20150824053139
+144.76.155.8 1 1 2962 20150824095832
+178.212.225.90 2 2 6324 20150824084934
+91.246.115.236 2 2 6340 20150823232813
+70.215.7.125 7 25 323294 20150818172033
+37.192.214.53 2 2 6324 20150824065831
+178.206.41.240 2 2 6340 20150824081146
+178.44.209.41 2 2 6340 20150824024745
+174.236.35.25 1 1 4321 20150809142522
+24.92.41.96 4 9 42886 20150821140333
+117.192.79.163 2 2 6340 20150823231535
+109.124.93.35 4 4 12664 20150825072000
+188.186.140.135 2 2 6324 20150824100632
+46.29.192.138 4 4 12664 20150824055902
+171.33.250.204 8 8 25360 20150825063304
+107.77.70.89 4 18 140887 20150819150005
+178.186.12.137 2 2 6340 20150824042919
+5.141.236.138 2 2 6340 20150824024510
+178.120.32.219 2 2 6324 20150825071932
+80.77.162.49 2 2 6324 20150825144708
+85.108.65.34 2 2 6340 20150825111514
+83.69.0.58 4 4 12680 20150825144617
+188.168.203.227 2 2 6340 20150824212621
+193.34.172.63 6 6 19004 20150825035819
+71.164.65.98 4 4 9409 20150816110342
+177.200.94.100 14 14 44332 20150825134109
+213.87.133.221 2 2 6340 20150825142404
+192.42.116.16 1 1 4321 20150807050915
+179.165.199.99 1 9 39428 20150815221731
+37.79.248.206 4 4 12680 20150825090811
+78.163.195.25 2 2 6340 20150825041146
+212.109.29.192 2 2 6340 20150825032158
+178.204.102.254 2 2 6324 20150824023903
+73.167.96.198 3 12 103089 20150821100637
+109.167.220.3 2 2 6324 20150824152759
+185.23.48.249 4 4 12680 20150824155119
+74.76.215.211 4 10 105730 20150804134616
+213.176.238.32 8 8 25344 20150824070115
+123.125.71.43 1 1 4321 20150828222103
+212.76.31.151 2 2 6340 20150823233320
+216.81.74.66 5 5 21605 20150823225335
+150.70.173.50 1 1 2799 20150824001005
+176.110.230.48 2 2 6340 20150825050448
+181.48.78.18 6 6 19020 20150824105052
+188.65.234.168 2 2 6340 20150824034511
+74.104.48.111 2 18 78856 20150807055730
+79.147.76.106 6 6 19020 20150825131512
+91.78.185.18 2 2 6324 20150824213547
+176.209.215.34 2 2 6340 20150824024151
+111.206.36.132 0 1 61962 
+178.169.80.142 2 2 6340 20150824004243
+176.212.229.73 2 2 6324 20150824012030
+91.215.140.12 2 2 6340 20150824083009
+5.141.208.157 2 2 6340 20150824203042
+144.76.62.77 1 9 39428 20150803202747
+42.117.195.233 4 4 12664 20150825021959
+109.165.38.59 2 2 6324 20150824102552
+46.180.202.28 2 2 6324 20150824101548
+178.234.252.124 6 6 19004 20150824170629
+176.15.54.173 2 2 6324 20150825020030
+89.204.96.191 2 2 6340 20150824120510
+213.87.131.26 2 2 6340 20150824003856
+217.118.95.107 2 2 6340 20150824065304
+31.223.145.37 2 2 6340 20150825114637
+5.141.195.136 2 2 6340 20150824103604
+37.49.191.214 2 2 6340 20150824201307
+188.162.86.85 2 2 6324 20150824013751
+216.227.60.189 4 18 140887 20150808230011
+95.54.213.195 2 2 6340 20150824180908
+109.61.245.67 2 2 6324 20150824033141
+37.115.0.68 4 4 12664 20150825085957
+188.162.245.87 2 2 6324 20150825110057
+42.113.153.79 2 2 6324 20150824075736
+194.44.48.6 4 4 12680 20150825085325
+74.70.103.125 1 9 39428 20150816070132
+108.51.235.86 1 9 39428 20150831202023
+108.8.194.64 7 30 243976 20150822080804
+185.17.135.91 2 2 6324 20150824180237
+101.226.33.238 1 1 4321 20150807063947
+162.220.41.58 1 9 39428 20150805122605
+103.31.200.92 1 1 4321 20150808123727
+109.106.143.133 2 2 6340 20150824071311
+178.129.118.19 6 6 18988 20150825115406
+213.87.120.186 2 2 6340 20150825041433
+158.255.53.147 2 2 6340 20150825051906
+91.242.189.132 16 16 50672 20150825102727
+72.79.220.159 1 9 39428 20150804163818
+178.76.241.83 2 2 6324 20150825065944
+198.137.20.214 7 11 191816 20150821112945
+80.76.103.3 2 2 6340 20150824155517
+31.42.225.90 2 2 6324 20150824122334
+46.42.15.150 2 2 6340 20150824102637
+95.105.95.85 4 4 12680 20150824162805
+83.219.20.202 2 2 6340 20150825003742
+176.37.55.13 2 2 6324 20150824182510
+31.132.176.216 4 4 12664 20150824080342
+32.217.52.226 3 9 101459 20150810231422
+5.153.168.2 2 2 6340 20150825140522
+113.22.245.45 2 2 6340 20150824232422
+85.26.164.106 2 2 6340 20150825121545
+68.193.153.242 3 12 103089 20150811203956
+150.70.97.96 1 1 2799 20150823223217
+89.250.166.9 3 3 9865 20150825144908
+181.164.13.98 2 2 6340 20150825121350
+188.16.248.139 2 2 6340 20150824092212
+46.63.103.225 2 2 6340 20150825134320
+77.239.164.252 2 2 6324 20150825143838
+173.252.112.113 0 1 22924 
+113.182.18.48 4 4 12648 20150824203330
+178.46.25.117 2 2 6324 20150825101049
+46.63.1.194 2 2 6340 20150825094436
+31.180.91.18 2 2 6340 20150825121001
+176.196.105.131 2 2 6324 20150825080241
+91.78.154.46 2 2 6340 20150825143654
+77.87.101.225 2 2 6340 20150823222720
+31.8.229.135 4 4 12680 20150825133111
+70.114.40.48 5 21 259170 20150805162106
+74.76.75.125 4 18 140887 20150809223706
+5.228.251.233 2 2 6324 20150824074713
+58.186.60.98 2 2 6340 20150823233646
+96.236.120.232 5 19 145208 20150826155021
+178.93.149.20 2 2 6340 20150824005545
+32.217.22.122 4 18 140887 20150812082315
+188.130.239.2 2 2 6340 20150825051135
+37.145.211.201 4 4 12648 20150825051921
+24.148.108.191 27 110 991650 20150819212538
+95.106.125.24 2 2 6340 20150823212857
+109.229.26.227 2 2 6340 20150825033620
+134.249.179.129 2 2 6324 20150824145034
+178.35.7.31 4 4 12680 20150825082726
+108.44.56.223 7 16 112498 20150829193745
+94.28.138.115 2 2 6340 20150824114127
+107.77.76.51 4 4 9416 20150801145830
+78.25.122.141 4 4 12664 20150824111515
+46.219.240.179 2 2 6340 20150824002831
+77.74.35.76 4 4 12664 20150825092737
+188.186.212.21 2 2 6340 20150824011412
+95.153.113.64 4 4 12648 20150824130611
+46.201.76.78 2 2 6324 20150824104241
+93.78.239.4 2 2 6324 20150825055835
+85.93.59.185 2 2 6340 20150825073611
+24.105.193.252 8 22 150303 20150823063447
+5.18.162.221 2 2 6340 20150823202151
+217.23.186.25 4 4 12680 20150824134317
+95.79.11.23 2 2 6340 20150824082633
+178.95.46.45 6 6 18988 20150824062836
+62.183.86.121 2 2 6340 20150824105826
+5.39.93.201 1 1 4321 20150811120138
+147.30.23.171 8 8 25312 20150825010538
+178.167.89.206 2 2 6340 20150825144517
+5.141.198.66 6 6 19020 20150825144211
+89.210.75.198 0 1 22924 
+217.118.95.70 4 4 12664 20150824173858
+178.186.125.238 4 4 12680 20150825072415
+84.18.126.135 2 2 6324 20150825130850
+180.153.205.253 1 1 4321 20150822061703
+88.250.253.56 2 2 6340 20150825072849
+176.215.236.17 4 4 12680 20150824144659
+188.16.114.139 2 2 6324 20150824081948
+213.87.129.206 2 2 6340 20150824055558
+85.192.189.197 2 2 6340 20150824024902
+70.208.73.189 1 4 13855 20150815131023
+95.211.138.129 1 1 4321 20150811003204
+178.78.55.19 2 2 6324 20150825023248
+37.52.90.67 2 2 6324 20150825011008
+95.78.80.74 2 2 6340 20150824013618
+83.69.30.54 2 2 6324 20150824140652
+178.34.25.76 2 2 6340 20150824114053
+95.79.34.20 2 2 6324 20150824043949
+150.70.97.123 1 1 2799 20150825130732
+176.212.227.172 8 8 25344 20150825103312
+109.122.82.130 4 4 12664 20150825100029
+66.189.81.36 7 9 19558 20150801073652
+178.95.123.165 2 2 6340 20150824155622
+93.178.114.238 2 2 6340 20150824022302
+213.87.122.168 2 2 6324 20150824075651
+213.24.126.184 2 2 6340 20150825124212
+81.198.99.240 2 2 6340 20150825075949
+91.105.138.91 2 2 6324 20150824084651
+72.70.228.69 5 19 145214 20150802090939
+157.55.2.185 0 5 6098 
+46.16.228.193 2 2 6340 20150824093929
+77.122.170.77 2 2 6340 20150824062151
+109.187.122.220 2 2 6324 20150825110245
+74.209.25.251 1 1 4321 20150830090324
+54.69.12.25 2 2 7120 20150828150149
+95.84.244.249 2 2 6340 20150824125948
+207.190.10.41 16 63 551613 20150816131441
+67.248.11.3 9 37 286095 20150822111932
+202.46.51.32 1 1 4321 20150828144925
+176.62.177.185 2 2 6340 20150825021213
+66.237.94.240 1 1 4321 20150806034114
+88.85.161.124 2 2 6324 20150825115528
+189.189.158.153 6 6 19004 20150824225351
+69.171.228.123 0 2 1100 
+109.86.1.27 2 2 6340 20150824112243
+109.161.95.214 2 2 6340 20150824044741
+178.44.200.133 2 2 6340 20150824105519
+79.13.164.77 4 4 12664 20150825033901
+107.77.70.52 8 36 281774 20150826101205
+95.26.234.229 2 2 6340 20150825063546
+168.122.0.247 0 1 58111 
+5.141.192.117 2 2 6340 20150825044051
+178.184.99.78 2 2 6324 20150825105748
+213.138.89.1 2 2 6340 20150825141913
+213.87.120.91 6 6 19020 20150825143516
+74.76.27.11 3 12 103097 20150801092841
+213.24.135.196 2 2 6324 20150825074108
+5.28.25.246 2 2 6340 20150825095451
+178.215.82.112 2 2 6324 20150824001014
+195.175.90.226 8 8 25360 20150825101241
+96.249.26.201 4 18 140887 20150814221450
+188.242.93.165 6 6 19004 20150824143611
+178.207.108.55 2 2 6340 20150824130008
+171.250.137.237 2 2 6340 20150824224000
+91.143.57.162 2 2 6340 20150824094223
+5.143.6.37 2 2 6324 20150825075444
+202.46.51.161 1 1 4321 20150830193622
+132.183.13.69 4 18 140887 20150811104519
+95.179.22.193 4 4 12664 20150825071010
+178.204.133.61 2 2 6340 20150824102132
+195.78.112.104 8 8 25312 20150825015136
+46.41.104.153 4 4 12664 20150824212123
+85.174.24.7 2 2 6340 20150824113700
+5.166.52.52 2 2 6340 20150825112649
+46.118.126.38 6 6 25926 20150830210255
+178.213.6.50 2 2 6324 20150825131624
+64.124.136.64 4 18 140894 20150803124532
+186.108.209.75 2 2 6340 20150824131037
+178.45.81.102 2 2 6340 20150824043125
+176.115.138.53 4 4 12680 20150825112212
+24.105.241.63 1 9 39428 20150807232323
+109.201.209.234 2 2 6324 20150824074930
+80.237.123.124 6 6 19020 20150824144622
+31.132.252.219 2 2 6340 20150824054658
+37.146.118.244 6 6 18972 20150825101456
+176.37.153.5 8 8 25344 20150824111839
+178.120.52.128 2 2 6340 20150824120609
+70.209.137.212 4 17 138150 20150823140952
+188.163.72.151 2 2 6340 20150823220320
+185.54.176.173 2 2 6340 20150825073600
+81.20.199.165 4 4 12648 20150825073625
+188.168.17.185 6 6 19004 20150824225324
+78.191.69.141 2 2 6340 20150825045359
+1.186.8.145 4 5 8048 20150823113536
+115.76.28.59 4 4 12664 20150824154325
+70.215.11.24 1 9 39428 20150819062821
+91.215.78.85 4 4 12664 20150825132152
+85.174.196.75 4 4 12664 20150825001928
+193.164.204.110 4 4 12664 20150825082010
+116.101.58.83 2 2 6340 20150824023602
+84.18.119.72 2 2 6340 20150825121658
+52.22.14.132 3 3 9919 20150831115003
+70.209.135.218 4 4 9409 20150824091535
+101.226.33.224 1 1 4321 20150831062943
+79.111.191.249 2 2 6340 20150824084615
+142.54.172.210 1 1 2808 20150802131703
+178.140.6.48 2 2 6324 20150824114934
+195.184.193.239 4 4 12664 20150824152949
+95.188.18.226 2 2 6340 20150824025543
+179.235.11.177 1 6 37798 20150829204753
+109.173.98.23 3 3 12963 20150820235232
+46.159.112.151 6 6 19020 20150824102535
+95.165.47.254 2 2 6340 20150824172649
+88.206.24.13 2 2 6324 20150824132204
+177.99.75.219 1 9 39428 20150826175609
+74.209.25.35 3 3 5088 20150808080715
+178.213.215.25 6 6 19020 20150825015451
+5.18.136.251 2 2 6324 20150825144410
+217.66.24.12 4 4 12664 20150825113836
+46.39.35.20 6 6 18988 20150824050459
+188.35.6.115 4 4 12664 20150824133453
+213.87.139.84 2 2 6340 20150824102808
+95.24.21.43 4 4 12648 20150825131415
+92.100.36.35 2 2 6340 20150825044317
+188.18.214.135 2 2 6324 20150823222941
+95.46.93.121 2 2 6324 20150824134903
+46.0.84.26 4 4 12664 20150825100558
+128.68.63.173 4 4 12680 20150825145440
+213.110.234.237 2 2 6340 20150823221255
+80.80.204.135 4 4 12664 20150824103550
+95.171.4.19 4 4 12664 20150825065815
+176.97.206.27 1 1 2799 20150824135240
+84.18.126.158 2 2 6340 20150824112333
+121.129.137.185 4 4 12664 20150825133455
+89.207.95.158 2 2 6324 20150826010419
+202.46.58.13 1 1 4321 20150831133041
+91.246.113.110 2 2 6340 20150825044813
+66.249.84.227 2 2 8642 20150812181732
+5.141.193.139 2 2 6324 20150824101832
+109.196.202.117 6 6 18988 20150825142553
+81.9.16.130 2 2 6340 20150825144327
+180.153.211.172 1 1 4321 20150811063442
+176.212.69.88 2 2 6340 20150824073359
+184.153.26.241 4 18 140887 20150816172740
+91.235.71.231 2 2 6340 20150824081521
+178.206.33.69 2 2 6324 20150824125152
+83.149.37.200 2 2 6324 20150824123314
+31.181.17.118 2 2 6340 20150825025353
+52.3.123.159 1 1 4321 20150818101203
+108.8.192.233 5 11 47451 20150803084018
+2.132.183.42 6 6 18988 20150824121649
+188.187.12.99 2 2 6340 20150824061127
+162.211.122.43 6 6 18398 20150809030026
+77.51.175.118 4 4 12680 20150824143056
+96.246.145.170 1 9 39428 20150813055245
+1.55.24.147 4 4 12680 20150824020948
+84.18.120.91 2 2 6340 20150825071427
+178.45.105.202 2 2 6340 20150825094510
+87.117.12.213 2 2 6340 20150824083433
+95.134.60.133 2 2 6340 20150824061054
+46.98.99.148 4 4 12664 20150825053837
+108.8.194.170 4 18 140887 20150823104414
+69.58.178.59 11 11 23906 20150802153030
+109.191.50.50 2 2 6324 20150825015319
+46.158.189.133 2 2 6340 20150824061228
+217.114.237.234 6 6 18988 20150825102240
+72.79.223.219 1 9 39428 20150810084539
+186.226.89.58 1 8 16504 20150814122424
+109.252.47.234 2 2 6324 20150825092224
+173.252.74.120 0 2 14416 
+173.252.79.114 0 1 1170 
+188.130.155.5 6 6 19004 20150824103353
+109.252.74.38 2 2 6340 20150824034251
+161.77.41.55 0 8 35107 
+70.194.75.34 4 5 8048 20150823132607
+5.8.38.142 8 8 25360 20150824195023
+92.242.80.14 4 4 12664 20150825132808
+77.37.174.55 4 4 12664 20150825124842
+62.16.45.138 2 2 6340 20150824113242
+5.167.160.48 2 2 6340 20150825012847
+62.122.129.133 2 2 6340 20150824162155
+213.59.131.118 2 2 6324 20150825084321
+176.213.186.61 2 2 6340 20150824220612
+173.252.120.112 0 1 22924 
+71.174.143.34 1 1 4321 20150820173712
+184.20.234.37 8 22 150296 20150808050928
+65.217.208.2 5 5 13730 20150821112933
+176.115.121.13 2 2 6340 20150825082850
+24.181.225.169 6 19 87320 20150818200242
+66.102.6.170 0 1 33786 
+128.71.51.192 2 2 6340 20150824133000
+87.117.16.128 2 2 6340 20150825103921
+176.113.5.234 6 6 18988 20150824154827
+5.167.191.45 2 2 6324 20150825094640
+94.231.45.141 2 2 6324 20150825120639
+83.32.235.92 2 2 6340 20150824023832
+216.227.81.151 3 12 103097 20150803122642
+5.42.51.224 2 2 6324 20150824062752
+188.233.239.169 54 54 171004 20150825134949
+213.24.125.186 2 2 6340 20150825134158
+85.115.224.210 2 2 6340 20150825082623
+37.147.152.189 2 2 6324 20150825033936
+46.229.170.197 1 1 4321 20150810215922
+81.177.118.195 2 2 6340 20150824173558
+178.72.71.78 2 2 6340 20150824083131
+14.170.4.65 2 2 6340 20150824054216
+5.141.198.79 2 2 6340 20150824010533
+188.162.14.14 2 2 6340 20150825001813
+46.138.90.65 10 10 31668 20150825131214
+176.106.236.56 2 2 6340 20150825002918
+89.169.4.190 2 2 6340 20150824082117
+67.248.14.6 14 33 193949 20150819215428
+73.219.158.157 4 4 9416 20150802122007
+178.212.224.41 4 4 12680 20150825023345
+178.207.145.185 2 2 6340 20150824073811
+93.171.45.10 6 6 18988 20150825064507
+31.204.102.211 2 2 6340 20150824140052
+95.135.70.144 2 2 6324 20150824122850
+113.190.31.27 2 2 6324 20150825092707
+134.90.189.243 2 2 6324 20150824110740
+46.165.15.92 4 4 12680 20150825090423
+67.248.12.76 4 18 140837 20150804100043
+104.129.194.118 2 10 43749 20150819154038
+83.139.139.79 2 2 6324 20150825073605
+96.53.80.38 2 2 6306 20150827174507
+37.112.68.80 4 4 12664 20150824134945
+151.249.194.255 8 8 25328 20150825135300
+188.0.189.191 2 2 6340 20150825022707
+47.23.154.226 1 1 4321 20150825160253
+217.66.159.56 2 2 6324 20150824103348
+74.209.24.141 4 18 140887 20150823135418
+81.177.127.104 2 2 6324 20150824065153
+61.1.250.240 2 2 6340 20150824174828
+178.70.39.154 2 2 6324 20150824050912
+27.77.2.205 2 2 6340 20150824151205
+46.149.82.208 2 2 6340 20150825054647
+109.248.20.79 2 2 6340 20150825031212
+199.30.24.28 1 3 63296 20150822235339
+31.133.235.94 2 2 6340 20150825063102
+45.47.131.212 4 9 42886 20150822121829
+217.150.72.1 2 2 6324 20150825075145
+95.78.250.79 2 2 6340 20150825104309
+217.99.44.132 2 2 6340 20150824112716
+174.63.120.252 3 12 47230 20150829201816
+109.201.210.108 2 2 6324 20150825115912
+217.118.93.104 2 2 6340 20150825105545
+54.173.58.20 1 1 4321 20150804040020
+27.2.202.78 2 2 6340 20150823193541
+81.163.25.59 2 2 6340 20150824085753
+68.199.184.127 7 16 112514 20150803233117
+203.124.94.168 2 2 6340 20150825060309
+31.47.170.50 6 6 19004 20150824053345
+217.118.81.9 4 4 12680 20150825094302
+178.126.181.213 4 4 12664 20150825144650
+70.209.129.14 3 17 136566 20150815075030
+109.184.234.225 4 4 12664 20150825054056
+68.192.130.28 38 137 1068702 20150829065000
+31.47.22.101 4 4 12664 20150825104958
+212.41.55.199 2 2 6340 20150824111520
+95.71.3.2 4 4 12664 20150825062139
+178.57.116.150 2 2 6340 20150825104910
+212.252.163.105 2 2 6324 20150825084032
+125.60.156.149 4 4 12648 20150824064140
+189.167.105.55 0 8 35107 
+217.118.90.63 2 2 6340 20150825115827
+171.7.50.176 2 2 6340 20150824085038
+178.212.244.67 2 2 6324 20150825051454
+85.192.189.32 2 2 6340 20150825140333
+46.237.57.60 4 4 12664 20150825141836
+5.140.132.251 2 2 6324 20150824125439
+46.148.229.10 2 2 6340 20150824082958
+5.141.198.219 4 4 12664 20150825131648
+85.115.248.7 4 4 12664 20150825144255
+46.147.136.32 4 4 12664 20150825110936
+5.166.103.62 2 2 6324 20150825033234
+77.243.112.148 4 4 12648 20150825133740
+67.240.61.94 4 18 140894 20150801065417
+178.206.152.98 2 2 6340 20150824232900
+176.213.165.89 4 4 12680 20150824203547
+176.215.54.20 2 2 6340 20150824121043
+93.123.233.140 2 2 6324 20150824023207
+88.147.153.27 6 6 19004 20150824064611
+116.111.60.143 4 4 12648 20150824090636
+71.164.65.131 4 18 140887 20150809120006
+200.158.169.49 1 9 39428 20150828071945
+190.51.102.155 1 9 39428 20150813211027
+109.126.232.74 2 2 6324 20150825045921
+85.26.165.218 2 2 6340 20150824140151
+46.55.44.212 4 4 12680 20150824052009
+32.217.23.180 6 15 108177 20150823161507
+46.159.149.21 2 2 6324 20150825062518
+185.36.156.242 2 2 6324 20150825051225
+178.217.208.13 2 2 6340 20150824101855
+77.223.66.168 2 2 6340 20150825110559
+5.141.206.246 2 2 6340 20150824102248
+176.212.148.122 2 2 6340 20150825060636
+64.233.172.230 6 22 124032 20150831124005
+95.27.79.253 4 4 12664 20150824175437
+93.81.137.69 2 2 6324 20150824101854
+46.175.194.155 4 4 12680 20150824075225
+68.237.138.79 4 18 140887 20150830135301
+91.79.21.173 2 2 6324 20150825070724
+178.47.64.211 2 2 6324 20150825012152
+5.165.165.175 2 2 6340 20150825042212
+121.142.148.206 2 2 2841 20150820180544
+70.39.231.100 0 1 58111 
+95.71.103.25 2 2 6324 20150823201456
+94.243.69.6 2 2 6340 20150825011318
+70.199.101.107 4 18 140837 20150805072324
+112.197.32.54 4 4 12664 20150825104011
+178.65.179.246 2 2 6340 20150824072507
+185.54.176.136 2 2 6324 20150823212045
+178.218.34.157 2 2 6324 20150824041852
+81.163.96.146 4 4 12664 20150824041532
+94.161.220.98 1 9 39428 20150827075614
+95.37.72.74 2 2 6340 20150824170712
+37.145.209.191 2 2 6324 20150825044656
+83.24.212.190 2 2 4321 20150811130123
+92.51.116.121 4 4 12664 20150825094012
+31.29.194.79 6 6 19020 20150825142605
+2.93.142.101 2 2 6340 20150825084443
+73.163.147.176 7 11 191766 20150806224207
+70.209.128.178 3 12 103089 20150826154049
+31.130.126.91 4 4 12664 20150825071214
+217.66.157.47 2 2 6340 20150825125547
+79.136.255.24 4 4 12680 20150825005613
+95.83.18.74 2 2 6340 20150824114907
+194.28.140.232 4 4 12680 20150825024637
+166.137.252.109 4 18 140887 20150828105639
+178.68.78.234 6 6 19004 20150824154221
+176.125.220.41 2 2 6324 20150825080055
+79.126.97.186 2 2 6340 20150824025214
+94.21.51.197 1 1 4321 20150817111144
+96.240.234.81 10 24 151063 20150827094040
+67.240.48.196 16 34 338558 20150830220140
+5.164.192.14 2 2 6324 20150824234518
+67.240.54.255 6 20 149479 20150803223200
+70.215.2.234 8 26 327615 20150807235745
+117.223.37.102 2 2 6324 20150825124638
+72.79.212.39 1 9 39427 20150803135339
+213.87.131.50 2 2 6340 20150825102142
+46.151.105.236 6 6 19004 20150825112805
+89.239.165.252 2 2 6340 20150824163126
+54.221.84.67 1 1 4321 20150814063523
+46.180.162.123 2 2 6340 20150825045053
+193.106.161.174 4 4 12664 20150824145408
+84.18.121.85 2 2 6324 20150825121127
+46.61.72.43 2 2 6340 20150825005057
+107.23.56.124 8 8 34568 20150830153726
+107.77.76.23 3 12 103089 20150815233305
+213.242.17.215 2 2 6340 20150824075430
+178.141.54.242 2 2 6324 20150825104351
+116.98.154.163 2 2 6340 20150825114559
+70.215.21.165 2 10 43749 20150827123826
+37.147.162.20 4 4 12680 20150824051645
+113.190.219.20 2 2 6340 20150825094940
+92.47.57.165 2 2 6340 20150825103702
+5.18.180.166 2 2 6340 20150824232046
+91.226.167.106 6 6 18988 20150824160913
+93.171.46.110 2 2 6340 20150824121214
+37.147.171.255 2 2 6340 20150823231849
+109.86.93.33 4 4 12664 20150825114955
+74.76.251.20 3 12 103089 20150825210456
+213.155.201.41 2 2 6324 20150824090458
+24.191.30.217 8 20 178294 20150822185706
+150.70.173.42 1 1 2799 20150824152332
+46.72.148.34 4 4 12664 20150825091803
+176.117.192.32 2 2 6324 20150824092748
+85.107.217.220 2 2 6340 20150824082451
+8.28.16.254 5 5 13680 20150823110333
+179.52.94.183 2 2 6340 20150824223500
+109.169.237.107 2 2 6340 20150824032029
+188.235.18.14 2 2 6340 20150824104045
+89.179.191.218 4 4 12664 20150825025209
+31.148.32.9 14 14 44332 20150825110458
+62.133.162.135 2 2 6324 20150824065438
+24.184.169.140 20 26 220352 20150820085800
+94.100.194.83 2 2 6324 20150825111537
+83.219.151.209 2 2 6340 20150824154335
+95.67.201.90 2 2 6340 20150824122123
+95.30.115.2 2 2 6340 20150824100924
+93.177.25.79 4 4 12664 20150824033326
+91.247.159.9 4 4 12680 20150824130726
+188.18.57.147 2 2 6340 20150825081353
+188.232.79.65 6 6 19004 20150824001701
+95.110.100.161 2 2 6340 20150824064333
+31.181.140.79 2 2 6340 20150824032350
+95.78.48.3 2 2 6340 20150825074254
+37.205.75.208 4 4 12680 20150823225316
+107.77.70.94 3 12 103089 20150810093449
+183.89.161.91 2 2 6340 20150824192038
+109.187.61.19 2 2 6340 20150825074659
+176.195.133.123 2 2 6340 20150825031653
+95.132.223.132 2 2 6340 20150824042135
+128.68.21.222 4 4 12664 20150825063900
+194.169.217.21 2 2 1981 20150822035530
+109.188.126.41 2 2 6324 20150825000652
+176.97.99.240 4 4 12664 20150824163726
+5.143.143.196 2 2 6340 20150824142307
+96.233.167.76 4 4 9409 20150809072851
+83.149.35.77 2 2 6324 20150825041016
+155.254.203.155 1 1 4321 20150829065919
+173.252.90.116 0 1 22924 
+148.251.54.44 1 1 4321 20150824130726
+85.140.2.61 2 2 6340 20150825133541
+217.118.79.27 2 2 6340 20150825123642
+37.214.160.193 4 4 12680 20150824040535
+188.247.201.5 2 2 6340 20150824005300
+131.229.61.118 28 63 500765 20150826120800
+95.135.141.68 2 2 6340 20150824084126
+188.235.58.51 4 4 12680 20150825120045
+109.188.127.16 2 2 6340 20150824081103
+199.217.117.90 1 1 4320 20150803041552
+94.181.19.55 6 6 19020 20150825062322
+118.71.237.191 2 2 6340 20150824133932
+5.141.201.111 2 2 6340 20150824052010
+109.201.67.25 2 2 6340 20150823222055
+46.16.226.31 2 2 6324 20150825142144
+24.148.108.77 10 15 200255 20150810114228
+150.70.173.5 1 1 4321 20150804104035
+178.213.202.176 2 2 6340 20150825132612
+37.29.118.66 8 8 25344 20150825111540
+88.135.80.165 2 2 6340 20150824042204
+217.79.24.29 2 2 6324 20150823185100
+188.17.81.222 2 2 6340 20150824124024
+91.215.233.170 8 8 25312 20150825065448
+83.222.106.170 2 2 6340 20150824063427
+178.65.67.32 4 4 12680 20150824082501
+46.140.66.110 4 18 140887 20150822085222
+63.119.165.142 5 19 145208 20150813102218
+91.204.176.11 2 2 6324 20150825105134
+24.96.44.2 0 1 58111 
+213.24.134.185 2 2 6324 20150825031040
+195.218.182.87 4 4 12680 20150824091234
+37.146.174.163 2 2 6340 20150825072138
+5.129.188.14 4 4 12648 20150824060452
+5.166.72.43 2 2 6340 20150823200512
+85.102.1.155 8 8 25328 20150825141714
+213.24.133.56 2 2 6340 20150824191049
+79.140.25.104 2 2 6340 20150824082807
+37.78.176.212 2 2 6340 20150824031311
+187.101.53.113 1 9 39428 20150819193236
+95.153.135.128 2 2 6324 20150823200040
+77.87.101.34 6 6 18988 20150825100332
+88.147.236.199 2 2 6340 20150824151841
+195.16.111.217 1 1 2799 20150825104748
+37.214.156.228 2 2 6340 20150825064837
+66.50.246.1 6 6 19020 20150825121915
+83.220.237.60 2 2 6340 20150824140545
+85.26.232.169 2 2 6324 20150824021547
+42.113.156.0 2 2 6324 20150823231958
+188.232.240.7 2 2 6340 20150824041509
+66.220.158.97 0 1 22924 
+91.216.66.102 2 2 6340 20150824021447
+213.87.122.78 4 4 12664 20150825024349
+89.251.156.4 2 2 6340 20150825142243
+74.76.152.189 30 91 626019 20150828153650
+72.70.225.203 5 19 145208 20150824111228
+78.85.229.135 1 1 4321 20150804014332
+76.210.208.164 0 1 22924 
+69.118.253.126 3 12 103097 20150801145453
+75.67.156.77 1 1 4320 20150802213141
+31.163.162.158 4 4 12664 20150825010241
+173.9.74.42 4 18 140887 20150812113115
+145.255.2.102 2 2 6340 20150825060509
+188.16.108.58 2 2 6340 20150825100242
+195.16.111.201 2 2 6340 20150825121707
+72.79.220.103 9 23 151003 20150813115021
+31.23.219.241 4 4 12680 20150824083520
+66.220.158.112 0 1 22924 
+188.186.90.135 2 2 6340 20150825123923
+178.46.108.184 2 2 6324 20150825102613
+176.15.120.79 2 2 6340 20150825143535
+74.76.75.83 36 106 814623 20150824075033
+173.252.88.250 0 1 7208 
+91.226.190.42 2 2 6340 20150823233726
+188.186.76.8 4 4 12664 20150825074852
+206.18.106.204 1 9 39428 20150811115105
+116.101.21.187 4 4 12680 20150825030049
+188.17.89.118 4 4 12664 20150824212448
+176.114.191.15 4 4 12680 20150824092421
+91.214.176.115 2 2 6324 20150824105830
+178.35.11.133 6 6 19020 20150825114117
+178.34.161.89 2 2 6340 20150825074123
+37.212.121.68 2 2 6340 20150825084614
+12.236.152.50 4 18 140837 20150804103848
+62.192.246.118 6 6 19020 20150825020321
+89.232.118.83 2 2 6324 20150825043800
+5.28.21.181 4 4 12680 20150825143118
+46.118.118.173 6 6 25926 20150831165139
+109.122.81.157 2 2 6340 20150824041735
+197.119.158.37 6 6 19020 20150824234705
+46.16.228.104 2 2 6340 20150825062727
+193.93.229.250 4 4 12680 20150825052029
+67.248.12.67 22 87 694511 20150831174420
+95.139.210.141 2 2 6324 20150824080730
+98.113.157.199 4 18 140887 20150816075635
+94.41.250.40 2 2 6340 20150824121505
+70.195.72.49 1 9 39428 20150818162338
+46.191.251.89 2 2 6340 20150824115844
+200.0.36.230 2 2 6340 20150825143358
+37.204.60.42 4 4 12664 20150825045546
+178.205.18.238 2 2 6324 20150825114441
+77.79.167.219 2 2 6324 20150825064320
+213.87.137.212 2 2 6340 20150825092659
+199.190.159.246 37 56 472403 20150808105433
+178.69.153.180 2 2 6340 20150824175828
+213.248.211.174 2 2 4321 20150812143819
+72.79.195.71 8 36 281774 20150823100412
+188.254.126.164 2 2 6324 20150823231559
+96.32.22.137 4 18 140887 20150814013034
+95.46.220.226 4 4 12680 20150825071042
+184.154.36.174 10 10 27434 20150828085039
+202.191.229.163 5 5 15447 20150825142838
+178.35.74.83 2 2 6340 20150824092923
+46.39.53.114 2 2 6324 20150824111336
+188.186.77.236 2 2 6340 20150825122337
+71.192.28.218 4 21 86722 20150801132053
+31.47.132.244 4 4 12680 20150825093148
+95.153.135.10 6 6 19020 20150824055902
+176.15.163.187 2 2 6324 20150824074117
+77.87.97.201 6 6 19004 20150824060137
+213.167.222.170 2 2 6340 20150825122121
+176.100.75.83 4 4 12680 20150825072413
+66.220.146.26 0 1 22924 
+78.29.107.108 4 4 12664 20150825083543
+176.51.201.137 2 2 6340 20150824004953
+46.251.73.2 2 2 6340 20150824161455
+109.174.46.27 6 6 19004 20150824075315
+93.76.251.53 2 2 6324 20150824063313
+85.140.2.210 2 2 6340 20150825094706
+93.100.42.121 4 4 12680 20150825083653
+179.184.34.47 5 5 17515 20150823091331
+128.68.0.6 2 2 6324 20150824015905
+109.184.191.169 2 2 6340 20150825031641
+85.115.248.69 2 2 6324 20150824034711
+42.112.80.188 2 2 6324 20150824083425
+91.109.148.88 2 2 6324 20150823211616
+32.217.55.152 4 18 140887 20150808151018
+93.100.142.188 4 4 12664 20150825063149
+188.234.16.46 2 2 6324 20150824100532
+91.231.229.18 4 4 12680 20150825124219
+84.18.120.89 4 4 12664 20150823224208
+152.251.24.219 1 9 39428 20150825112616
+78.175.112.217 2 2 6340 20150824075415
+31.204.102.217 2 2 6340 20150824154005
+94.154.72.212 2 2 6340 20150823201135
+193.34.160.55 2 2 6340 20150825104844
+128.69.148.7 2 2 6324 20150823202734
+93.117.74.205 2 2 6324 20150824042708
+93.158.245.176 4 4 12664 20150825130228
+107.77.76.86 4 12 222251 20150827204640
+95.78.204.93 4 4 12680 20150824122218
+5.143.190.197 2 2 6340 20150825083413
+69.195.58.227 4 18 140887 20150816232327
+95.32.144.74 2 2 6324 20150825134206
+5.227.206.227 2 2 6340 20150824141511
+31.40.85.18 2 2 6324 20150824114140
+194.145.217.225 4 4 12664 20150824075232
+151.252.73.52 4 4 12664 20150825123703
+178.91.20.131 2 2 6340 20150824113338
+31.132.228.142 2 2 6340 20150825111021
+2.92.55.98 6 6 19004 20150825130334
+88.200.199.134 2 2 6324 20150825030924
+83.149.19.199 2 2 6324 20150824093821
+5.145.193.29 4 4 12664 20150824094710
+185.3.34.81 2 2 6324 20150823174820
+85.140.0.79 2 2 6324 20150825142917
+5.165.142.169 2 2 6340 20150824035334
+94.140.233.118 2 2 6340 20150824163820
+95.153.133.203 2 2 6324 20150825090356
+42.119.90.148 2 2 6324 20150824223423
+199.30.24.44 0 5 38260 
+5.145.249.245 2 2 6324 20150824171730
+195.218.182.5 2 2 6340 20150825144852
+176.107.252.27 2 2 6324 20150825110253
+46.46.38.93 4 4 12664 20150825093857
+46.42.197.89 2 2 6340 20150824034812
+178.166.201.36 4 4 12680 20150824074621
+37.115.98.111 2 2 7120 20150825033628
+212.87.174.67 2 2 6340 20150824023231
+171.233.90.134 2 2 6340 20150823230009
+46.42.21.161 2 2 6340 20150825124530
+107.77.76.49 3 3 5088 20150815233725
+37.192.25.134 2 2 6340 20150825041945
+46.151.252.114 2 2 6340 20150825055332
+189.20.85.206 8 8 25360 20150824193543
+89.250.166.95 5 5 15447 20150825144909
+85.97.105.147 2 2 6324 20150824052304
+91.226.122.97 2 2 6324 20150824091855
+72.231.131.7 4 18 140894 20150802090521
+166.137.252.54 4 18 140887 20150815102454
+178.45.150.84 2 2 6324 20150824081251
+178.92.112.68 6 6 19004 20150825052950
+73.218.129.57 5 27 180265 20150806101044
+173.52.200.96 8 28 241884 20150822191021
+62.212.73.49 1 1 4321 20150817024029
+95.52.93.241 2 2 6340 20150825093034
+74.67.110.135 4 12 45201 20150830230429
+184.58.251.155 0 2 113590 
+83.139.144.188 2 2 6340 20150824161202
+46.0.147.221 2 2 6340 20150824122347
+195.8.44.8 2 2 6340 20150825073112
+186.210.229.220 1 9 39428 20150819081718
+109.120.21.178 2 2 6340 20150825122820
+178.130.40.128 2 2 6324 20150825144947
+191.8.117.109 4 4 12680 20150824232758
+84.253.67.60 2 2 6324 20150825025358
+31.163.1.90 2 2 6340 20150824132955
+213.87.121.44 4 4 12680 20150824091000
+194.190.25.190 2 2 6340 20150824194606
+213.87.224.180 2 2 6340 20150824122759
+24.91.80.162 5 19 145208 20150812132501
+69.117.224.121 4 18 140894 20150802180855
+79.183.12.37 12 12 38024 20150825003338
+89.250.167.83 1 1 3525 20150824130723
+80.251.112.194 2 2 6340 20150825021751
+96.236.125.167 1 9 39428 20150814174050
+178.44.210.248 4 4 12680 20150824024636
+5.139.245.76 2 2 6324 20150824142107
+194.44.118.84 2 2 6324 20150824120803
+95.78.31.13 2 2 6324 20150825133121
+37.112.116.167 4 4 12664 20150825031326
+94.50.223.93 2 2 6340 20150824124803
+92.49.170.15 2 2 6340 20150825130314
+5.141.234.49 2 2 6340 20150824174954
+5.165.4.134 2 2 6340 20150825103319
+37.76.146.40 2 2 6340 20150825135923
+31.8.1.182 2 2 6340 20150823231545
+128.73.30.109 2 2 6324 20150824122129
+208.89.129.203 6 6 18918 20150825192151
+109.187.90.164 2 2 6340 20150825123552
+108.49.91.244 5 16 111299 20150801065759
+69.35.201.185 3 3 5088 20150815125050
+78.184.56.154 2 2 6324 20150824042814
+178.91.27.49 2 2 6340 20150825143342
+67.240.61.86 7 9 19486 20150821111751
+37.194.202.186 4 4 12664 20150825012812
+85.28.31.60 12 12 38024 20150825112400
+188.0.189.211 2 2 6340 20150824095246
+173.252.110.116 0 1 22924 
+79.126.41.184 2 2 6340 20150824085044
+111.206.36.141 0 1 527 
+95.153.135.194 2 2 6340 20150824072824
+191.247.224.50 1 1 4321 20150821092837
+185.54.176.184 2 2 6324 20150824081441
+73.167.97.163 13 29 302314 20150821215256
+71.192.35.33 7 23 150964 20150812214931
+95.153.134.67 2 2 6324 20150825122340
+46.39.55.11 2 2 6340 20150825033628
+24.91.30.49 7 21 145975 20150819230749
+171.249.118.114 4 4 12680 20150823230324
+213.87.133.73 2 2 6340 20150825081150
+81.4.209.243 2 2 6340 20150824105314
+31.173.81.10 2 2 6324 20150825120549
+131.253.24.133 1 1 2448 20150814115723
+98.124.175.43 2 2 6340 20150824103439
+178.172.215.88 2 2 6340 20150824173552
+37.146.35.118 2 2 6324 20150825101212
+193.106.111.17 4 4 12680 20150825070103
+92.37.180.79 2 2 6340 20150825054212
+74.90.136.10 13 35 194879 20150818134016
+185.91.179.10 4 4 12664 20150824222223
+5.9.112.6 1 1 3552 20150820004110
+179.61.198.130 2 2 1981 20150803185659
+37.212.110.4 2 2 6324 20150824054537
+159.224.139.133 2 2 7120 20150830101449
+70.215.15.34 3 3 5088 20150829100421
+46.39.244.19 2 2 6340 20150824032322
+67.229.126.186 1 1 4321 20150813014518
+37.146.249.134 2 2 6324 20150824025506
+66.87.125.44 4 17 139818 20150804083749
+31.207.152.194 2 2 6340 20150824105726
+66.249.83.170 2 13 128692 20150803090248
+62.33.184.150 6 6 19020 20150825113735
+37.78.102.196 4 4 12680 20150824154716
+31.13.144.6 4 4 12680 20150825074901
+92.246.173.125 2 2 6324 20150824150942
+2.94.180.241 2 2 6340 20150824235828
+109.184.147.124 2 2 6340 20150825142704
+45.47.134.50 4 18 140837 20150807082850
+62.33.110.201 6 6 19020 20150824144056
+100.38.21.65 4 4 9409 20150821194525
+176.124.146.200 4 4 12680 20150825011952
+213.87.137.247 2 2 6324 20150824154555
+79.164.173.238 2 2 6340 20150824162029
+92.115.223.98 8 8 25360 20150825142908
+178.69.73.165 4 4 12664 20150825132557
+187.78.31.149 6 6 19020 20150825090549
+31.23.243.139 2 2 6340 20150825032009
+5.140.102.130 2 2 6340 20150824105619
+178.205.5.194 2 2 6340 20150824123055
+46.98.100.50 2 2 6324 20150824215119
+109.120.61.20 2 2 6324 20150824004516
+62.78.45.212 4 4 12680 20150824005639
+163.153.11.7 16 49 476119 20150818065932
+85.192.188.154 2 2 6340 20150824123843
+213.87.122.49 2 2 6324 20150825083304
+69.35.200.61 4 9 42836 20150805110602
+95.26.222.38 2 2 6340 20150825084834
+178.207.58.137 2 2 6340 20150824195618
+176.210.50.239 2 2 6324 20150824111605
+5.42.6.86 2 2 6340 20150825021811
+113.23.30.116 4 4 12664 20150823214440
+92.242.103.161 8 8 25344 20150825000917
+107.77.76.126 6 32 356800 20150816171058
+68.237.137.37 9 13 192583 20150815080747
+176.226.216.12 2 2 6340 20150824140912
+178.166.205.105 2 2 6340 20150824112009
+91.226.122.106 4 4 12664 20150825084101
+188.234.0.55 2 2 6340 20150825103210
+74.76.153.193 4 18 140887 20150811220108
+88.200.214.47 2 2 6340 20150825025750
+94.41.184.189 2 2 6340 20150824012859
+166.137.252.15 4 17 117963 20150823151149
+176.196.223.242 4 4 12664 20150824052029
+5.165.14.252 6 6 19004 20150824120033
+188.232.240.28 2 2 6340 20150824043630
+91.215.199.39 2 2 6340 20150824090732
+198.27.67.197 3 3 12962 20150818192850
+194.8.148.132 2 2 6340 20150823215716
+213.87.241.46 2 2 6340 20150824055011
+95.110.122.51 2 2 6324 20150824064823
+188.43.12.65 2 2 6340 20150825045222
+166.137.252.85 4 18 140837 20150806083027
+37.213.62.229 2 2 6340 20150825111905
+79.126.12.159 2 2 6324 20150825143211
+193.150.110.151 2 2 6340 20150824075501
+109.173.109.25 4 4 12680 20150825061313
+178.160.250.20 2 2 6324 20150825015603
+92.252.171.86 2 2 6340 20150824101249
+83.69.0.28 2 2 6324 20150825041256
+70.215.24.100 3 3 5088 20150826093329
+93.123.140.131 2 2 6340 20150824045248
+178.218.29.33 2 2 6340 20150825012834
+5.141.194.114 2 2 6324 20150824091524
+5.165.58.223 2 2 6324 20150824123537
+109.161.85.33 2 2 6324 20150824032838
+176.212.213.114 4 4 12680 20150823223533
+79.174.43.137 2 2 6324 20150824052204
+5.141.40.53 2 2 6340 20150825115454
+70.215.20.154 3 3 5088 20150808103733
+213.137.244.19 2 2 6340 20150824025136
+95.79.140.105 2 2 6340 20150825060920
+94.158.47.3 2 2 6324 20150824025038
+94.140.151.78 2 2 6324 20150823224308
+31.41.166.50 2 2 6340 20150824034612
+122.171.114.76 2 2 6340 20150824110314
+177.72.224.33 2 2 6324 20150824164229
+107.77.70.61 3 12 103089 20150820201355
+72.231.130.113 3 5 65936 20150829215801
+108.8.207.166 4 18 140837 20150805184027
+87.117.16.101 2 2 6324 20150825105547
+107.77.70.124 4 17 117963 20150825120629
+85.140.1.132 2 2 6324 20150824175255
+95.135.63.69 2 2 6340 20150825063156
+41.182.204.162 1 9 39428 20150817102811
+185.24.58.67 4 4 12680 20150825083418
+128.74.191.19 6 6 19020 20150825075206
+89.109.200.178 4 4 12664 20150825060931
+94.23.217.201 1 1 15606 20150803063507
+178.215.111.195 2 2 6340 20150824040214
+37.140.61.124 2 2 6340 20150825133150
+95.53.35.41 2 2 6340 20150823225304
+31.173.241.36 2 2 6340 20150824005847
+2.93.155.12 2 2 6340 20150825102215
+116.105.247.140 4 4 12680 20150825023721
+213.87.101.94 2 2 6340 20150825063644
+109.201.120.219 2 2 6340 20150825112028
+2.132.243.56 4 4 12664 20150824004003
+81.163.30.190 6 6 19020 20150825032619
+67.240.60.24 15 49 392642 20150828094952
+62.133.164.7 4 4 12664 20150825093149
+103.31.200.170 1 1 4321 20150831153251
+37.79.250.12 2 2 6324 20150824102259
+178.184.151.145 2 2 6340 20150825133545
+95.84.2.64 4 4 12680 20150824153506
+107.77.76.128 1 4 13226 20150830120908
+5.167.74.180 2 2 6340 20150825104939
+95.153.131.253 2 2 6324 20150823182036
+5.141.219.87 4 4 12648 20150825030141
+14.174.16.58 2 2 6340 20150824090916
+90.154.72.157 4 4 12664 20150825141600
+46.119.122.238 7 7 13815 20150829065056
+74.70.31.214 12 40 291083 20150828142037
+213.87.249.173 2 2 6340 20150824141342
+42.114.184.150 2 2 6324 20150824133607
+5.142.76.181 2 2 6340 20150824051756
+73.182.140.117 7 24 316086 20150826141009
+95.153.135.246 2 2 6340 20150824091439
+24.92.41.140 5 7 70340 20150802052922
+70.215.23.210 3 12 103089 20150827110354
+94.139.242.48 2 2 6340 20150824132201
+42.114.159.136 2 2 6324 20150825093416
+107.77.76.57 4 18 140887 20150827074658
+5.141.194.67 4 4 12680 20150824234510
+77.106.255.48 2 2 6340 20150824012542
+213.110.201.133 2 2 6340 20150824132023
+180.153.206.36 1 1 4321 20150827062936
+73.17.93.189 1 1 4321 20150819115112
+185.91.179.254 4 4 12680 20150824070106
+89.232.118.142 2 2 6340 20150825040724
+128.74.66.71 2 2 6340 20150825094129
+146.247.2.20 2 2 6324 20150824235006
+188.163.77.155 2 2 6340 20150824115616
+88.226.245.238 2 2 6340 20150825092213
+46.47.29.55 2 2 6324 20150824130446
+79.111.110.87 2 2 6340 20150824060607
+75.135.190.163 3 12 103039 20150803200321
+77.120.157.193 4 4 12680 20150825124957
+178.120.53.92 2 2 6324 20150825090412
+185.13.46.143 2 2 6340 20150824055247
+67.85.164.73 7 30 243976 20150822081417
+185.92.73.99 1 1 4321 20150807055413
+188.32.106.240 4 4 12680 20150825110050
+81.177.126.116 2 2 6324 20150824142635
+93.190.203.14 4 4 12664 20150825081500
+94.180.77.109 2 2 6340 20150825115821
+91.238.48.45 6 6 19004 20150825073026
+177.102.254.38 1 1 4321 20150828212238
+31.173.85.86 2 2 6340 20150824015812
+74.76.19.142 0 2 113590 
+36.68.47.232 2 2 6324 20150824040108
+95.73.171.240 4 4 12680 20150824143333
+83.146.90.126 4 4 12664 20150825005129
+74.76.74.27 4 18 140887 20150827090938
+188.232.226.31 2 2 6324 20150825094731
+107.77.70.128 4 18 140887 20150820231655
+94.159.65.146 4 4 12680 20150825021524
+92.113.71.155 2 2 6324 20150825140523
+109.120.189.199 4 4 17284 20150829172203
+83.149.35.24 2 2 6340 20150824160303
+74.215.21.201 0 1 55479 
+2.92.118.178 2 2 6340 20150824114648
+178.205.177.229 2 2 6340 20150824043247
+67.176.17.226 0 1 7208 
+77.43.235.184 2 2 6340 20150825111609
+96.240.249.95 4 10 43385 20150806131031
+91.226.190.95 2 2 6324 20150825032302
+113.181.88.14 2 2 6340 20150824034038
+37.29.3.60 2 2 6340 20150825102945
+46.72.204.74 2 2 6340 20150824050509
+46.175.160.42 2 2 6340 20150824052909
+83.220.236.196 2 2 6340 20150825050045
+78.25.120.203 2 2 6340 20150825134421
+181.160.146.242 1 9 39428 20150818192414
+115.236.44.122 1 1 4321 20150831233824
+109.194.43.156 2 2 6324 20150824073014
+89.179.218.29 4 4 12680 20150824191346
+95.79.145.19 2 2 6340 20150824123646
+178.76.220.55 4 4 12664 20150824131351
+95.188.255.144 2 2 6340 20150824100255
+94.79.32.170 2 2 6324 20150824112536
+185.16.67.179 4 4 12680 20150825113417
+85.106.91.119 2 2 6340 20150824162654
+188.232.102.14 2 2 6324 20150825062228
+91.202.85.25 4 4 12664 20150825070218
+92.248.225.101 2 2 6324 20150824050225
+46.166.75.67 2 2 6340 20150825050535
+92.112.48.39 4 4 12664 20150824171934
+213.87.126.171 2 2 6324 20150825044924
+69.164.111.198 1 1 4321 20150823195215
+91.215.199.41 2 2 6340 20150824133550
+178.210.9.153 2 2 6324 20150824043146
+85.100.114.251 2 2 6340 20150824210115
+69.171.227.112 1 1 4321 20150827114606
+146.115.81.16 4 18 140887 20150823110359
+188.232.233.227 2 2 6324 20150824104033
+62.122.101.194 4 4 12680 20150824183347
+95.221.255.226 1 1 4321 20150805150848
+128.75.27.179 4 4 12648 20150825140735
+78.25.148.121 16 16 50688 20150825055214
+2.132.220.51 4 4 12648 20150825082250
+77.40.84.146 2 2 6324 20150825043323
+2.93.149.48 2 2 6340 20150824021220
+46.118.115.56 20 20 86420 20150825075810
+188.0.189.106 2 2 6340 20150824144035
+31.173.242.164 4 4 12664 20150825100334
+188.68.201.147 2 2 6340 20150825024546
+46.61.15.42 2 2 6324 20150824124619
+200.24.204.133 2 2 6340 20150824174617
+2.93.142.195 2 2 6340 20150824080829
+195.16.110.91 2 2 6340 20150824090529
+108.20.250.227 1 9 39428 20150823104434
+194.135.17.38 2 2 6340 20150825005416
+5.165.110.77 2 2 6340 20150824025721
+37.79.249.245 2 2 6340 20150825063610
+173.252.110.112 0 1 22924 
+212.74.197.32 4 4 12664 20150824171511
+91.122.252.203 2 2 6340 20150825082822
+46.146.77.9 4 4 12648 20150824152217
+107.77.76.85 4 18 140894 20150801210034
+78.36.231.50 2 2 6324 20150825141943
+24.107.239.190 16 16 69136 20150830154754
+192.92.196.7 1 1 707 20150804082530
+100.0.125.66 0 1 55479 
+70.209.133.106 3 12 103039 20150804221525
+67.240.53.83 30 98 1176781 20150828215514
+188.162.245.221 2 2 6340 20150824095411
+95.55.21.212 6 6 19020 20150824082320
+95.153.135.153 2 2 6340 20150824132844
+176.214.154.220 4 4 12680 20150825092426
+31.8.17.114 2 2 6340 20150825125821
+95.110.89.57 2 2 6324 20150825095820
+87.117.189.2 2 2 6340 20150825051234
+61.135.190.219 1 1 4321 20150818150745
+46.160.212.219 4 4 12664 20150824042315
+107.77.76.18 7 23 150964 20150810091628
+107.77.76.95 1 2 11529 20150824155553
+177.131.15.182 14 14 44348 20150825144420
+95.32.67.58 2 2 6324 20150823192754
+109.254.49.23 2 2 6324 20150824160015
+2.135.169.53 2 2 6340 20150824135901
+212.200.80.122 2 2 6340 20150824093231
+109.106.143.176 4 4 12648 20150823233912
+113.167.146.171 4 4 12680 20150825002448
+208.123.223.57 2 2 1981 20150806211713
+107.16.219.254 3 9 101459 20150819072128
+80.245.114.82 6 6 19020 20150825131539
+37.29.74.203 1 1 4321 20150824080136
+83.30.37.168 2 2 6340 20150824035111
+109.67.135.184 2 2 6340 20150825133228
+46.47.31.128 6 6 19020 20150825012939
+31.47.118.234 2 2 6340 20150824124159
+70.215.13.98 12 21 118353 20150807132615
+178.129.69.28 2 2 6340 20150824042446
+109.165.44.66 2 2 6340 20150824093604
+89.109.202.122 2 2 6340 20150825144056
+173.252.120.116 0 1 22924 
+178.69.231.131 4 4 12664 20150824224125
+24.92.41.12 4 18 140887 20150830092439
+81.1.187.240 2 2 6340 20150825133703
+176.194.154.10 6 6 19004 20150824164802
+178.234.155.149 2 2 6340 20150824102331
+5.141.203.192 2 2 6324 20150824074234
+185.59.247.4 2 2 6340 20150825072548
+77.66.147.158 2 2 6324 20150825011819
+46.147.126.137 2 2 6340 20150825132445
+91.224.103.142 2 2 6340 20150824143004
+213.87.135.230 2 2 6340 20150824053906
+95.54.1.153 2 2 6340 20150824092508
+213.242.35.23 4 4 12664 20150825140210
+185.13.121.204 2 2 6340 20150824003527
+94.158.220.254 4 4 12680 20150825030742
+24.179.121.85 7 25 323294 20150822111908
+37.49.171.87 2 2 6340 20150824054823
+178.44.109.75 2 2 6324 20150825140846
+95.153.129.86 2 2 6340 20150825143305
+162.244.33.8 1 1 4321 20150821190536
+113.170.34.78 2 2 6340 20150824162417
+95.57.82.9 4 4 12680 20150824040653
+151.203.190.104 22 85 732989 20150831104444
+212.252.163.141 2 2 6324 20150824065026
+193.109.199.156 2 2 1981 20150823024305
+113.23.36.237 4 4 12680 20150824101714
+70.209.139.175 4 18 140887 20150814220631
+31.173.240.79 2 2 6324 20150824054606
+194.28.241.242 4 4 12680 20150825114002
+46.150.243.53 4 4 12680 20150824120300
+95.153.134.18 2 2 6324 20150825030631
+188.162.229.18 4 4 12680 20150825092011
+5.18.156.225 4 4 12664 20150825135839
+95.153.134.254 2 2 6340 20150824192107
+119.235.50.230 2 2 6340 20150825064258
+78.85.72.36 2 2 6324 20150824022924
+94.190.34.74 16 16 51374 20150818084814
+188.19.27.157 2 2 6340 20150824123301
+176.98.13.172 2 2 6340 20150825140240
+32.213.190.75 7 22 150749 20150816115857
+70.215.18.240 7 16 113883 20150801111755
+184.20.204.52 8 28 246667 20150828071956
+5.44.172.162 2 2 6340 20150825004435
+37.79.250.240 2 2 6324 20150825054817
+217.66.159.99 2 2 6324 20150824123609
+100.4.147.12 4 18 140894 20150801065153
+71.235.35.103 6 15 108127 20150831115242
+70.183.160.231 0 1 55479 
+213.192.60.57 0 1 58111 
+100.4.150.68 5 19 145158 20150806211431
+31.173.80.233 6 6 19004 20150824071316
+5.35.102.231 2 2 6340 20150824094428
+95.27.82.116 2 2 6340 20150825031505
+37.110.140.9 2 2 6324 20150825034923
+116.98.151.105 2 2 6340 20150825070921
+142.68.111.90 4 12 45201 20150805075952
+108.8.236.123 1 9 39428 20150814151008
+109.229.8.84 2 2 6340 20150824033000
+188.232.220.4 2 2 6324 20150824131543
+66.87.81.139 4 17 117963 20150807195845
+128.69.219.11 2 2 6340 20150824081745
+77.51.46.189 2 2 6324 20150825103226
+169.253.194.1 1 9 39428 20150826123851
+136.169.196.177 2 2 6340 20150825110323
+202.46.54.21 1 1 4321 20150830220920
+37.113.160.60 2 2 6324 20150824052820
+67.248.11.0 4 18 140887 20150809122143
+70.192.64.12 3 12 103089 20150825011700
+109.106.140.1 2 2 6340 20150824052531
+109.194.61.168 2 2 6340 20150824044209
+46.166.120.230 2 2 6324 20150824081636
+37.144.58.73 4 4 12664 20150825072909
+194.106.22.4 1 1 4321 20150828152123
+91.235.180.174 2 2 6340 20150825051840
+77.87.101.130 2 2 6324 20150824033951
+212.74.197.24 2 2 6340 20150825120255
+185.52.140.40 2 2 6340 20150824125333
+88.200.137.215 2 2 6340 20150824134742
+80.234.85.212 6 6 19020 20150824060444
+91.103.79.38 2 2 6324 20150825120525
+96.233.172.175 4 18 140887 20150808142503
+93.157.144.62 4 4 12648 20150825093754
+178.136.96.158 2 2 6324 20150825064600
+81.20.205.22 2 2 6324 20150825084905
+208.123.223.168 2 2 1981 20150815212021
+188.243.118.221 2 2 6340 20150824054755
+72.70.234.182 11 40 233740 20150816123320
+62.76.12.125 2 2 6340 20150825095744
+178.137.92.63 5 5 21605 20150831190306
+72.89.190.123 4 4 9409 20150830094815
+24.105.194.180 4 18 140887 20150823120958
+185.57.29.220 2 2 6340 20150824001127
+94.41.239.232 4 4 12680 20150825024353
+109.205.252.246 4 4 12680 20150824152311
+74.209.18.209 4 18 140894 20150803002918
+83.246.159.42 2 2 6340 20150825054633
+208.123.223.138 2 2 1981 20150819192216
+89.250.167.141 2 2 6340 20150824060145
+149.202.132.5 1 1 4321 20150807172238
+109.105.185.20 6 6 19004 20150825083215
+188.244.136.114 2 2 6340 20150824225544
+91.229.77.64 1 1 4321 20150827174848
+108.8.208.197 8 31 248296 20150814221311
+109.229.48.29 2 2 6340 20150823204005
+178.166.209.26 2 2 6324 20150825120410
+166.137.252.121 9 25 206016 20150808083851
+178.210.45.121 2 2 6324 20150825050528
+189.171.9.228 2 2 6324 20150824165515
+204.248.116.10 0 1 55479 
+113.174.17.67 2 2 6324 20150824030949
+93.79.22.157 2 2 6340 20150825130711
+108.8.234.227 3 3 5038 20150806132948
+85.26.233.222 2 2 6324 20150825080705
+32.217.30.239 4 18 140887 20150820111042
+94.41.235.130 2 2 6340 20150825111903
+95.47.5.34 2 2 6340 20150824103219
+178.57.209.65 2 2 6324 20150824051455
+69.35.200.187 7 32 301707 20150815153553
+213.87.136.241 2 2 6340 20150825051216
+73.16.238.167 4 12 45201 20150802163140
+5.142.153.151 2 2 6340 20150825064013
+93.123.215.21 4 4 12680 20150825092435
+84.18.120.92 2 2 6340 20150824035603
+24.105.240.121 8 31 248297 20150822124829
+31.132.177.21 2 2 6340 20150825094857
+91.234.225.138 4 4 12664 20150825034920
+187.19.25.153 2 2 6324 20150824032307
+71.233.95.72 1 6 37798 20150805105556
+95.70.127.135 4 4 12664 20150824040752
+78.25.122.220 2 2 6340 20150824032607
+178.75.68.33 2 2 6340 20150824132059
+66.172.124.148 1 6 37798 20150809132153
+37.150.1.65 2 2 6340 20150825102751
+176.14.97.132 4 4 12680 20150825054350
+92.38.30.150 2 2 6324 20150824181838
+195.88.120.101 6 6 18988 20150824221853
+83.6.82.45 2 2 6324 20150825123212
+185.13.47.147 4 4 12664 20150824081740
+185.80.250.214 2 2 6340 20150823201643
+37.55.136.91 10 10 31668 20150825010348
+188.232.58.163 2 2 6340 20150825042936
+31.43.7.202 2 2 6340 20150824163425
+85.120.227.229 2 2 6340 20150825092811
+31.180.71.101 2 2 6324 20150824102845
+46.211.63.97 4 4 12664 20150824151930
+72.79.204.244 3 12 103089 20150824171638
+70.209.129.140 3 12 103089 20150830094959
+173.162.133.113 2 4 3609 20150806191550
+178.34.161.82 2 2 6340 20150824135212
+178.93.228.207 4 4 12680 20150825121547
+83.69.0.54 2 2 6340 20150823234120
+85.95.179.179 1 1 2799 20150824165710
+72.231.131.184 4 18 140887 20150811091139
+176.213.124.141 2 2 6340 20150825062502
+109.252.11.88 4 4 12680 20150825130541
+173.252.81.115 0 1 7208 
+172.243.102.109 8 14 50596 20150816164910
+78.25.121.247 2 2 6340 20150824095535
+166.137.252.114 3 3 5038 20150805130548
+62.133.162.94 2 2 6340 20150825064453
+178.218.31.52 2 2 6340 20150823184812
+89.185.19.29 2 2 6340 20150824084322
+46.39.4.44 2 2 6340 20150824100946
+216.114.148.56 0 1 58111 
+178.123.104.119 2 2 6340 20150825103531
+95.139.136.16 2 2 6340 20150824103455
+95.81.204.93 2 2 6340 20150824025114
+95.152.2.141 2 2 6324 20150824031832
+188.162.36.7 2 2 6324 20150824132925
+108.8.209.214 3 12 103039 20150805114551
+178.204.13.3 4 4 12680 20150825144908
+177.39.56.86 2 2 6340 20150823195959
+37.232.230.179 2 2 6324 20150824132237
+178.212.225.15 4 4 12664 20150825024309
+54.200.150.195 1 1 4321 20150828141025
+74.76.26.106 6 20 141654 20150827115909
+174.236.35.66 1 9 39428 20150822201106
+96.240.248.112 4 18 140887 20150815071456
+46.201.111.181 2 2 6324 20150825134507
+77.40.117.50 2 2 6340 20150825125213
+64.132.221.195 5 5 13680 20150806140519
+109.106.141.14 2 2 6340 20150825135329
+108.8.224.221 5 16 111299 20150801155711
+93.81.214.204 2 2 6324 20150824095245
+70.215.20.122 4 9 42886 20150808085443
+70.209.139.244 3 12 103089 20150816190137
+46.0.90.206 2 2 6324 20150824124525
+178.206.108.190 2 2 6324 20150824000125
+95.158.228.128 2 2 6340 20150824014126
+95.153.130.105 2 2 6324 20150824161352
+2.62.180.187 10 10 31668 20150825030703
+89.178.244.151 4 4 12664 20150824073615
+212.92.190.206 6 6 18988 20150824162543
+69.171.228.120 0 2 1549 
+62.213.32.222 4 4 12664 20150824060644
+109.124.0.18 2 2 6340 20150824130256
+46.172.80.224 6 6 19004 20150825144352
+94.51.250.81 2 2 6340 20150824125325
+107.77.70.95 3 12 103089 20150821233025
+68.237.137.133 1 2 11529 20150828145541
+46.191.173.71 2 2 6340 20150824020135
+62.149.1.74 1 1 4321 20150822053748
+212.106.34.233 2 2 6340 20150824020420
+178.45.234.226 4 4 12680 20150825071541
+109.191.47.170 2 2 6340 20150825135832
+5.153.172.81 2 2 6340 20150825135259
+46.216.13.99 4 4 12680 20150825132137
+5.141.237.189 4 4 12680 20150825082624
+178.46.84.158 4 4 12680 20150824094538
+173.48.58.72 1 8 16504 20150824121743
+5.167.133.219 4 4 12664 20150824214519
+108.14.111.88 1 9 39428 20150817024306
+70.209.145.33 3 12 103089 20150809203119
+176.212.150.240 2 2 6340 20150825090026
+178.207.75.36 2 2 6324 20150825031731
+32.213.156.30 1 9 39427 20150802024821
+67.85.162.158 8 35 258850 20150812113345
+176.52.35.133 4 4 12680 20150825132810
+71.2.180.166 13 18 57881 20150826154258
+193.111.255.240 4 4 12680 20150824051235
+175.112.150.57 4 4 12680 20150825070353
+178.65.93.146 2 2 6340 20150825080429
+77.121.214.226 2 2 6340 20150824130614
+24.213.245.206 3 12 47230 20150817140754
+93.81.212.44 2 2 6340 20150824004401
+91.238.222.159 2 2 6340 20150824020119
+184.154.36.173 10 10 30582 20150822084558
+173.252.73.112 0 1 7208 
+37.29.74.253 2 2 6340 20150824202437
+177.47.86.242 2 2 6340 20150825073426
+66.220.158.115 0 1 22924 
+202.46.53.194 1 1 4321 20150830170050
+95.191.7.184 4 4 12680 20150824100110
+31.192.159.100 2 2 6324 20150824162156
+93.84.22.237 2 2 6340 20150824124948
+95.220.34.170 4 4 12648 20150824071327
+66.30.141.28 8 17 136084 20150815144508
+176.197.50.102 4 4 12680 20150825080315
+5.18.57.207 2 2 6324 20150824054204
+78.25.120.248 2 2 6340 20150824043733
+166.137.252.61 4 18 140887 20150815130350
+188.114.33.102 2 2 6340 20150825041056
+32.217.25.196 4 9 105348 20150803095628
+173.252.112.119 0 2 45848 
+5.136.102.240 2 2 6324 20150825012419
+74.209.20.147 4 4 9416 20150803083301
+31.23.237.18 2 2 6340 20150825033338
+185.72.189.34 2 2 6324 20150824025138
+113.183.191.150 2 2 6340 20150825113056
+188.162.39.3 1 1 2799 20150825042039
+24.2.240.99 5 27 180315 20150813114537
+37.145.166.77 8 8 25328 20150825145127
+91.239.69.126 2 2 6340 20150825021040
+178.204.214.44 2 2 6324 20150825061613
+88.233.98.130 2 2 6340 20150825131957
+85.25.185.173 5 5 7474 20150802121216
+91.234.62.252 6 6 19020 20150825064447
+178.46.121.67 2 2 6340 20150824011430
+5.129.241.200 4 4 12680 20150825120849
+70.215.17.222 3 12 103089 20150816201421
+109.174.113.189 4 4 12648 20150825072715
+85.140.1.202 2 2 6324 20150825053417
+82.222.249.177 2 2 6324 20150825060252
+93.171.188.23 6 6 19020 20150824231417
+145.255.171.24 2 2 6324 20150824131917
+178.216.69.0 4 4 12680 20150824114956
+176.65.125.1 2 2 6340 20150824041258
+64.233.172.238 5 21 135574 20150831124004
+31.173.242.29 2 2 6340 20150825054100
+188.0.188.194 2 2 6340 20150825122311
+109.172.31.251 2 2 6340 20150824030828
+93.89.214.33 2 2 6324 20150824151045
+95.170.153.90 2 2 6340 20150823233625
+90.154.65.8 2 2 6340 20150825085834
+178.64.146.255 2 2 6324 20150824054101
+95.72.102.186 4 4 12648 20150824132713
+70.39.231.68 6 20 149479 20150805151329
+217.118.78.85 2 2 6340 20150824122517
+27.77.246.247 2 2 6324 20150823212718
+178.141.111.39 4 4 12680 20150824201046
+188.0.189.21 2 2 6340 20150825035345
+37.113.160.25 2 2 6324 20150824233708
+5.141.22.77 2 2 6324 20150824030209
+31.173.242.37 2 2 6324 20150823200148
+31.23.172.149 2 2 6324 20150825124322
+80.83.238.29 2 2 6340 20150825061635
+95.153.133.78 2 2 6340 20150825065034
+109.161.90.92 2 2 6340 20150825070545
+176.123.5.40 1 1 386 20150823181938
+31.181.5.0 2 2 6340 20150825015958
+217.66.157.95 2 2 6340 20150824042402
+95.110.58.222 4 4 12648 20150824072015
+72.27.253.108 2 2 6306 20150818141948
+92.245.62.232 2 2 6324 20150825133828
+27.77.130.76 2 2 6324 20150825051143
+193.109.199.220 2 2 1981 20150828220121
+178.19.251.9 6 6 19004 20150824174616
+109.198.217.68 6 6 19004 20150825131915
+185.12.69.205 2 2 6340 20150825103208
+91.205.236.70 2 2 6324 20150825031537
+5.40.92.59 6 6 18988 20150825142253
+107.77.70.57 3 12 103089 20150810183434
+72.79.234.216 6 23 205445 20150802165138
+178.186.174.220 2 2 6324 20150825133314
+217.118.78.120 2 2 6340 20150825074444
+74.106.64.162 3 12 103039 20150804130849
+31.192.154.202 2 2 6340 20150825073959
+95.220.10.249 4 4 12664 20150824060723
+70.199.112.250 4 12 45728 20150803134552
+104.35.171.114 1 9 39428 20150822115644
+54.74.214.96 1 1 4321 20150812124243
+181.66.156.38 1 1 4321 20150812214649
+95.153.133.114 2 2 6340 20150825134607
+220.181.108.95 1 1 4321 20150804122049
+91.76.219.135 4 4 12664 20150823221402
+89.169.97.64 8 8 25328 20150825093807
+96.30.6.132 1 1 4321 20150827090057
+178.184.170.151 4 4 12680 20150824233247
+107.77.161.9 3 12 47230 20150830095028
+67.240.57.217 1 9 39428 20150822093415
+178.49.18.23 4 4 12664 20150825142605
+1.55.27.231 2 2 6340 20150824024012
+5.227.137.55 2 2 6324 20150824062245
+109.187.123.199 2 2 6324 20150825054528
+216.227.82.119 4 18 140837 20150805195748
+95.32.78.49 2 2 6324 20150824131837
+212.87.177.107 2 2 6340 20150825145003
+37.215.121.104 2 2 6340 20150824115354
+67.240.52.162 5 19 145208 20150822200357
+204.13.200.200 1 1 4321 20150811115132
+31.180.64.174 2 2 6340 20150824200741
+118.70.229.174 2 2 6324 20150825124948
+31.31.3.43 2 2 6340 20150825012446
+91.207.74.79 2 2 6324 20150824115120
+89.105.158.229 2 2 6340 20150824131526
+136.169.223.86 2 2 6340 20150824033256
+172.56.6.95 0 1 22924 
+31.28.110.144 4 4 12664 20150825095127
+37.213.126.85 6 6 19004 20150824125217
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20150801 237 609 4186085 52
+20150802 172 448 3256655 44
+20150803 171 463 3406970 44
+20150804 104 345 2566670 37
+20150805 149 438 3371335 43
+20150806 218 550 4121419 49
+20150807 217 564 4208814 46
+20150808 141 403 3038062 37
+20150809 207 554 4554650 42
+20150810 158 386 2700214 43
+20150811 127 326 2443347 41
+20150812 180 509 3470364 44
+20150813 124 392 3199728 35
+20150814 877 1206 5489798 47
+20150815 1685 2023 8864548 55
+20150816 1610 1949 8621671 60
+20150817 828 1024 4443631 45
+20150818 678 959 4742542 42
+20150819 460 692 3333909 34
+20150820 117 285 2006617 39
+20150821 186 483 3382170 40
+20150822 198 461 3465062 46
+20150823 563 906 5037849 242
+20150824 3831 3989 13668365 1786
+20150825 2969 3106 10650881 1284
+20150826 229 480 2995893 33
+20150827 126 379 2743245 38
+20150828 109 311 2234192 43
+20150829 98 290 2037328 34
+20150830 111 287 2038490 47
+20150831 63 209 1372944 30
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 48
+5mn-15mn 44
+30s-2mn 79
+2mn-5mn 30
+15mn-30mn 40
+0s-30s 4148
+30mn-1h 113
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 29
+/wp-login.php 10570 33486905 3307 3295
+/wp-login.php/wp-login.php 2350 7411730 12 9
+/ 982 4221527 859 410
+/MenuBar.html 908 1761520 6 64
+/info.htm 780 546000 233 14
+/InfoFrame.html 770 1875004 10 554
+/history.htm 74 72446 5 2
+/HistoryFrame.html 73 259296 2 32
+/berrylinks.htm 67 47369 22 14
+/recipes.htm 60 46080 11 5
+/family/FamilyFrame.htm 1 5378 0 1
+/family/index.htm 1 701 1 0
+/wp-login.php/ 2 5598 0 1
+/wp-admin/admin-post.php 1 0 0 0
+/RecipeText.html 50 133750 0 1
+/Muffins.html 54 80406 1 15
+/contactus.html 38 68856 21 5
+/BerryLinksFrame.html 58 172381 3 28
+/FarmMap.htm 10 7240 1 8
+/readme.html 2 18404 1 1
+/wp-cron.php 1 0 0 0
+/Pie.html 15 21240 0 4
+/wp-admin/admin-ajax.php 16 32 2 2
+/license.txt 1 15606 1 1
+/xmlrpc.php 3 1274 2 1
+/Sauce.html 10 14020 0 2
+/Cornbread.html 10 15090 0 2
+/formbuilder/web/forms/thanks.htm 26 4394 0 25
+/Cake.html 10 16020 2 6
+END_SIDER

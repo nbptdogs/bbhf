@@ -1,0 +1,783 @@
+AWSTATS DATA FILE 5.4 (build 1.1.1.1)
+# If you remove this file, all statistics for date 2005-02 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section
+# for direct I/O access. If you made changes somewhere in this file, you
+# should also remove completely the MAP section (AWStats will rewrite it
+# at next update).
+BEGIN_MAP 23
+POS_GENERAL 1667                
+POS_TIME 1999                
+POS_VISITOR 12594               
+POS_DAY 21115               
+POS_DOMAIN 2510                
+POS_LOGIN 2673                
+POS_ROBOT 2879                
+POS_EMAILSENDER 3384                
+POS_EMAILRECEIVER 3527                
+POS_SESSION 21862               
+POS_SIDER 22066               
+POS_FILETYPES 3662                
+POS_BROWSER 3937                
+POS_OS 4168                
+POS_UNKNOWNREFERER 4342                
+POS_UNKNOWNREFERERBROWSER 5785                
+POS_ORIGIN 6928                
+POS_SEREFERRALS 7072                
+POS_PAGEREFS 7336                
+POS_SEARCHWORDS 8161                
+POS_KEYWORDS 8992                
+POS_ERRORS 9501                
+POS_SIDER_404 9654                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of lines read - Nb of old records - Nb of new records - Nb of corrupted - Nb of dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20050301011057 67137 11633106330
+FirstTime 20050201023214
+LastTime 20050228161058
+LastUpdate 20050302000240 1 0 1 0 0
+TotalVisits 215                 
+TotalUnique 177                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 240                 
+END_GENERAL
+
+# Hour - Pages - Hits - Bandwidth
+BEGIN_TIME 24
+0 2 4 7752
+1 10 13 41432
+2 17 58 44261
+3 11 31 89181
+4 16 84 272534
+5 19 126 365738
+6 46 220 1795402
+7 54 296 1565101
+8 75 364 1728054
+9 42 201 7401137
+10 37 255 972021
+11 47 189 776017
+12 120 292 1198603
+13 43 266 5564855
+14 24 134 321105
+15 35 198 1313005
+16 9 60 267521
+17 16 50 237745
+18 7 27 71901
+19 14 40 86346
+20 23 66 385444
+21 24 175 3000311
+22 28 167 1319776
+23 4 24 59379
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 723 3340 28884621
+END_DOMAIN
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 2
+bht 58 342 8600215 20050228094510
+brightwise 7 7 9873472 20050215141034
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 12
+slurp 45 75385 20050228191838
+googlebot 30 258543 20050227033854
+crawl 17 54746 20050228013908
+jeeves 15 48975 20050224130735
+msnbot 14 50216 20050227150655
+baiduspider 13 35750 20050222164024
+ia_archiver 7 25108 20050210220819
+voila 5 11169 20050226223356
+spider 2 3935 20050222200135
+speedy 2 3298 20050214104034
+gigabot 2 9913 20050202093138
+robot 1 3298 20050224075647
+END_ROBOT
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 12
+css 59 37404 0 0
+png 8 3060 0 0
+cgi 180 234315 0 0
+htm 170 654432 0 0
+php 195 2714383 0 0
+html 174 526020 0 0
+js 6 17307 0 0
+jpg 568 10991452 0 0
+class 166 838022 0 0
+rtf 1 7820 0 0
+doc 3 9871360 0 0
+gif 1810 2989046 0 0
+END_FILETYPES
+
+# Browser ID - Hits
+BEGIN_BROWSER 15
+msie6.0 2025
+msie5.23 9
+msie5.01 31
+konqueror 7
+mozilla 18
+netscape7.0 39
+netscape7.1 4
+netscape5.0 397
+netscape4.0 287
+msie5.14 5
+msie5.22 4
+msie5.0 51
+msie5.5 7
+Unknown 300
+safari 156
+END_BROWSER
+
+# OS ID - Hits
+BEGIN_OS 11
+winxp 1935
+macintosh 57
+winnt 297
+win2000 227
+win98 113
+linux 40
+macosx 294
+winme 46
+win95 1
+win2003 5
+Unknown 325
+END_OS
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 25
+Java/1.4.2_04 20050224193005
+InelaBot/0.2_(_http://inelegant.org/bot) 20050206103425
+Mozilla/4.0_(compatible;_grub-client-2.3) 20050220032318
+NutchCVS/0.06-dev_(Nutch;_http://www.nutch.org/docs/en/bot.html;_nutch-agent@lists.sourceforge.net) 20050223210755
+- 20050227141846
+boitho.com-dc/0.66_(_http://www.boitho.com/dcbot.html_) 20050210194620
+GoForIt.com 20050225182216
+Clushbot/3.21-BinaryFury_(_http://www.clush.com/bot.html) 20050220202115
+Clushbot/3.23-BinaryFury_(_http://www.clush.com/bot.html) 20050225151429
+Java1.3.1_03 20050225111354
+Mozilla/3.0_(compatible;_Indy_Library) 20050204013241
+GeonaBot/1.1;_http://www.geona.com/ 20050207192940
+Holmes/1.0 20050221175441
+MJ12bot/v0.8.7_(http://www.majestic12.co.uk/projects/dsearch/mj12bot.php?V=v0.8.7&NID=000000D0E3347D52&MID=0D29895C32C458C3&BID=83B8FB0FCA4878D25DC150CDCA9920E1 20050215105742
+Mozilla/3.01_(compatible;) 20050201073409
+OmniExplorer_Bot/1.07_(_http://www.omni-explorer.com)_Internet_Categorizer 20050228161058
+Faxobot/1.0 20050206165314
+Java_1.1 20050228093649
+sohu-search 20050217214502
+Java1.1.8 20050214103108
+Java1.3.1_04 20050209063719
+Java1.3.1 20050228065214
+Mozilla/4.0_(compatible;_MSIE_5.0;_NetVisualize_b202) 20050226163352
+Mozilla/5.0_(compatible;_BecomeBot/1.70;_MSIE_6.0_compatible;__http://www.become.com/webmasters.html) 20050201025120
+WorQmada/1.0 20050225073712
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 21
+Java/1.4.2_04 20050224193005
+InelaBot/0.2_(_http://inelegant.org/bot) 20050206103425
+NutchCVS/0.06-dev_(Nutch;_http://www.nutch.org/docs/en/bot.html;_nutch-agent@lists.sourceforge.net) 20050223210755
+- 20050227141846
+GoForIt.com 20050225182216
+boitho.com-dc/0.66_(_http://www.boitho.com/dcbot.html_) 20050210194620
+Clushbot/3.21-BinaryFury_(_http://www.clush.com/bot.html) 20050220202115
+COAST_WebMaster_(Windows_NT) 20050215051015
+Clushbot/3.23-BinaryFury_(_http://www.clush.com/bot.html) 20050225151429
+Java1.3.1_03 20050225111354
+GeonaBot/1.1;_http://www.geona.com/ 20050207192940
+Holmes/1.0 20050221175441
+MJ12bot/v0.8.7_(http://www.majestic12.co.uk/projects/dsearch/mj12bot.php?V=v0.8.7&NID=000000D0E3347D52&MID=0D29895C32C458C3&BID=83B8FB0FCA4878D25DC150CDCA9920E1 20050215105742
+OmniExplorer_Bot/1.07_(_http://www.omni-explorer.com)_Internet_Categorizer 20050228161058
+Faxobot/1.0 20050206165314
+Java_1.1 20050228093649
+sohu-search 20050217214502
+Java1.1.8 20050214103108
+Java1.3.1_04 20050209063719
+Java1.3.1 20050228065214
+WorQmada/1.0 20050225073712
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 453 1789
+From1 4 4
+From2 38 41
+From3 28 32
+From4 200 1474
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 8
+images.google. 3 5
+overture.com 1 1
+msn. 3 3
+netscape. 1 1
+alltheweb.com 0 1
+search.aol.co 1 1
+yahoo. 5 5
+google. 24 24
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 13
+http://www.agmrc.org/fruits/blueberrmain.html 10 10
+http://host249.ipowerweb.com:8080/panel/plugin/cafelog 4 4
+http://www.gov.ns.ca/nsaf/marketing/recipes/agri/blueber.htm 2 2
+http://www.agsites.net/links/fruitfarming.html 2 2
+http://us.dir.nodeworks.com/Massachusetts/Localities/M/Mount_Washington/ 2 2
+http://www.sadownictwo.com.pl/borowkawysoka.html 2 2
+http://www.makeindex.com 1 1
+http://websearch.cs.com/wm/boomframe.jsp 1 1
+http://www.faxo.com 1 1
+http://www.agrisurf.com/agrisurfscripts/search.asp 1 1
+http://64.233.167.104/search 0 4
+http://www.republika.pl/jablonie/borowkawysoka.html 1 1
+http://test.agmrc.org/NR/exeres/B797DA00-3526-4311-BD81-F1A0DC46CE5A.htm 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 27
+blueberry+farm 3
+blueberry+hill+farm 3
+true+blueberry+pie 2
+history+of+copake+new+york 1
+blueberry+pie+cloves 1
+early+european+settlement+recipes 1
+blueberry+north+blue+farm 1
+rubel+blueberry 1
+dredge+with+blueberries 1
+blueberry+border 1
+blueberry+farmers+los+angeles 1
+rubel+blueberry+history 1
+blueberry+ma 1
+first+settlers+of+copake+n.y 1
+blueberry+history 1
+texas+blueberries+loc+us+language+en 1
+wild+berry+guide+ma 1
+running+michigan+blueberry 1
+blueberry+hill 1
+venison+and+blueberry+pie 1
+south+jersey+blueberry+farms 1
+blueberries+flour+butter 1
+dried+blueberries+pie 1
+venison+blueberry 1
+growing+blueberries+in+new+york 1
+washington+state+pioneers 1
+farm+vacation 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 53
+blueberry 21
+farm 8
+blueberries 5
+pie 5
+hill 4
+history 3
+ma 2
+rubel 2
+new 2
+copake 2
+butter 1
+berry 1
+state 1
+n.y 1
+north 1
+in 1
+european 1
+growing 1
+south 1
+farms 1
+venison 2
+guide 1
+recipes 1
+washington 1
+en 1
+york 2
+jersey 1
+loc 1
+michigan 1
+and 1
+with 1
+of 2
+true 2
+dried 1
+blue 1
+early 1
+angeles 1
+us 1
+settlers 1
+texas 1
+first 1
+language 1
+pioneers 1
+running 1
+settlement 1
+cloves 1
+border 1
+farmers 1
+wild 1
+vacation 1
+dredge 1
+los 1
+flour 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 6
+401 96 55614
+302 102 31762
+206 2 12618
+500 87 51330
+404 172 85680
+301 10 3159
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 79
+/wwwboard/messages/162.html 2 -
+/wwwboard/messages/132.html 3 -
+/wwwboard/messages/167.html 1 -
+/wwwboard/messages/142.html 2 -
+/wwwboard/messages/159.html 1 -
+/wwwboard/messages/129.html 3 -
+/wwwboard/messages/145.html 1 -
+/beforeandafter.htm 2 -
+/school 7 -
+/wwwboard/wwwboard.html 2 -
+/wwwboard/messages/185.html 2 -
+/wwwboard/messages/122.html 2 -
+/wwwboard/messages/180.html 2 -
+/v-web/counter/counterBeanInfo.class 1 -
+/wwwboard/messages/119.html 2 -
+/wwwboard/messages/128.html 1 -
+/wwwboard/messages/182.html 2 -
+/wwwboard/messages/171.html 1 -
+/wwwboard/messages/151.html 1 -
+/wwwboard/messages/139.html 2 -
+/emailing 1 -
+/wwwboard/messages/135.html 3 -
+/wwwboard/messages/134.html 1 -
+/wwwboard/messages/112.html 2 -
+/wwwboard/messages/133.html 2 -
+/wwwboard/messages/160.html 1 -
+/infomata.htm 1 http://www.zoeken.nl/?query=zweegman&tvpg=1&ndcase=sc&where=web&target=web&vid=l21317864I1108897172&refer=blixem&con=y&mpg=1&cl=res&tag=6967514350I1108897172&pp=&pg=7
+/wwwboard/messages/125.html 1 -
+/wwwboard/messages/107.html 3 -
+/404error.html 3 -
+/wwwboard/messages/113.html 2 -
+/infomat.htm 4 -
+/MSOffice/cltreq.asp?UL=1&ACT=4&BUILD=2614&STRMVER=4&CAPREQ=0 3 -
+/wwwboard/messages/174.html 2 -
+/wwwboard/messages/183.html 3 -
+/wwwboard/messages/181.html 2 -
+/wwwboard/messages/126.html 2 -
+/wwwboard/messages/103.html 1 -
+/administration 1 -
+/wwwboard/messages/143.html 1 -
+/wwwboard/messages/124.html 2 -
+/recipes.htm&e=747 1 -
+/wwwboard/messages/137.html 1 -
+/wwwboard/messages/173.html 2 -
+/index.shtml 4 -
+/wwwboard/messages/148.html 2 -
+/wwwboard/messages/138.html 2 -
+/wwwboard/messages/153.html 3 -
+/wwwboard/messages/130.html 5 -
+/wwwboard/messages/168.html 2 -
+/v-web/b2/b2-include/print.css 3 http://austinfarm.com/v-web/b2/b2commentspopup.php?p=1&c=1
+/wwwboard/messages/184.html 2 -
+/abcdefghijklmn.htm 4 -
+/wwwboard/messages/149.html 3 -
+/_vti_bin/owssvr.dll?UL=1&ACT=4&BUILD=2614&STRMVER=4&CAPREQ=0 3 -
+/wwwboard/messages/121.html 1 -
+/wwwboard/messages/147.html 2 -
+/wwwboard/messages/163.html 3 -
+/wwwboard/messages/144.html 3 -
+/wwwboard/messages/136.html 2 -
+/wwwboard/messages/175.html 2 -
+/wwwboard/messages/106.html 2 -
+/wwwboard/messages/161.html 2 -
+/wwwboard/messages/178.html 3 -
+/wwwboard/messages/140.html 2 -
+/wwwboard/messages/152.html 3 -
+/mail 3 -
+/wwwboard/messages/123.html 2 -
+/admin 1 -
+/wwwboard/messages/156.html 5 -
+/wwwboard/messages/172.html 2 -
+/wwwboard/messages/164.html 1 -
+/wwwboard/messages/166.html 2 -
+/wwwboard/messages/154.html 2 -
+/wwwboard/messages/158.html 5 -
+/scool 1 -
+/wwwboard/messages/157.html 1 -
+/wwwboard/messages/179.html 2 -
+/wwwboard/messages/170.html 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start of last visit date] - [Last page of last visit]
+# [Start of last visit date] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 240
+69.234.137.145 110 423 1232562 20050228074830
+69.234.99.206 68 209 812352 20050227070016
+216.38.224.28 31 145 744463 20050210081004
+4.154.207.250 28 71 214315 20050227083641
+64.209.123.207 21 92 551625 20050228070929
+220.224.53.219 19 57 117277 20050227215632
+172.134.102.250 15 70 671010 20050209064737
+24.62.41.209 14 87 935349 20050227155509
+69.161.40.168 13 44 228017 20050207173706
+68.116.197.186 12 49 216781 20050203093421
+67.169.31.19 1 4 9728 20050206080443
+81.79.230.9 4 27 9760 20050206224713
+132.197.253.4 2 2 6596 20050225222710
+205.188.116.73 2 7 14550 20050224112316
+62.171.194.42 1 4 5374 20050210060440
+61.135.146.224 0 46 19652 
+205.188.117.9 2 3 18859 20050211064103
+61.11.19.223 2 22 55411 20050210232106
+66.194.6.70 4 4 13192 20050217100454
+152.163.100.135 0 1 2280 
+205.188.117.6 0 1 1159 
+67.77.56.2 4 27 65155 20050225111354
+65.104.157.243 1 4 9728 20050211112635
+205.188.116.5 0 6 1382 
+24.187.30.62 3 27 125561 20050216164404
+220.224.10.243 5 58 410961 20050227085948
+205.188.117.13 0 2 444 
+12.43.88.51 1 5 28435 20050204094817
+66.194.6.72 1 1 3298 20050203145657
+56.0.103.25 1 4 9728 20050223112842
+84.66.109.172 5 48 118667 20050206142436
+152.163.100.130 0 1 2188 
+82.32.237.189 3 23 55427 20050213031621
+24.18.237.253 1 4 9728 20050217143818
+64.62.175.137 1 1 3298 20050216151708
+24.173.210.90 1 1 3968 20050212034220
+198.81.26.16 4 4 10338 20050228094158
+152.163.100.203 0 4 587 
+220.181.26.72 4 4 11939 20050209033310
+220.224.55.74 4 44 902705 20050223223546
+64.124.85.71 7 7 25108 20050201025120
+198.81.26.44 0 1 31935 
+61.135.152.131 1 1 3968 20050216200936
+207.200.81.151 1 1 3298 20050206103425
+205.188.116.66 1 3 8029 20050211082629
+195.92.168.170 2 22 55411 20050218104450
+66.81.166.223 1 5 27469 20050205092217
+67.128.169.33 1 1 9276 20050226163352
+198.81.26.10 1 1 2565 20050228094216
+82.161.22.117 2 22 55411 20050205040705
+198.81.26.14 0 1 11034 
+220.224.46.153 0 6 0 
+198.81.26.17 1 1 3407 20050228093710
+220.181.26.67 2 2 1968 20050209054417
+198.65.147.172 1 1 3298 20050225182216
+64.12.116.138 0 1 530 
+152.163.101.6 0 2 308 
+205.188.116.138 1 2 15370 20050224112603
+68.60.141.184 1 4 9728 20050224153654
+24.148.220.159 1 1 3298 20050220095159
+66.185.84.69 1 4 9728 20050211093929
+198.81.26.43 0 1 33460 
+64.241.242.18 1 1 2663 20050214155409
+64.74.17.87 3 26 118651 20050205071801
+80.235.138.232 1 9 38405 20050203104948
+66.66.172.32 4 28 82369 20050210142136
+198.81.26.70 0 2 50910 
+205.188.117.11 1 3 31029 20050211082907
+63.162.166.2 4 4 4936331 20050215141034
+152.163.100.138 0 1 530 
+65.214.32.173 1 4 9728 20050215014949
+61.135.145.226 0 5 2189 
+205.188.116.131 0 2 1054 
+82.32.242.56 5 25 55459 20050226093342
+69.171.202.155 11 80 812904 20050218073909
+172.148.239.165 1 1 3298 20050220052924
+64.12.116.200 0 3 420 
+69.158.107.21 1 1 3298 20050204013241
+198.81.26.47 0 1 20968 
+82.92.225.207 3 31 116210 20050222071556
+83.27.37.210 4 35 118651 20050220082900
+66.227.226.23 2 22 55411 20050219181040
+69.155.184.142 1 1 3298 20050206165314
+220.181.26.73 1 1 3298 20050217214502
+64.69.39.66 1 1 3298 20050223210755
+67.107.46.126 1 4 9728 20050216132610
+68.97.154.138 2 10 54938 20050225124321
+198.81.26.74 0 1 17722 
+65.104.81.194 1 4 9728 20050202100521
+62.193.237.104 8 8 26914 20050224193005
+152.163.100.200 0 3 420 
+141.154.152.229 3 17 171371 20050228114141
+205.188.116.195 1 5 29043 20050224112512
+64.68.178.93 2 15 119717 20050217123256
+152.163.100.13 1 1 3298 20050225141553
+152.163.100.9 0 2 30132 
+198.81.26.40 0 1 31583 
+64.63.219.216 1 9 38405 20050202104334
+198.81.26.11 0 1 4107 
+64.12.116.203 0 4 587 
+82.45.181.179 1 6 70677 20050216062020
+69.134.201.118 1 4 9728 20050220100514
+205.188.117.7 0 3 708 
+205.172.49.52 1 6 70677 20050221064555
+207.69.139.11 1 4 9728 20050223200200
+198.81.26.6 0 1 256754 
+129.186.109.117 1 9 38405 20050204113702
+66.194.6.71 1 1 3298 20050205112150
+205.188.116.197 1 1 26900 20050211082705
+64.12.116.199 1 1 1968 20050227050813
+205.188.116.136 4 7 7373 20050224112419
+152.163.100.10 1 2 5260 20050203092011
+64.12.116.67 0 1 58111 
+64.62.133.148 2 2 0 20050217172127
+205.188.116.13 0 1 833 
+66.194.6.81 2 2 6596 20050227001111
+205.188.116.9 0 2 448 
+205.188.116.7 1 4 57377 20050211082736
+81.134.28.22 11 44 226493 20050201070830
+220.181.26.71 2 2 3298 20050208201020
+217.255.213.61 4 4 17875 20050215105742
+198.81.26.102 0 3 527 
+205.188.117.5 0 1 663 
+69.9.164.98 1 1 3298 20050216184644
+66.31.10.91 1 6 70677 20050223201325
+129.241.104.173 1 9 38405 20050210194620
+66.194.6.73 1 1 3298 20050212065847
+67.153.106.30 2 22 55411 20050218164523
+205.188.116.137 5 7 82334 20050224112909
+64.12.116.139 0 2 5544 
+141.154.157.31 2 22 55411 20050203113920
+203.29.67.84 1 5 27469 20050224145556
+205.188.117.14 0 2 2300 
+84.47.72.34 2 22 55411 20050205082535
+205.188.116.69 1 8 25725 20050224112614
+151.197.203.47 1 5 27469 20050204114902
+212.65.242.237 1 1 3298 20050214223620
+152.163.100.131 0 1 527 
+205.188.116.201 0 3 975 
+212.95.252.16 1 1 3298 20050214072721
+198.81.26.15 0 1 30686 
+128.135.227.130 6 65 1603006 20050204215659
+64.12.116.9 0 3 32869 
+12.43.88.52 0 5 21132 
+152.163.100.74 1 1 4 20050225141609
+24.131.181.23 4 31 135289 20050213153306
+205.188.116.202 0 1 344 
+62.171.194.5 0 2 1743 
+152.163.100.195 0 1 11162 
+207.216.54.201 7 36 198137 20050225221517
+64.12.116.72 0 4 3186 
+83.29.66.124 2 13 101645 20050227045256
+64.12.116.131 0 1 527 
+65.31.175.209 1 1 3968 20050220032318
+4.79.40.166 1 1 0 20050221175441
+66.194.6.83 1 1 3298 20050222181519
+65.103.86.112 8 50 65171 20050211140611
+205.188.116.199 2 2 44281 20050224112741
+67.234.135.240 5 32 135305 20050210223300
+216.220.249.241 2 26 125545 20050221102332
+216.130.179.196 1 1 3298 20050206123007
+198.166.214.5 1 1 0 20050215051015
+65.92.67.235 0 4 18193 
+70.84.243.194 1 1 9276 20050227141846
+207.5.203.196 1 6 70677 20050207121948
+66.194.6.76 1 1 3298 20050201112216
+165.125.120.1 6 44 142218 20050201073432
+211.157.36.9 1 1 3298 20050202184437
+64.62.175.138 1 1 3298 20050228161058
+66.194.6.3 1 1 3298 20050219134753
+205.231.30.57 1 6 70677 20050202163713
+69.59.142.172 1 1 3298 20050207192940
+61.135.145.223 0 3 527 
+63.173.118.184 1 5 27469 20050215093129
+63.148.99.234 7 7 25108 20050208015337
+220.224.16.161 6 58 1254815 20050219211022
+64.12.116.13 1 1 3298 20050227050757
+64.12.117.7 0 1 125 
+198.81.26.106 0 3 61964 
+67.170.240.52 5 31 152095 20050221094318
+68.49.170.84 2 12 70677 20050216151043
+152.163.100.72 0 3 2762 
+198.81.26.71 3 6 83952 20050228094510
+24.232.111.97 1 4 9728 20050211092531
+24.42.104.137 1 1 3968 20050212152229
+64.12.116.195 0 1 11162 
+209.213.121.81 4 4 15202 20050222022959
+64.62.175.228 2 2 6596 20050210124746
+12.158.74.185 1 1 9276 20050219031241
+205.188.116.74 1 1 1485 20050224112404
+199.29.247.140 2 22 55399 20050216113358
+66.34.221.137 1 1 3298 20050225073712
+216.144.233.206 1 1 3298 20050203212922
+209.97.203.36 6 6 19788 20050226135952
+220.224.29.78 3 43 0 20050224021937
+67.115.118.5 2 2 7266 20050218082245
+80.87.67.74 1 1 3298 20050201223435
+66.92.233.75 1 6 70677 20050210213716
+68.34.16.15 1 4 9728 20050207170630
+64.174.167.96 3 7 4937979 20050203091711
+152.163.100.139 0 2 5544 
+198.81.26.104 0 2 502949 
+24.110.207.138 2 22 55411 20050211150719
+205.188.116.135 0 1 801 
+213.40.67.66 3 23 58709 20050212105149
+205.236.189.38 1 1 0 20050207155012
+69.157.114.203 1 5 27469 20050222082030
+205.188.117.8 0 3 925 
+205.188.116.203 0 1 122 
+69.3.117.123 6 32 152111 20050218151315
+63.246.156.138 4 4 17875 20050222140937
+64.242.88.10 1 1 1968 20050215221440
+168.212.16.2 0 1 17560 
+82.33.1.79 2 22 55411 20050225122759
+137.99.53.51 1 9 38405 20050222110603
+81.79.202.133 1 5 27469 20050207122205
+198.81.26.9 0 1 455809 
+205.188.116.12 2 6 37132 20050224112914
+198.81.26.12 0 4 259404 
+220.181.26.68 2 2 3968 20050209032450
+205.188.116.6 0 1 135 
+66.213.200.181 7 36 198137 20050226202752
+205.188.116.72 3 6 12346 20050224112444
+209.249.80.242 2 2 6596 20050225151429
+216.139.185.44 5 5 21173 20050213085131
+24.94.205.3 1 5 27469 20050204090038
+65.219.215.179 8 89 249067 20050214103108
+205.188.116.67 0 1 733 
+169.244.70.148 1 4 9728 20050217050939
+211.29.65.237 2 23 78335 20050203050349
+62.171.194.38 0 3 31288 
+160.94.104.75 1 1 3298 20050208071936
+64.222.171.178 2 22 55411 20050219210147
+152.163.101.7 0 1 125 
+80.194.29.150 6 32 188409 20050228085213
+64.12.117.6 0 2 308 
+62.121.45.84 1 4 9728 20050204131200
+24.64.223.204 2 22 55411 20050204220712
+216.57.133.100 3 17 171371 20050211102837
+63.88.212.164 8 8 26384 20050227062430
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 28
+20050201 26 97 400415 5
+20050202 6 22 125406 6
+20050203 24 118 5346533 9
+20050204 14 163 1832849 8
+20050205 10 77 263538 6
+20050206 14 87 175518 7
+20050207 18 61 339189 6
+20050208 11 11 35002 4
+20050209 42 138 907040 8
+20050210 30 199 961242 9
+20050211 72 248 746269 16
+20050212 7 30 73768 5
+20050213 12 61 212908 3
+20050214 13 94 5194657 5
+20050215 14 21 70902 10
+20050216 22 144 496380 10
+20050217 8 27 149737 7
+20050218 24 161 1087557 6
+20050219 14 106 1385477 7
+20050220 9 43 142241 6
+20050221 9 74 366510 4
+20050222 13 53 213151 10
+20050223 8 59 996136 5
+20050224 33 99 310000 15
+20050225 22 122 445530 11
+20050226 14 63 266170 4
+20050227 176 689 3366202 13
+20050228 58 273 2974294 10
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 15
+30s-2mn 23
+0s-30s 158
+15mn-30mn 6
+2mn-5mn 10
+30mn-1h 3
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 44
+/ 137 405654 112 71
+/v-web/counter/jcount.cgi 92 1424 4 37
+/cgi-bin/calendar2.cgi 88 232891 5 8
+/v-web/b2/index.php 45 232386 1 3
+/berrylinks.htm 44 162688 28 28
+/history.htm 34 82553 17 14
+/recipes.htm 28 250452 15 16
+/v-web/bulletin/bb/viewforum.php 24 524606 1 3
+/info.htm 24 45264 5 5
+/family/ 23 67527 11 4
+/family/india_4.htm 6 17035 1 1
+/v-web/b2/b2team.php 1 8524 0 0
+/family/index.htm 11 44282 1 0
+/v-web/b2/b2profile.php 2 8647 0 0
+/v-web/bulletin/bb/viewtopic.php 18 442441 2 4
+/v-web/b2/b2login.php 8 14056 0 0
+/beidahu/Brightwise%20SkiBeidahu!_A4.doc 3 9871360 0 3
+/v-web/bulletin/bb/admin/admin_forums.php 6 67901 0 0
+/v-web/b2/b2commentspopup.php 1 1404 0 0
+/v-web/bulletin/bb/profile.php 12 220875 3 4
+/v-web/b2/b2options.php 1 10417 0 0
+/v-web/b2/b2template.php 4 53767 0 0
+/family/india_3.htm 6 17440 0 3
+/v-web/b2/b2trackbackpopup.php 1 1505 0 0
+/beidahu/ 1 810 1 0
+/v-web/b2/b2pingbackspopup.php 1 1378 0 0
+/v-web/b2/b2register.php 2 3335 0 0
+/family/maui.htm 1 2565 1 1
+/family/BBS%20Archive%20-%20Mt%20Memories.rtf 1 7820 0 0
+/v-web/bulletin/bb/posting.php 4 89495 0 0
+/contactus.html 3 5418 0 1
+/v-web/b2/ 10 46611 1 0
+/v-web/bulletin/bb/memberlist.php 1 27656 1 1
+/FarmMap.htm 3 1911 0 1
+/v-web/bulletin/bb/index.php 23 431635 2 2
+/family/india.htm 3 11445 0 0
+/v-web/bulletin/bb/login.php 10 129449 1 2
+/family/beforeandafter.htm 2 4580 0 0
+/v-web/b2/b2categories.php 7 48061 0 0
+/family/india_2.htm 4 10971 0 2
+/v-web/b2/b2edit.php 18 343291 0 1
+/family/octmeeting.htm 1 1944 0 0
+/beidahu/beidahu.htm 3 1302 2 0
+/v-web/bulletin/bb/admin/index.php 6 53554 0 0
+END_SIDER

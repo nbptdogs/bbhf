@@ -1,0 +1,843 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201201 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2549                
+POS_VISITOR 16932               
+POS_DAY 25513               
+POS_DOMAIN 3386                
+POS_LOGIN 3618                
+POS_ROBOT 3801                
+POS_WORMS 4972                
+POS_EMAILSENDER 5103                
+POS_EMAILRECEIVER 5246                
+POS_SESSION 26328               
+POS_SIDER 26518               
+POS_FILETYPES 5381                
+POS_OS 5539                
+POS_BROWSER 5753                
+POS_SCREENSIZE 6349                
+POS_UNKNOWNREFERER 6423                
+POS_UNKNOWNREFERERBROWSER 8996                
+POS_ORIGIN 10438               
+POS_SEREFERRALS 10583               
+POS_PAGEREFS 10761               
+POS_SEARCHWORDS 12915               
+POS_KEYWORDS 13766               
+POS_MISC 2212                
+POS_ERRORS 14136               
+POS_CLUSTER 3474                
+POS_SIDER_404 14262               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20120201000432 4334 809173 39445891200
+FirstTime 20120101000127
+LastTime 20120131230605
+LastUpdate 20120202050352 4334 4265 68 0 0
+TotalVisits 311                 
+TotalUnique 201                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 228                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 29 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 19 24 351529 88 91 172411
+1 18 26 91572 78 81 204423
+2 16 40 155030 86 113 298083
+3 30 41 308648 88 97 218265
+4 18 26 95184 146 148 219768
+5 41 57 378884 126 140 215545
+6 18 26 73539 124 125 203212
+7 21 29 113811 98 99 210185
+8 35 50 267753 84 97 173417
+9 26 79 571504 90 104 175673
+10 38 95 682827 121 163 296181
+11 73 151 1131563 76 100 224317
+12 33 90 693951 49 55 174632
+13 52 65 396536 43 45 87352
+14 56 92 602411 79 87 318378
+15 31 49 280337 88 104 176676
+16 56 145 1314791 130 170 253793
+17 34 111 894437 116 134 267805
+18 25 39 188210 84 103 193433
+19 89 151 927399 77 93 227273
+20 41 104 1427246 131 161 271606
+21 25 46 554337 87 102 182530
+22 14 21 83163 71 77 262688
+23 43 87 446584 75 103 153557
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 852 1644 12031246
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 3499 20120129115805
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 30
+java 292 488687 20120130171917 0
+googlebot 210 883935 20120131233410 0
+baiduspider 200 447920 20120131213730 0
+yandex 192 279174 20120131224453 0
+bot[+:,\.\;\/\\-] 150 196250 20120131003943 0
+bspider 90 168300 20120131175619 0
+mj12bot 73 190020 20120131214356 0
+nutch 69 96616 20120131152616 0
+seznambot 43 46504 20120130200928 0
+voila 41 43806 20120131191648 0
+powermarks 4 18092 20120119103901 0
+exabot 2 3182 20120117070833 0
+no_user_agent 12 89691 20120127044347 0
+ia_archiver 5 8481 20120130163046 0
+spider 24 68678 20120131230737 0
+yacy 1 1870 20120128112517 0
+mail\.ru 1 4523 20120126045634 0
+findlinks 8 19662 20120120085453 0
+slurp 12 47400 20120106114234 0
+[+:,\.\;\/\\-]bot 22 34117 20120130034419 0
+robot 27 48950 20120131142705 0
+python 6 13004 20120122053716 0
+surveybot 3 5610 20120127063114 0
+psbot 2 5448 20120130181508 0
+wordpress 3 1582 20120107114445 0
+yodaobot 2 0 20120113182202 0
+speedy 5 4660 20120115054655 0
+msnbot\-media 3 64763 20120104024057 0
+sogou 19 31735 20120131171628 0
+crawl 24 204017 20120127183324 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+html 685 1775170 0 0
+jpg 271 9171321 0 0
+cgi 2 10 0 0
+htm 165 107146 0 0
+class 2 16117 0 0
+gif 519 961482 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 17
+winlong 70
+winxp 443
+win2000 18
+symbian 5
+linuxfedora 8
+win95 12
+winunknown 2
+win2003 33
+wince 1
+winnt 27
+win98 5
+linux 87
+win16 2
+macosx 388
+winme 3
+Unknown 143
+win2008 397
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 43
+msie6.0 104
+firefox5.0 1
+chrome 113
+up\. 2
+firefox3.6.11 1
+firefox2.0.0.15 8
+sonyericsson 3
+firefox4.0 17
+msie4.01 3
+lynx 2
+msie3.02 1
+firefox3.5.3 8
+msie8.0 277
+firefox6.0.2 10
+netscape0.91 3
+msie7.0 135
+msie2.0 3
+firefox9.0.1 101
+msie5.0 7
+msie9.0 35
+Unknown 98
+firefox3.0.8 1
+firefox3.6.25 46
+opera 39
+samsung 1
+firefox3.6.2 2
+msie5.5 11
+firefox7.0.1 2
+firefox3.0.5 3
+netscape4.79 2
+rssreader 1
+netscape0.6 1
+nokia 6
+firefox1.0.7 1
+mozilla 143
+sie\- 6
+netscape4.0 5
+mot\- 9
+firefox3.6.12 4
+firefox8.0.1 83
+firefox3.0.10 1
+safari 343
+camino 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 33
+GT::WWW/1.030 20120127034300
+Nokia6230/2.0_(02.24)_Profile/MIDP-2.0_Configuration//CLDC-1.1 20120114160444
+NEC-N8000 20120104083949
+QC07_UP.Browser/4.1.26l 20120117035921
+SAMSUNG-SGH-T108_/1.0*MzUwODYxODIzNjczOTY4_UP/4.1.19k_UP.Browser/4.1.19k-XXXX 20120114023135
+swish-e_http://swish-e.org/ 20120119130925
+SonyEricssonT200/R101 20120108164238
+Mozilla/5.0_(compatible;_en-US;_RGAnalytics/1.0;_http://reverseget.com/domain/austinfarm.com) 20120106074519
+Xenu_Link_Sleuth/1.3.8 20120117165336
+Mozilla/0.91_Beta_(Windows) 20120120084831
+AUS_PALM_WAPPER_2.37.7.2 20120125015134
+VERIZON_MOT-A840 20120118234405
+SIE-CF62/21_Profile/MIDP-1.0_Configuration/CLDC-1.0_UP.Browser/6.1.0.7.3_(GUI)_MMP/1.0 20120123150132
+Mozilla/0.6_Beta_(Windows) 20120110033537
+User-Agent:_Drupal_(_http://drupal.org/) 20120115022343
+TSM520/1.1.55.50_Mozilla/4.0_Profile/MIDP-2.0_Configuration/CLDC-1.1 20120120074534
+TSM500 20120119051429
+Visited_by_http://tools.geek-tools.org 20120104125540
+DeckIt-Online/2.0 20120109200722
+Mozilla/4.0 20120127024432
+MOT-2102. 20120107005326
+http://www.sofiasexyshop.it/sexyshop_(sexy_shop_-_sexy_toys,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.sofiasexyshop.it;_marketing@sofiasexyshop.it) 20120115081015
+MOT-V180/0B.D2.24R_MIB/2.2.1_Profile/MIDP-2.0_Configuration/CLDC-1.0 20120116044602
+Mozilla/5.0_(compatible;_wmtips.com/1.0;__http://www.wmtips.com/tools/) 20120105101803
+IE_5.5_Compatible_Browser 20120102215757
+YahooCacheSystem 20120131222913
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20120126152343
+SIE-CF62/95_Profile/MIDP-1.0_Configuration/CLDC-1.0_UP.Browser/6.1.0.7.3_(GUI)_MMP/1.0 20120118054829
+http://www.sexypepe.it/sexyshop_(sexy_shop_-_sexy_toys,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.sexypepe.it;_info@sexypepe.it) 20120115081015
+Mozilla/5.0_(compatible;_Seznam_screenshot-generator_2.0;__http://fulltext.sblog.cz/screenshot/) 20120120193319
+Lynx/Lynx(2.0) 20120131071945
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20120115235227
+http://www.miosexy.it/sexyshop_(sexy_shop_-_miosexy,__sexshop,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.miosexy.it;_info@miosexy.it) 20120113163329
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 16
+GT::WWW/1.030 20120127034300
+NEC-N8000 20120104083949
+User-Agent:_Drupal_(_http://drupal.org/) 20120115022343
+swish-e_http://swish-e.org/ 20120119130925
+TSM500 20120119051429
+Visited_by_http://tools.geek-tools.org 20120104125540
+Xenu_Link_Sleuth/1.3.8 20120117165336
+DeckIt-Online/2.0 20120109200722
+AUS_PALM_WAPPER_2.37.7.2 20120125015134
+http://www.sofiasexyshop.it/sexyshop_(sexy_shop_-_sexy_toys,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.sofiasexyshop.it;_marketing@sofiasexyshop.it) 20120115081015
+IE_5.5_Compatible_Browser 20120102215757
+YahooCacheSystem 20120131222913
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20120126152343
+http://www.sexypepe.it/sexyshop_(sexy_shop_-_sexy_toys,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.sexypepe.it;_info@sexypepe.it) 20120115081015
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20120115235227
+http://www.miosexy.it/sexyshop_(sexy_shop_-_miosexy,__sexshop,_BDSM,_vibratori,_falli,_vagine,_lubrificanti,_dvd_porno,_film_hard,_lingerie_-_Migliaia_di_articoli_nel_nostro_sexy_shop_online.;_http://www.miosexy.it;_info@miosexy.it) 20120113163329
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 223 235
+From1 2 2
+From2 42 52
+From3 204 227
+From4 381 1128
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+google 38 48
+yandex 2 2
+yahoo 2 2
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 59
+http://your-torrent.ru 9 9
+http://euronis-free.com 9 9
+http://parazitpro.ru 9 9
+http://vampired.tv 9 9
+http://kinodivan.net 9 9
+http://www.orangeask.com 7 7
+http://www.agmrc.org/commodities__products/fruits/blueberries.cfm 6 6
+http://www.otvetnemail.ru/forumdisplay.php 6 6
+http://autotema.org.ua 6 6
+http://fungadget.ru 6 6
+http://www.agmrc.org/commodities__products/fruits/blueberries/ 1 1
+http://www.perevezem.kiev.ua 3 3
+http://hotelist.spb.ru 3 3
+http://aboutforex.biz/best-brokers.html 3 3
+http://slovo.ws 3 3
+http://www.justlady.ru 5 5
+http://excel2010.ru 3 3
+http://1admiral.com 3 3
+http://www.search-results.com/fr 0 1
+http://www.wmtips.com/tools/info/ 1 1
+http://bmwx6.com.ua 2 2
+http://kinosok.tv 3 3
+http://www.katalog-tovarov.com/content 2 2
+http://kazka.tv 3 3
+http://www.we-globe.net/Weblab/SiteCommonGraveReport/www.austinfarm.com/ 1 1
+http://footballtennis.ru 3 3
+http://aetosforex.com/dealings.html 1 1
+http://regconn.ru 2 2
+http://ktotut.net 2 2
+http://steps-to-trade.com/best-brokers.html 3 3
+http://www.ubound.info/Top/Regional/North_America/United_States/Massachusetts/Localities/M/Mount_Washington 3 3
+http://www.semrush.com/info/austinfarm.com 2 2
+http://us-america.ru 3 3
+http://femalesport.ru 3 3
+http://fizika.tv 2 2
+http://extrabot.com/help/frybokifijogubo.htm 1 1
+http://totoplus.info 3 3
+http://x-musics.com 3 3
+http://www.bing.com/search 3 3
+http://sexymagazin.ru 6 6
+http://mp3films.ru 3 3
+http://gamsup.ru 3 3
+http://seorko.com 2 2
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 21
+http://svaty.tv 6 6
+http://all4sensor.ru 3 3
+http://www.123people.com/s/robert+w+austin 0 1
+http://www.jarestaurant.com/farmfriends/ 1 1
+http://www.kakprosto.ru 4 4
+http://sz0056.wc.mail.comcast.net/zimbra/mail 1 1
+http://filmio.tv 3 3
+http://mamba.kiev.ua 3 3
+http://kinotor.net 3 3
+http://club-amur.ru 6 6
+http://com.saferpage.com/austinfarm 4 4
+http://uuu.ipus.ru 3 3
+http://our-body.ru 3 3
+http://www.innattheoaks.com 1 1
+http://allminsk2014.com 3 3
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 26
+blueberry+farm+mount+washington+ma 3
+blueberry+hill+washington 2
+rancocas+blueberry 2
+blueberrry+hill+washington+ma 2
+robert+w.+austin 2
+austinfarm.com 2
+blueberry+hill+farm+mt+airy 2
+blueberry+hill+hudson+river 1
+new+years+in+blue+berry+mass 1
+blueberry+hill+farm+ma 1
+blueberry+hill+ma 1
+blueberry+hill+farm 1
+mount+washington+map+mass 1
+blueberry+hill+farms 1
+rob+austin+farm 1
+blueberrry+hill+mt+washington+ma 1
+blueberry+hill+farm+mt+washington 1
+blueberry+rancocas 1
+austin.farm.com 1
+blueberry+history 1
+austin+s+hill+farm 1
+history+mount+washington+massachusetts 1
+blueberry+hill+farm+egremont 1
+blueberry+farm+ma. 1
+mount+washington+ma+3rd+smallest+town 1
+bluberry+hill+mount+washington 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 35
+blueberry 19
+hill 16
+washington 13
+farm 12
+ma 9
+mount 7
+austin 4
+mt 4
+rancocas 3
+blueberrry 3
+hudson 1
+town 1
+berry 1
+3rd 1
+map 1
+river 1
+years 1
+mass 2
+in 1
+new 1
+history 2
+farms 1
+s 1
+massachusetts 1
+smallest 1
+rob 1
+egremont 1
+blue 1
+w. 2
+austinfarm.com 2
+ma. 1
+austin.farm.com 1
+bluberry 1
+airy 2
+robert 2
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+401 46 25664
+403 9 7568
+301 6 2842
+404 986 1628452
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 73
+//phpMyAdmin-2.5.6-rc2/index.php 8 -
+//phpMyAdmin-2.5.5-pl1/index.php 8 -
+//web/phpMyAdmin/index.php 8 -
+/robots.txt 557 http://www.austinfarm.com/robots.txt
+//scripts/setup.php 4 -
+/user 1 AUSTINFARM.COM
+//myadmin/index.php 9 -
+/wordpress/wp-login.php 1 http://d7c.austinfarm.com/wordpress/wp-login.php
+/phpmyadmin/print.css 1 http://d7c.austinfarm.com/phpmyadmin/print.css
+//phpMyAdmin-2.5.1/index.php 9 -
+//forums/includes/xml/bitfield_vbseo.xml 1 -
+//phpMyAdmin/index.php 17 -
+/cgi-bin/awstats.pl 1 -
+//web/index.php 8 -
+/images/all.php 1 -
+//admin/pma/index.php 9 -
+//index.php 8 -
+//phpMyAdmin-2.5.6/index.php 9 -
+//pma/index.php 9 -
+//p/m/a/index.php 1 -
+/pma/print.css 1 -
+//phpadmin/index.php 7 -
+//xampp/phpmyadmin/index.php 9 -
+//phpMyAdmin-2.5.5-rc1/index.php 8 -
+//phpMyAdmin-2.5.5/index.php 8 -
+/images/flash.php 1 -
+/pUp( 2 -
+/administrator/ 1 AUSTINFARM.COM
+//phpMyAdmin-2.5.7/index.php 7 -
+/awstats/awstats.pl 1 -
+/wp-login.php 5 http://d7c.austinfarm.com/wp-login.php
+//forum/includes/xml/bitfield_vbseo.xml 1 -
+//pma/scripts/setup.php 4 -
+/upload.php 1 -
+//phpmyadmin/scripts/setup.php 4 -
+/counter 2 http://austinfarm.com/
+/phpmyadmin/scripts/setup.phpindex.php 1 austinfarm.com/phpmyadmin/scripts/setup.phpindex.php
+//PHPMYADMIN/index.php 1 -
+//phpMyAdmin-2.5.7-pl1/index.php 9 -
+/text/javascript 1 -
+//dbadmin/index.php 9 -
+/images/fj483fhj.php 1 -
+/v-web/counter/counter 36 -
+/data/admin/ver.txt 1 -
+//vbulletin/includes/xml/bitfield_vbseo.xml 1 -
+//php-my-admin/index.php 17 -
+//mysqladmin/index.php 9 -
+/phpmyadmin/scripts/setup.php 2 austinfarm.com/phpmyadmin/scripts/setup.php
+/index.shtml 3 http://www.search-results.com/fr
+/muieblackcat 13 -
+//phpMyAdmin-2.5.4/index.php 8 -
+//phpmyadmin1/index.php 9 -
+//vb/includes/xml/bitfield_vbseo.xml 1 -
+//phpmyadmin/index.php 17 -
+/javascript:popUp('contactus.html') 1 -
+//phpMyAdmin-2.2.3/index.php 9 -
+/mysql/print.css 1 -
+//phpmyadmin2/index.php 9 -
+//phpMyAdmin-2.5.6-rc1/index.php 9 -
+//typo3/phpmyadmin/index.php 9 -
+//includes/xml/bitfield_vbseo.xml 1 -
+//phpMyAdmin-2.5.5-rc2/index.php 8 -
+//phpMyAdmin-2/index.php 9 -
+//phpMyAdmin-2.2.6/index.php 7 -
+//websql/index.php 9 -
+//admin/phpmyadmin/index.php 8 -
+/uploader.php 1 -
+//db/index.php 9 -
+//mysql/scripts/setup.php 4 -
+//phpMyAdmin/scripts/setup.php 4 -
+/index.php 1 AUSTINFARM.COM
+//mysql/index.php 8 -
+//admin/index.php 8 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 228
+67.54.19.66 64 64 40168 20120119130925
+178.137.5.105 30 30 135690 20120129133348
+69.113.120.62 25 41 311625 20120107141725
+92.249.127.111 20 20 90460 20120120074534
+69.84.207.147 17 17 36620 20120129111844
+109.120.157.179 17 17 76891 20120125015134
+24.90.234.56 16 36 334138 20120108193102
+157.55.112.199 14 14 13014 20120128192029
+67.142.167.23 14 32 461554 20120103205550
+213.110.133.221 13 13 58799 20120119051429
+74.125.64.84 1 2 24169 20120125143811
+67.202.2.145 1 1 4523 20120121123449
+107.20.103.153 1 1 4523 20120129155226
+178.32.45.5 3 3 7566 20120125160821
+74.125.64.85 0 2 1721 
+81.134.143.2 5 5 8481 20120114154324
+65.247.253.44 3 14 219851 20120122115332
+66.249.17.224 1 9 39467 20120103020341
+208.80.194.37 3 3 13569 20120125071156
+107.4.18.113 3 12 103560 20120114174922
+58.172.185.131 1 9 39467 20120130020544
+24.83.9.29 1 1 908 20120115000245
+208.80.194.30 5 5 22615 20120129004536
+207.46.204.166 4 4 3748 20120118014842
+124.149.114.250 5 19 142336 20120106235422
+69.171.228.249 1 1 605 20120111024733
+66.189.24.160 3 14 219851 20120103175157
+24.63.47.8 4 20 256757 20120123055836
+208.240.243.170 1 9 39467 20120112174943
+124.115.1.8 1 1 1870 20120105171342
+67.220.208.162 1 1 1870 20120105101803
+124.115.10.68 2 2 3740 20120116131354
+207.46.193.42 2 2 3740 20120124062805
+66.249.17.107 1 9 39467 20120103044909
+95.132.3.155 1 1 1870 20120125062149
+67.250.47.106 0 4 228436 
+208.80.194.32 3 3 13569 20120122043548
+178.137.5.148 6 6 27138 20120101162051
+79.122.192.138 2 2 9046 20120111091729
+90.204.57.9 0 2 114218 
+208.80.194.62 1 1 4523 20120115080719
+174.136.34.51 2 2 3740 20120105101803
+98.246.125.176 9 27 323699 20120101105800
+83.220.128.59 1 1 1180 20120127024432
+98.139.241.241 1 1 4523 20120113230424
+213.141.128.67 1 9 39467 20120128104257
+209.85.224.93 0 1 1467 
+207.46.193.40 1 1 1870 20120129090628
+86.111.221.246 8 8 36184 20120130230619
+207.46.204.214 3 3 2982 20120109041845
+184.82.228.106 1 1 4523 20120113144712
+157.55.112.208 9 9 8946 20120128113209
+193.106.136.51 9 9 40707 20120116183657
+208.80.194.27 2 2 9046 20120113092637
+170.224.52.134 1 9 39467 20120106124741
+211.22.108.109 1 1 1870 20120122064059
+108.202.126.112 6 20 143320 20120127185735
+173.209.100.92 1 1 201 20120115022343
+207.46.204.164 6 6 5964 20120118032313
+8.21.4.254 1 1 4523 20120106075013
+98.139.241.251 1 1 4523 20120112122210
+98.139.241.252 1 1 4523 20120106121019
+66.220.147.248 1 1 600 20120126152343
+208.80.194.34 1 1 4523 20120113215436
+207.46.12.72 6 6 5741 20120130111709
+207.46.12.71 3 3 2982 20120122082133
+207.46.204.169 4 4 3829 20120107160946
+99.50.82.55 2 10 40451 20120123162017
+75.150.37.173 2 2 9046 20120126024917
+84.45.53.2 5 5 4343 20120129120317
+207.46.204.172 1 1 847 20120124222815
+74.125.64.94 0 1 838 
+78.47.164.108 3 3 5610 20120115081015
+96.236.123.178 3 12 103560 20120128102507
+77.75.76.115 1 9 42120 20120120193315
+157.55.112.210 3 3 2759 20120110085516
+188.40.124.205 1 9 37799 20120104125540
+141.149.98.97 4 18 140466 20120101124451
+193.106.136.63 3 3 13569 20120102074139
+66.116.153.79 1 8 38627 20120121221145
+157.55.112.204 6 6 5518 20120122185544
+178.137.5.121 3 3 13569 20120114122732
+209.85.224.80 0 1 883 
+184.173.8.157 1 1 4523 20120103013628
+72.179.22.18 1 9 39467 20120124110805
+69.181.93.38 4 12 44563 20120101142257
+119.193.232.101 0 2 112011 
+207.46.12.68 6 6 5741 20120124170814
+193.106.136.58 3 3 13569 20120120084833
+207.46.204.162 4 4 3748 20120102151656
+123.125.67.217 1 1 1870 20120102190440
+70.105.254.16 10 24 289318 20120127202014
+69.28.58.42 2 2 9046 20120119015511
+157.55.112.201 3 3 2759 20120110063214
+78.46.71.147 1 1 4523 20120106074519
+209.85.224.99 1 1 1870 20120102024318
+178.137.5.7 3 3 13569 20120105053214
+69.58.178.57 11 11 25729 20120115235227
+69.195.57.122 12 36 470254 20120123163858
+209.85.224.85 0 1 1330 
+66.69.207.78 11 29 325307 20120101213933
+24.105.241.214 3 14 219851 20120106121045
+157.55.112.203 9 9 8723 20120113232134
+123.125.67.145 1 1 1870 20120107151411
+178.137.129.27 3 3 13569 20120130170651
+88.208.221.18 1 1 202 20120117165336
+207.46.12.75 1 1 613 20120101012455
+207.46.204.217 3 3 2759 20120123194759
+220.181.51.109 2 2 3740 20120124160042
+207.46.193.50 1 1 1870 20120115152635
+98.139.241.242 1 1 4523 20120112142434
+209.85.224.97 0 2 24719 
+69.171.229.249 1 1 605 20120118031040
+166.249.198.232 12 25 289549 20120106111954
+74.125.64.86 0 1 1330 
+74.125.64.95 1 2 9390 20120103201803
+74.65.190.121 1 9 39467 20120130171858
+207.46.204.213 3 3 2982 20120127102149
+123.125.67.215 1 1 1870 20120107151414
+207.46.12.74 4 4 3748 20120123085236
+207.46.12.66 3 3 2982 20120124183128
+210.242.52.145 1 1 1870 20120131071945
+67.250.41.18 0 2 114218 
+193.106.136.48 5 5 22615 20120105195715
+207.46.204.215 6 6 5964 20120126024915
+209.6.66.157 1 9 39467 20120114170302
+178.137.5.205 12 12 54276 20120112144823
+193.106.136.56 3 3 13569 20120126050606
+199.89.180.254 12 27 294914 20120116165400
+62.219.132.115 1 1 4523 20120102021949
+24.39.199.58 8 22 144209 20120109101041
+184.22.157.86 1 1 901 20120124082543
+68.118.237.183 1 11 153685 20120124154721
+123.125.67.212 1 1 1870 20120102190443
+70.88.208.225 1 9 39467 20120119101105
+70.183.164.183 11 19 114684 20120116113802
+207.255.120.4 0 2 114218 
+94.244.143.49 1 1 4523 20120105173722
+75.151.9.218 0 2 114218 
+46.73.8.247 1 1 4523 20120127093744
+207.46.204.163 3 3 2982 20120108061433
+207.46.193.37 1 1 1870 20120101103620
+66.116.153.122 1 1 1870 20120104000601
+85.186.188.35 1 1 4523 20120107185629
+152.157.207.191 3 14 219851 20120105164732
+69.89.182.59 4 18 145664 20120129164055
+217.157.141.149 1 1 4523 20120102215757
+209.85.224.92 0 1 838 
+209.85.224.83 0 1 840 
+208.80.194.36 2 2 9046 20120131230605
+207.46.204.165 3 3 2982 20120120053846
+52.129.32.50 1 9 39467 20120126063200
+207.46.204.209 3 3 2759 20120103130433
+96.24.229.235 1 9 39467 20120116113539
+24.91.28.27 7 21 145190 20120117233657
+68.186.245.188 0 1 55793 
+24.105.241.236 4 18 140466 20120123115705
+208.80.194.28 6 6 27138 20120130190117
+209.85.224.94 0 1 7520 
+157.55.112.209 3 3 2759 20120124193246
+220.181.51.107 3 3 5610 20120129181020
+74.64.96.116 4 12 44563 20120107231829
+208.80.194.26 4 4 18092 20120112163358
+97.101.162.174 2 10 41337 20120130233119
+220.181.51.110 1 1 1870 20120116190627
+207.182.149.2 1 1 224 20120127034300
+98.139.241.243 3 3 13569 20120131222913
+75.175.135.9 0 1 56218 
+72.14.202.82 0 1 58425 
+69.28.58.43 1 1 4523 20120106112419
+207.46.204.210 3 3 2759 20120101082617
+74.125.156.88 0 1 840 
+67.248.11.36 5 27 173094 20120126193333
+59.61.48.106 1 1 4523 20120102223911
+74.125.156.87 0 1 883 
+125.64.33.80 2 2 3740 20120115192331
+98.139.241.244 1 1 4523 20120128213544
+24.96.184.29 0 2 114218 
+66.191.158.119 0 2 114218 
+2.125.13.102 1 9 39467 20120104145337
+208.70.235.9 6 32 161123 20120114093346
+67.246.127.209 0 1 838 
+124.115.4.215 1 1 1870 20120112050502
+72.14.202.85 0 1 55793 
+50.16.226.221 1 1 4523 20120129075357
+46.4.104.35 4 4 5830 20120125144131
+208.80.194.35 1 1 4523 20120116061156
+208.80.194.29 2 2 9046 20120108235006
+207.46.204.173 6 6 5518 20120119164300
+71.168.114.34 4 18 140466 20120119174653
+77.43.5.82 2 10 41337 20120106075057
+207.46.195.215 4 4 3748 20120129034406
+66.220.146.246 1 1 605 20120125033954
+157.55.17.88 4 4 3748 20120131124110
+50.84.188.82 6 17 223185 20120126131642
+178.137.129.153 8 8 36184 20120119103903
+207.46.12.73 3 3 2982 20120106053929
+71.107.131.199 10 30 329061 20120102190158
+50.23.239.14 7 7 31661 20120122214046
+207.244.166.69 1 9 39467 20120127150811
+79.89.168.32 3 12 47400 20120130163050
+70.166.22.210 3 3 13569 20120104222619
+158.228.72.1 5 21 210603 20120109093643
+193.106.136.34 6 6 27138 20120119193857
+195.188.220.253 3 14 223593 20120124031407
+38.116.192.96 3 12 47400 20120118095516
+184.173.0.167 2 2 2514 20120103013635
+208.80.194.33 6 6 27138 20120130013154
+74.125.64.89 0 1 1481 
+64.79.89.130 2 10 43990 20120129014456
+99.129.241.67 4 18 84306 20120121124729
+72.94.249.37 1 1 4523 20120119182550
+50.104.16.124 3 14 219851 20120101175726
+193.106.136.54 9 9 40707 20120101080148
+74.125.64.90 0 1 1467 
+76.3.33.198 9 26 262592 20120110200117
+24.61.84.216 4 17 80580 20120129115805
+108.14.200.105 4 21 310477 20120122082348
+207.46.12.70 4 4 3748 20120107144650
+193.106.136.57 3 3 13569 20120104141606
+178.137.128.38 5 5 22615 20120107091340
+193.106.136.59 12 12 54276 20120130072234
+88.214.193.166 2 2 9046 20120125051208
+207.46.193.49 1 1 1870 20120121063201
+111.13.8.237 1 1 4523 20120109213709
+74.125.90.87 1 1 984 20120125143811
+207.46.12.69 3 3 2759 20120109055725
+65.19.141.138 1 9 39467 20120131174246
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20120101 56 129 1365230 15
+20120102 26 54 416723 12
+20120103 33 86 828023 13
+20120104 15 33 237043 9
+20120105 21 32 293306 12
+20120106 38 92 778988 14
+20120107 44 70 514925 11
+20120108 30 50 376063 7
+20120109 26 58 503779 9
+20120110 22 39 299771 6
+20120111 21 23 181233 10
+20120112 17 25 92185 10
+20120113 11 11 36513 8
+20120114 25 68 347051 10
+20120115 25 25 49105 10
+20120116 44 78 702002 14
+20120117 49 63 195373 7
+20120118 20 29 90136 9
+20120119 62 84 297979 13
+20120120 18 31 379190 8
+20120121 8 29 133849 5
+20120122 19 47 560554 8
+20120123 45 107 976216 11
+20120124 20 55 358075 12
+20120125 14 18 156903 10
+20120126 22 55 431522 8
+20120127 26 62 494583 10
+20120128 19 36 185941 8
+20120129 46 82 355707 14
+20120130 22 57 339147 13
+20120131 8 16 54131 5
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 5
+5mn-15mn 2
+0s-30s 288
+30s-2mn 13
+2mn-5mn 5
+30mn-1h 3
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 21
+/ 366 1390806 237 210
+/MenuBar.html 126 116504 2 13
+/info.htm 57 35555 21 2
+/InfoFrame.html 51 68532 0 23
+/berrylinks.htm 42 26466 25 5
+/BerryLinksFrame.html 35 54336 0 22
+/history.htm 33 22705 13 2
+/HistoryFrame.html 32 63902 0 8
+/recipes.htm 23 15272 10 2
+/RecipeText.html 21 30071 0 4
+/family/FamilyFrame.htm 1 2068 0 1
+/family/index.htm 1 593 0 0
+/v-web/counter/jcount.cgi 2 10 0 1
+/contactus.html 10 9840 1 2
+/Muffins.html 21 20641 0 9
+/FarmMap.htm 7 4137 1 2
+/Pie.html 5 3832 0 0
+/Sauce.html 5 3954 0 0
+/Cornbread.html 5 4099 0 0
+/formbuilder/web/forms/thanks.htm 1 350 0 1
+/Cake.html 8 8653 1 4
+END_SIDER

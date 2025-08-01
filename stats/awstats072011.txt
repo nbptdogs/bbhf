@@ -1,0 +1,1483 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201107 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2556                
+POS_VISITOR 23796               
+POS_DAY 47853               
+POS_DOMAIN 3457                
+POS_LOGIN 3691                
+POS_ROBOT 3877                
+POS_WORMS 4924                
+POS_EMAILSENDER 5055                
+POS_EMAILRECEIVER 5198                
+POS_SESSION 48762               
+POS_SIDER 48973               
+POS_FILETYPES 5333                
+POS_OS 5496                
+POS_BROWSER 5708                
+POS_SCREENSIZE 6394                
+POS_UNKNOWNREFERER 6468                
+POS_UNKNOWNREFERERBROWSER 7701                
+POS_ORIGIN 8395                
+POS_SEREFERRALS 8543                
+POS_PAGEREFS 8777                
+POS_SEARCHWORDS 10340               
+POS_KEYWORDS 14760               
+POS_MISC 2218                
+POS_ERRORS 15809               
+POS_CLUSTER 3547                
+POS_SIDER_404 15964               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20110801001123 17360 3743854 36229609500
+FirstTime 20110701021527
+LastTime 20110731234044
+LastUpdate 20110801033515 17360 15574 1785 0 0
+TotalVisits 912                 
+TotalUnique 560                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 622                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 224 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 85 158 1105342 89 133 308340
+1 36 54 382119 69 70 157837
+2 40 68 343526 53 57 135361
+3 71 167 701161 117 131 121305
+4 24 53 413800 54 85 474810
+5 34 63 462474 60 67 121381
+6 47 131 801708 71 83 288421
+7 91 286 2191579 223 292 370283
+8 247 817 6024955 79 309 476229
+9 299 1018 8351161 133 436 679844
+10 207 732 6187574 106 273 416602
+11 223 627 5215682 105 270 334386
+12 192 619 4496905 151 347 451102
+13 299 814 5102647 86 180 263740
+14 287 852 6713324 128 309 452155
+15 113 425 3529708 180 318 400366
+16 226 704 5328262 208 427 585249
+17 175 398 2956118 146 251 379312
+18 125 346 2877550 194 261 344050
+19 162 437 3427977 141 248 257063
+20 165 478 3749635 103 202 247667
+21 212 586 4481587 157 315 451191
+22 122 439 2840732 242 364 514620
+23 93 260 1979394 64 117 122543
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 3575 10532 79664920
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 11 14 38196 20110721123654
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 26
+java 2782 3623983 20110731230225 0
+yandex 485 746824 20110731215141 0
+bot[+:,\.\;\/\\-] 229 305396 20110731133456 0
+slurp 180 190892 20110731223455 0
+baiduspider 149 206705 20110731221722 0
+bspider 145 308346 20110731194204 0
+googlebot 81 410127 20110730122950 0
+mj12bot 76 149040 20110731104736 0
+robot 32 43220 20110719101840 0
+voila 30 30752 20110730184335 0
+no_user_agent 7 86767 20110729034837 0
+spider 13 66898 20110731112611 0
+motor 25 321053 20110702044046 0
+[+:,\.\;\/\\-]bot 9 22723 20110729135100 0
+custo 11 35223 20110727223759 0
+jeeves 2 3744 20110710093946 0
+surveybot 3 5614 20110729153700 0
+archive\.org_bot 13 45352 20110719112551 0
+bender 3 3998 20110731110111 0
+larbin 1 4522 20110709131553 0
+cfnetwork 1 1874 20110708132634 0
+speedy 5 6070 20110728012118 0
+sogou 10 19782 20110725163634 0
+msnbot\-media 21 198461 20110725105501 0
+nutch 22 31538 20110730014154 0
+crawl 17 34064 20110725200918 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+html 2698 4285594 0 0
+jpg 2155 66053834 0 0
+cgi 7 29 0 0
+htm 870 572521 0 0
+class 6 48351 0 0
+gif 4796 8704591 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 15
+linuxredhat 2
+winlong 1121
+winxp 2484
+winnt 19
+win2000 10
+win98 29
+linuxubuntu 27
+linuxfedora 10
+linux 292
+winme 5
+macosx 4353
+wince 25
+win2003 28
+Unknown 198
+win2008 1929
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 42
+msie6.0 490
+firefox5.0 934
+firefox4.0.1 157
+firefox3.6 21
+chrome 888
+firefox3.6.11 1
+firefox3.0.1 31
+firefox2.0.0.1 1
+firefox3.6.6 28
+firefox4.0 25
+firefox3.5.3 11
+netscape4.76 1
+msie8.0 1993
+firefox3.6.19 276
+msie7.0 269
+netscape4.5 1
+firefox3.6.9 16
+msie5.0 3
+msie9.0 682
+firefox3.6.10 81
+Unknown 97
+firefox3.0.18 9
+firefox2.0.0.20 41
+opera 9
+firefox3.6.17 58
+firefox3.6.16 9
+firefox3.0.11 3
+firefox2.0.0.6 36
+mozilla 148
+netscape5.0 18
+firefox1.5.0.10 2
+firefox5.0.1 279
+netscape4.0 13
+firefox3.6.18 542
+firefox3.6.12 52
+firefox2.0.0.4 7
+firefox3.5.19 25
+firefox3.6.3 43
+firefox3.0.19 54
+firefox3.6.8 9
+safari 3101
+firefox3.6.13 68
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 16
+Mozilla/4.76 20110722213728
+Mozilla/5.0_(compatible;_ScoutJet;__http://www.scoutjet.com/) 20110723191833
+BlackBerry9550/5.0.0.1015_Profile/MIDP-2.1_Configuration/CLDC-1.1_VendorID/105 20110727165249
+Mozilla/4.5 20110715142449
+Xenu_Link_Sleuth/1.3.8 20110729134950
+firesignbranding/mokum_(A_friendly_experimental_http_fetcher.;_www.firesignbranding.com;_info@firesignbranding.com) 20110714210032
+Mozilla/4.0_(compatible;_http://search.thunderstone.com/texis/websearch/about.html) 20110715231317
+DomainWatcher_Bot 20110704172709
+YahooCacheSystem 20110729222746
+AppEngine-Google;_(_http://code.google.com/appengine;_appid:_getfavicon) 20110726190209
+Mozilla/5.0_(compatible;_DomainRatio_Website_Index/1.2.46;__http://www.domainratio.com) 20110730035634
+Mozilla/4.0_(compatible;) 20110701112737
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20110722014942
+Mozilla/5.0_(000000000;_00000_000_00_0_0000;_00000000)_DDDDDDDDDDDDDD_DDDDDDDDDDDDD 20110726144053
+BlackBerry8330/4.5.0.191_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/105 20110731143910
+Mozilla/4.0_(000_00_0_000000)_DDDDDDDDDDDDD 20110726144042
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 8
+BlackBerry9550/5.0.0.1015_Profile/MIDP-2.1_Configuration/CLDC-1.1_VendorID/105 20110727165249
+Xenu_Link_Sleuth/1.3.8 20110729134950
+firesignbranding/mokum_(A_friendly_experimental_http_fetcher.;_www.firesignbranding.com;_info@firesignbranding.com) 20110714210032
+AppEngine-Google;_(_http://code.google.com/appengine;_appid:_getfavicon) 20110726190209
+DomainWatcher_Bot 20110704172709
+YahooCacheSystem 20110729222746
+BlackBerry8330/4.5.0.191_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/105 20110731143910
+BlackBerry9000/4.6.0.167_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102_ips-agent 20110722014942
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 732 802
+From1 0 0
+From2 342 344
+From3 136 229
+From4 2365 9157
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 8
+stumbleupon 2 2
+google 301 303
+search 5 5
+aol 6 6
+live 2 2
+yandex 2 2
+ask 1 1
+yahoo 23 23
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 30
+http://www.farmfresh.org/food/farm.php 29 29
+http://www.bing.com/search 22 22
+http://www.trafficfaker.com 14 14
+http://www.trueblueberry.com/blueberry/links-blueberry-farms-and-nurseries.asp 13 13
+http://www.farmerdirect2you.com/ne/farms-MA.aspx 11 11
+http://com.safersite.de/austinfarm 6 6
+http://www.agmrc.org/commodities__products/fruits/blueberries.cfm 6 6
+http://translate.googleusercontent.com/translate_c 6 24
+http://com.saferpage.de/austinfarm 4 4
+http://us.mg1.mail.yahoo.com/dc/blank.html 2 2
+http://m.bing.com/Search/search.aspx 1 1
+http://domainratio.com/austinfarm.com 1 1
+http://mail.verizon.com/webmail/driver 1 1
+http://swagbucks.com 2 2
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 63
+http://eonlinecatalog.net/sr4.php 1 9
+http://alli411.blogspot.com/search 0 2
+http://swagbucks.com 1 1
+http://www.gov.ns.ca/agri/marketing/recipes/agri/blueber.shtml 2 2
+http://www.jarestaurant.com/farmfriends/ 1 1
+http://webcache.googleusercontent.com/search 1 1
+http://us.mc826.mail.yahoo.com/mc/welcome 1 1
+http://www.bing.com/images/search 0 2
+http://berkshiregrown.org/map_inline.html 2 2
+http://www.berkshares.org/directory/dir_category1.htm 1 1
+http://www.safetyharness.org 2 2
+http://www.whorush.com/search/ 2 2
+http://www.semrush.com/info/austinfarm.com 2 2
+http://www.pagesinventory.com/domain/www.austinfarm.com.html 1 1
+http://www.sentinelfarm.com/links.html 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 135
+blueberry+hill+farm 41
+blueberry+hill+farm+massachusetts 25
+blueberry+hill+farm+ma 22
+blueberry+hill+farm+mt.+washington+ma 12
+blueberry+hill+ma 9
+austin+blueberry+sevelop 9
+blueberry+hill+farm+mass 8
+blueberry+hill+mt+washington+ma 7
+blueberry+hill+farms 7
+blueberry+hill+farm+mount+washington+ma 6
+where+is+there+blueberry+picking+in+berkshire+county 1
+blueberries+near+albany+ny 1
+raspberry+picking+berkshire+county 1
+austin+farm 3
+blueberry+hill+holliston+ma 1
+blueberry+hill+farm+egremont+ma 1
+mt+washington+farm+blueberry 1
+blueberry+hill+picking 2
+blueberry+hill+farm+mt+washington+ma 2
+blueberry+hill+farm+washington+ma 2
+austinfarms.com 1
+blueberry+hills+farms+massa+chicago 1
+berry+picking+12517 1
+organic+blueberry+picking+in+massachusetts 5
+blueberry+hill+farm+egremont 3
+berry+picking+berkshire+county 1
+blueberry+hill+mt.+washington+ma 1
+mount+washington+ma+blueberry+hill+farm 1
+blueberries+mt+washington+mass 1
+4db0afac 1
+bluebery+hill+ma 1
+austins+blueberry+farm 1
+pick+your+own+blueberries+mt+washington+ma 1
+blueberry+farm+mount+washington+ma 2
+blueberries+granvile+ma 1
+blueberry+hil+mass 1
+blueberries+mt+washington 1
+blueberry+hill+farm+south+egremont+massachusetts 1
+blueberry+rancocas 1
+blueberry+hills+farm+wa 1
+blueberry+hill+mount+washington 2
+blueberry+south+egremont 1
+blueberry+hill+farm+edgemont+massachusetts 1
+austin+hill+blueberries 1
+bluberry+hill+farm 2
+blueberry+farm+mt.+washington+ma 1
+blueberry+picking+egremont+mass 2
+washington+mountain+ma+blueberries 1
+mt+washington+blueberry+farm 1
+austin+farm+blueberries 2
+blueberry+hill+farm+in+mt.+washington+ma 2
+blueberry+hill+farm+mt+washington 6
+http+%2f%2fwww.austinfarm.com%2f 1
+blueberry+hill+farm+egermont 2
+blueberry+hill+farm+2011+ma 1
+blueberry+hill+westboro+ma 1
+blueberry+hill+in+washington+ma 1
+blueberry+picking+on+a+mountain+in+ma 1
+buleberry+hill+farm+mt.+washington 1
+blueberry+hill+mass 2
+organic+blueberry+farms+in+ct. 1
+blueberry+farm+mt.+washington 1
+blueberry+hill+mt.+washington 2
+blueberry+picking-mt.+washington+ma 1
+blueberry+farm+in+austin 2
+blueberry+hill+farm+mt+washington+mass 1
+blueberry+hill+cake 2
+blueberry+picking+in+berkshire+county+ma 1
+blueberry+hilll+washington+ma 1
+bluberry+picking+massachussets+pittsfield 1
+mount+washington+ma+blueberry+festival+2011. 1
+blue+hill+blueberries+in+mt+washington 1
+reviews+for+blueberry+hill+farm+barnstable+ma 2
+blueberry+farms+near+12516 1
+blueberry+hill 1
+blueberry+and+tree+farm+in+massachusetts 1
+blueberry+hill+farm+-+austin+farm+-+washington+ma 1
+blueberry+hill+farm+ny 1
+don+austin+blueberry+farm+wv 1
+mount+washington+massachussets+blueberries 1
+blueberry+hill+washington+ma 4
+blueerry+hill+ma 1
+mt+washington+ma+blueberry+hill 1
+organic+blueberry+picking+massachusetts 1
+blueberry+hill+massachusetts 4
+mt+washington+ma+blueberry+picking 1
+blueberry+hill+farm+becket+ma 1
+blueberries+mount+washington 1
+blueberries+on+mount+washington 2
+blueberry+hill+farm+in+mt+washington+ma 2
+blueberry+farm 1
+blueberry+hill+south+egremont+ma 1
+blueberry+farm+austin 2
+bluberry+picking+in+the+berkshires+ma 1
+blueberry+hill+farm+in+ma 2
+blueberry+hill+farm+ma. 1
+rancoca+blueberries 1
+blueberry+hill+ma. 1
+blueberry+hill+mount+washington+ma 1
+blueberry+picking+near+waltham+ma 1
+mt+wasington+ma+blueberries 1
+berkshire+county+blueberry+pick 1
+blueberry+hill+farms+new+york 1
+austin+farm+-+blueberries+washington+ma 1
+berry+picking+copake+ny 1
+blueberry+farm+ma+austin 1
+blueberry+farm+mt+washington+ma 1
+blueberry+picking+12516 1
+blueberry+farm+ma 1
+austin+bluebarry+farm 1
+running+fox+farm+worthington 1
+blueburry+hill+farms+ma 1
+blueberries+mt+washington+ma 3
+blueberry+hill+farm+my+washington+ma 1
+mount+washington+blueberry+hill 2
+smallest+town+in+massachusetts 1
+blueberry+hill+farm+and+ma 1
+pick+your+own+blueberry+chester+ma 1
+austin+farm+mass 1
+blueberry+hill+farm+sudbury+ma 1
+blueberry+hill+farm+mount+washington+mass 1
+mt+washington+ma+blueberries 1
+blueberrt+hill+farm 1
+austen+farm+ma 2
+blueberry+hll+ma 2
+blueberry+hill+farm+-+ma 1
+blue+berry+farm+austin 1
+austinfarm.com 5
+blueberry+farms+in+austin 1
+austins+blueberry+hill+farm 1
+blueberry+hill+mt+washington 6
+blueberry+hill+apush+massachusetts 2
+blueberry+picking+near+copake+ny 1
+berry+picking+ancramdale 1
+%ef%bb%bf%ef%bb%bfblueberry+hill+ma 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 102
+blueberry 270
+hill 224
+farm 188
+ma 120
+washington 90
+massachusetts 41
+mt 38
+austin 27
+picking 24
+in 23
+tree 1
+blueberrt 1
+my 1
+on 3
+austins 2
+copake 2
+pittsfield 1
+own 2
+south 3
+egermont 2
+austen 2
+reviews 2
+farms 13
+mount 20
+austinfarms.com 1
+berkshire 5
+granvile 1
+raspberry 1
+wv 1
+your 2
+county 5
+and 2
+buleberry 1
+4db0afac 1
+smallest 1
+mt. 20
+is 1
+egremont 9
+- 4
+massa 1
+rancoca 1
+bluebery 1
+ma. 2
+wa 1
+albany 1
+running 1
+berkshires 1
+picking-mt. 1
+where 1
+westboro 1
+%ef%bb%bf%ef%bb%bfblueberry 1
+the 1
+blueburry 1
+a 1
+town 1
+sudbury 1
+berry 5
+http 1
+sevelop 9
+mass 17
+new 1
+organic 7
+edgemont 1
+massachussets 2
+barnstable 2
+blueberries 21
+for 2
+pick 3
+ancramdale 1
+hills 2
+near 4
+chicago 1
+wasington 1
+hil 1
+york 1
+apush 2
+12516 2
+12517 1
+hilll 1
+blue 2
+ct. 1
+austinfarm.com 5
+bluebarry 1
+festival 1
+mountain 2
+cake 2
+blueerry 1
+2011 1
+2011. 1
+waltham 1
+chester 1
+don 1
+bluberry 4
+rancocas 1
+there 1
+%2f%2fwww.austinfarm.com%2f 1
+becket 1
+ny 4
+worthington 1
+hll 2
+fox 1
+holliston 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 6
+401 138 78504
+403 72 54888
+206 22 202563
+500 1 568
+301 69 32323
+404 891 1082043
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 191
+//phpMyAdmin-2.8.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl1/scripts/setup.php 1 -
+/phpmanager/scripts/setup.php 1 -
+//sqlweb/scripts/setup.php 1 -
+/php-myadmin/scripts/setup.php 1 -
+/phpmyadmin2/scripts/setup.php 1 -
+/phpMyAdmin-2.7.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0.2/scripts/setup.php 1 -
+//phpMyAdmin-2/scripts/setup.php 1 -
+/phpMyAdmin-2.5.4/scripts/setup.php 1 -
+/family/images/recipeslink.gif 6 http://austinfarm.com/family/
+//phpMyAdmin-2.6.1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-beta1/scripts/setup.php 1 -
+/phpMyAdmin-2.5.6-rc1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.4-pl3/scripts/setup.php 1 -
+/php-my-admin/scripts/setup.php 2 -
+//phpMyAdmin-2.7.0-pl2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-pl1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-rc2/scripts/setup.php 1 -
+//phpmanager/scripts/setup.php 1 -
+/family/images/maillink.gif 6 http://austinfarm.com/family/
+/phpMyAdmin-2.5.5-rc2/scripts/setup.php 1 -
+//phpMyAdmin-2.7.0-pl1/scripts/setup.php 1 -
+/phpMyAdmin-2.7.0-pl2/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0.4/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-alpha2/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0.1/scripts/setup.php 1 -
+//web/phpMyAdmin/scripts/setup.php 1 -
+/phpadmin/scripts/setup.php 1 -
+//wp-login.php 1 -
+//admn/scripts/setup.php 1 -
+//phpmyadmin1/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0-rc1/scripts/setup.php 1 -
+/family/images/farm.jpg 6 http://austinfarm.com/family/
+//phpMyAdmin-2.8.0/scripts/setup.php 1 -
+//webdb/scripts/setup.php 1 -
+/myadmin/ 1 www.austinfarm.com/myadmin/
+//mysql-admin/scripts/setup.php 1 -
+//phpMyAdmin-2.7.0-rc1/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0.2/scripts/setup.php 1 -
+/mysql-admin/scripts/setup.php 1 -
+/phpMyAdmin/scripts/setup.php 2 -
+/wp-login.php 2 http://www.austinfarm.com/wp-login.php
+//\"history.htm 2 -
+/phpMyAdmin-2.5.6-rc2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.3-rc1/scripts/setup.php 1 -
+//pma/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-rc1/scripts/setup.php 1 -
+//phpmyadmin/scripts/setup.php 2 -
+/phpMyAdmin-2.6.1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.2-rc1/scripts/setup.php 2 -
+/counter 1 -
+//phpMyAdmin-2.8.2/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0.1/scripts/setup.php 1 -
+/mysql/scripts/setup.php 1 -
+//webadmin/scripts/setup.php 1 -
+/v-web/counter/counter 38 -
+/phpMyAdmin-2.6.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.5.1/scripts/setup.php 1 -
+/phpMyAdmin-2.7.0-pl1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-rc1/scripts/setup.php 2 -
+//mysqladmin/scripts/setup.php 2 -
+/phpMyAdmin-2.6.2-beta1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.1-rc1/scripts/setup.php 1 -
+//databaseadmin/scripts/setup.php 1 -
+//pma/setup/index.php 1 -
+/websql/scripts/setup.php 2 -
+//phpMyAdmin-2.6.0/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-rc3/scripts/setup.php 1 -
+/phpMyAdmin-2.6.3-pl1/scripts/setup.php 1 -
+/admin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.3-pl1/scripts/setup.php 1 -
+/crossdomain.xml 2 -
+//pma2005/scripts/setup.php 1 -
+/phpMyAdmin-2.5.6/scripts/setup.php 1 -
+//phpMyAdmin-2.5.6-rc1/scripts/setup.php 1 -
+//dbadmin/scripts/setup.php 1 -
+//\"/family/index.htm 1 -
+/phpMyAdmin-2.6.0-alpha/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-pl2/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0.3/scripts/setup.php 1 -
+/phpMyAdmin-2/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-rc1/scripts/setup.php 1 -
+/phpMyAdmin-2.5.5-pl1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-beta2/scripts/setup.php 1 -
+/web/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4/scripts/setup.php 1 -
+//javascript:popUp( 2 -
+//phpMyAdmin-2.6.2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-alpha/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-pl1/scripts/setup.php 1 -
+/phpMyAdmin-2.5.7/scripts/setup.php 1 -
+/family/images/blueberry.jpg 6 http://austinfarm.com/family/
+//javascript:window.ext 1 -
+/phpMyAdmin-2.6.0-rc1/scripts/setup.php 1 -
+//mysqlmanager/scripts/setup.php 1 -
+/admin/phpmyadmin/scripts/setup.php 1 -
+/robots.txt 605 -
+/phpMyAdmin-2.6.0-rc2/scripts/setup.php 1 -
+/sqlweb/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0.3/scripts/setup.php 1 -
+//scripts/setup.php 1 -
+/admin/pma/scripts/setup.php 1 -
+//phpMyAdmin-2.8.1-rc1/scripts/setup.php 1 -
+//php-myadmin/scripts/setup.php 1 -
+/sqlmanager/scripts/setup.php 1 -
+/family/images/linklink.gif 6 http://austinfarm.com/family/
+//phpMyAdmin-2.6.0-beta2/scripts/setup.php 1 -
+/phpMyAdmin-2.7.0-rc1/scripts/setup.php 1 -
+//phpMyAdmin-2.8.1/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-rc1/scripts/setup.php 1 -
+//php-my-admin/scripts/setup.php 2 -
+/phpMyAdmin-2.6.1-pl2/scripts/setup.php 1 -
+/phpMyAdmin-2.6.4-pl1/scripts/setup.php 1 -
+/(null) 2 -
+/phpMyAdmin-2.8.1-rc1/scripts/setup.php 1 -
+/pma2005/scripts/setup.php 1 -
+/webadmin/scripts/setup.php 1 -
+/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0/scripts/setup.php 1 -
+/phpMyAdmin-2.6.2-pl1/scripts/setup.php 1 -
+/PMA2005/scripts/setup.php 1 -
+/phpmy-admin/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0-rc1/scripts/setup.php 1 -
+/family/images/name.gif 6 http://austinfarm.com/family/
+/family/images/historylink.gif 6 http://austinfarm.com/family/
+//PMA2005/scripts/setup.php 1 -
+//phpMyAdmin-2.2.3/scripts/setup.php 1 -
+//phpMyAdmin-2.5.7-pl1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-alpha2/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0-beta1/scripts/setup.php 1 -
+//admin/scripts/setup.php 1 -
+/phpMyAdmin-2.7.0/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-pl3/scripts/setup.php 1 -
+/myadmin/scripts/setup.php 1 -
+/phpMyAdmin-2.6.2/scripts/setup.php 1 -
+//phpmy-admin/scripts/setup.php 1 -
+//p/m/a/scripts/setup.php 1 -
+/phpMyAdmin-2.8.0-rc2/scripts/setup.php 1 -
+/family/images/infolink.gif 6 http://austinfarm.com/family/
+/phpMyAdmin-2.5.7-pl1/scripts/setup.php 1 -
+//sqlmanager/scripts/setup.php 1 -
+/webdb/scripts/setup.php 1 -
+/text/javascript 1 -
+/mysqladmin/scripts/setup.php 2 -
+/xampp/phpmyadmin/scripts/setup.php 1 -
+//websql/scripts/setup.php 2 -
+//phpMyAdmin-2.8.0.4/scripts/setup.php 1 -
+/w00tw00t.at.blackhats.romanian.anti-sec:) 1 -
+/phpMyAdmin-2.6.3/scripts/setup.php 2 -
+//phpMyAdmin-2.5.5-pl1/scripts/setup.php 1 -
+/dbadmin/scripts/setup.php 1 -
+/phpMyAdmin-2.6.1-pl1/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5/scripts/setup.php 1 -
+//xampp/phpmyadmin/scripts/setup.php 1 -
+/phpmyadmin/scripts/setup.php 2 -
+/phpMyAdmin-2.5.1/scripts/setup.php 1 -
+/typo3/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.5.4/scripts/setup.php 1 -
+//phpmyadmin/setup/index.php 1 -
+//phpMyAdmin-2.6.0-rc3/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-pl3/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-rc1/scripts/setup.php 1 -
+//db/scripts/setup.php 1 -
+/web/phpMyAdmin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl3/scripts/setup.php 1 -
+/phpMyAdmin-2.5.5/scripts/setup.php 1 -
+/phpMyAdmin-2.2.3/scripts/setup.php 1 -
+//phpMyAdmin-2.6.3/scripts/setup.php 2 -
+/p/m/a/scripts/setup.php 1 -
+/phpMyAdmin-2.6.1-rc2/scripts/setup.php 1 -
+/phpMyAdmin-2.6.3-rc1/scripts/setup.php 1 -
+/phpMyAdmin-2.6.4/scripts/setup.php 1 -
+/phpMyAdmin-2.2.6/scripts/setup.php 1 -
+/phpMyAdmin-2.5.5-rc1/scripts/setup.php 1 -
+//admin/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.5.6/scripts/setup.php 1 -
+/pma/scripts/setup.php 1 -
+//typo3/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl4/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-pl3/scripts/setup.php 1 -
+/db/scripts/setup.php 1 -
+/phpMyAdmin-2.6.0-pl2/scripts/setup.php 1 -
+//phpMyAdmin/scripts/setup.php 2 -
+//mysql/scripts/setup.php 1 -
+/phpMyAdmin/ 1 www.austinfarm.com/phpMyAdmin/
+/phpMyAdmin-2.6.4-pl4/scripts/setup.php 1 -
+/mysqlmanager/scripts/setup.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 622
+108.21.201.122 79 79 151129 20110719004755
+208.19.53.20 66 173 387380 20110728141057
+12.157.188.222 49 96 574437 20110710172253
+96.237.167.238 45 111 785540 20110726205548
+72.224.46.210 45 335 1536183 20110731221812
+12.23.30.139 45 144 1013128 20110731205958
+67.252.55.2 43 88 684623 20110711201119
+96.233.178.39 42 104 361214 20110715220558
+64.206.26.210 40 87 668074 20110728102217
+99.50.82.55 39 145 246011 20110715034728
+71.164.77.243 3 10 98667 20110726094433
+18.4.1.144 1 9 39523 20110712073425
+24.94.44.139 3 14 219928 20110727112140
+209.85.224.89 0 1 1474 
+64.12.116.15 0 1 1488 
+96.252.69.247 1 9 39527 20110706154001
+74.125.114.87 1 1 1870 20110726171624
+71.35.99.83 4 18 140613 20110724024433
+69.193.22.20 7 15 111025 20110728165545
+72.224.44.64 1 11 153755 20110714094650
+96.236.121.30 7 25 262877 20110717113749
+72.89.108.154 4 18 140592 20110728213636
+96.237.236.183 4 18 140519 20110701201515
+60.251.220.70 1 1 847 20110702023344
+96.228.117.89 4 18 140573 20110716003308
+96.240.237.63 4 18 140574 20110712085805
+96.240.201.57 4 18 140592 20110729081809
+74.82.64.19 0 4 26915 
+69.204.169.166 7 37 183845 20110712123003
+96.240.214.93 11 33 251659 20110723095144
+207.46.195.207 1 1 1530 20110702045427
+96.236.126.43 4 18 140574 20110714112134
+69.204.168.206 4 18 140574 20110711213948
+69.182.66.166 4 18 140613 20110725162324
+50.132.12.79 0 2 114232 
+58.61.164.139 10 10 18732 20110710033248
+24.105.208.86 31 67 550849 20110725215005
+166.137.139.80 4 18 140592 20110731142411
+76.115.9.21 1 3 26005 20110730103937
+98.139.241.241 5 5 22612 20110728164631
+67.150.87.139 4 18 140519 20110708110900
+74.106.70.95 8 15 108202 20110723113756
+24.149.50.130 4 17 139747 20110731230347
+65.25.72.204 1 9 39523 20110709151824
+24.46.236.233 1 9 39523 20110718000938
+108.4.145.77 7 21 143343 20110709070102
+98.139.241.251 1 1 4523 20110723151624
+64.12.117.67 0 1 847 
+74.201.117.226 2 2 6393 20110726230837
+72.251.57.19 16 36 274025 20110715141710
+157.150.192.237 5 21 158600 20110725135031
+67.142.130.23 1 5 180971 20110720160639
+66.55.138.243 14 14 26216 20110726171828
+207.46.12.71 6 6 5936 20110719071035
+74.32.73.167 4 18 140613 20110723092118
+74.82.64.20 0 2 2364 
+69.204.170.1 14 35 334471 20110729131845
+71.127.14.136 1 1 1870 20110715092829
+207.46.204.172 4 4 3829 20110725092836
+166.137.137.102 1 9 39523 20110723135922
+69.195.57.91 4 18 140574 20110714220542
+170.28.224.58 10 30 329125 20110705142147
+24.63.221.40 5 31 161335 20110726144053
+24.105.240.72 16 56 300144 20110715092738
+64.12.117.77 0 1 55800 
+74.96.224.57 5 19 86268 20110704184714
+74.106.84.184 1 9 39523 20110714133649
+72.43.221.58 4 10 102939 20110729100022
+64.252.117.66 4 20 254805 20110716082204
+108.20.123.109 4 18 84394 20110707011143
+97.83.162.94 0 2 114232 
+173.48.32.68 8 23 145802 20110714221604
+71.125.43.34 0 2 114232 
+66.30.141.166 4 18 4678 20110726165549
+64.12.116.70 5 6 6741 20110728151947
+70.109.255.241 4 18 140574 20110714154254
+98.139.241.242 4 4 18092 20110729113103
+72.195.136.82 7 23 148591 20110701173642
+209.6.250.176 3 12 47449 20110714124049
+24.105.240.249 5 27 180136 20110722140905
+173.248.189.12 1 1 202 20110729134950
+96.228.124.159 3 10 45757 20110715140347
+207.46.204.213 3 3 2769 20110709152513
+74.209.23.228 4 18 140574 20110712111303
+74.70.128.48 4 18 140574 20110712162511
+69.204.168.35 4 18 140573 20110717205203
+66.31.187.241 5 19 142393 20110706172152
+71.233.88.215 3 12 47449 20110713105714
+69.204.173.192 4 10 102939 20110731141010
+64.12.116.137 2 2 3726 20110728151947
+209.156.235.34 4 18 140573 20110720140304
+184.15.219.79 2 10 41401 20110707075540
+141.154.151.153 4 18 140613 20110723091251
+75.144.155.253 4 18 140592 20110731131742
+24.213.246.18 0 2 114232 
+70.109.224.80 1 9 39523 20110718222601
+71.123.67.176 20 36 302392 20110731140143
+69.124.21.204 22 41 338105 20110708194730
+108.117.21.135 4 21 140613 20110728113435
+96.233.185.126 4 18 140592 20110729131242
+69.204.170.93 31 129 850854 20110727192328
+24.105.242.162 5 19 142443 20110716214720
+211.99.227.130 1 1 1870 20110728042058
+97.74.215.143 7 7 10046 20110703020122
+198.166.214.5 3 9 44881 20110728083744
+75.67.171.46 4 18 140519 20110701082957
+65.110.128.155 9 22 85280 20110710185345
+72.0.148.99 4 18 140613 20110722153350
+74.88.224.127 14 29 152373 20110730210651
+157.55.112.209 4 4 3421 20110731131402
+98.139.241.249 3 3 13565 20110721200628
+64.12.116.13 3 5 73824 20110728151940
+74.125.114.86 0 2 9001 
+71.233.97.84 8 36 145249 20110730090606
+24.105.255.249 24 108 843538 20110730143345
+96.233.177.239 19 40 339564 20110721184538
+66.189.54.190 8 36 281187 20110722213200
+24.218.67.119 4 18 140574 20110714172604
+157.55.18.48 1 1 1874 20110707193943
+72.79.215.88 3 11 43263 20110717150754
+208.54.32.181 4 18 140613 20110723131338
+98.139.241.250 1 1 4520 20110703132031
+72.63.220.64 4 10 102920 20110715141923
+109.206.182.51 1 1 4523 20110716065707
+71.237.199.81 1 4 27493 20110731005726
+38.100.21.13 16 16 32175 20110711083237
+75.35.98.170 4 18 4638 20110715150913
+74.209.22.180 4 18 140613 20110726110303
+96.224.144.177 13 33 331949 20110714080325
+108.8.211.194 1 1 1874 20110702102031
+68.188.255.250 1 3 6634 20110718054858
+24.218.241.63 10 30 329180 20110709235104
+208.80.194.33 1 1 4523 20110725011205
+68.237.137.244 3 12 2768 20110716081338
+81.30.76.232 2 2 9046 20110730035634
+96.228.123.145 14 32 327457 20110703200514
+198.228.195.41 1 3 64641 20110731105443
+109.80.219.176 2 2 3740 20110714210032
+124.115.5.11 9 9 40698 20110715022214
+24.25.139.139 11 29 325747 20110711142216
+88.214.193.166 4 4 18086 20110725200656
+129.176.151.24 1 9 39523 20110713153503
+71.164.204.106 4 18 140519 20110704140951
+71.123.107.144 4 18 140613 20110728105611
+207.46.12.114 1 1 1530 20110702002421
+72.93.170.18 4 18 140592 20110729152954
+62.206.39.165 4 12 251350 20110730172840
+208.80.194.37 3 3 13568 20110731172612
+193.203.216.57 1 1 1874 20110703103005
+108.8.211.46 12 31 327305 20110717145419
+67.142.130.24 1 5 180971 20110701153454
+24.60.227.101 7 25 321164 20110721202507
+69.204.173.57 3 12 103672 20110723071000
+68.191.53.29 8 23 145802 20110713110621
+208.80.194.30 5 5 22612 20110730080552
+12.65.96.159 1 3 62824 20110713145117
+69.58.178.58 11 11 25822 20110722014953
+96.245.177.74 4 18 140613 20110728121823
+122.224.55.141 3 3 13566 20110709203848
+69.204.131.31 4 18 140592 20110729213600
+74.106.84.110 4 20 256852 20110717092336
+146.189.104.190 4 18 140613 20110727151816
+128.113.106.61 4 18 140574 20110713094235
+67.142.167.27 17 55 505278 20110721131522
+96.236.115.18 4 18 140574 20110711083816
+69.195.50.33 4 10 102939 20110730092654
+108.41.166.2 7 21 143421 20110727210313
+24.2.241.105 13 30 154381 20110725124403
+12.23.30.141 8 25 262111 20110729093716
+66.249.85.2 3 14 219928 20110722124311
+174.252.57.239 4 18 140613 20110725132141
+50.53.55.168 1 2 25115 20110728164930
+173.164.128.246 1 1 4523 20110731173019
+74.82.68.20 2 8 64821 20110727165104
+207.46.12.211 1 1 883 20110722003927
+220.181.19.81 2 2 9043 20110716094449
+24.90.236.226 12 54 421760 20110728102503
+64.12.116.20 0 1 56225 
+66.30.252.12 21 59 340444 20110731193350
+68.118.245.188 1 9 39523 20110719074802
+98.139.241.245 1 1 4523 20110725123650
+207.46.204.214 4 4 3634 20110729002306
+67.142.130.48 1 5 180971 20110710195030
+99.168.80.171 4 18 140574 20110710122052
+208.80.194.27 2 2 9045 20110723165057
+24.147.184.233 0 2 114232 
+98.229.56.69 5 19 142444 20110709230618
+8.21.4.254 1 1 4522 20110713153503
+69.204.169.32 10 28 323875 20110718212801
+46.163.73.178 5 5 8465 20110704172709
+96.32.19.114 17 48 462960 20110725221930
+157.55.112.220 1 1 945 20110714140405
+96.55.219.75 4 18 84394 20110702213753
+72.70.254.238 17 58 400996 20110728160152
+67.142.177.20 21 72 975518 20110731214030
+69.204.168.71 4 18 140613 20110722145152
+74.82.68.18 7 29 94428 20110727165249
+207.46.12.154 1 1 970 20110718104518
+24.128.247.0 13 33 331835 20110708175253
+12.65.138.171 1 3 62824 20110711144935
+76.118.218.109 7 23 148646 20110710073234
+69.183.158.191 8 23 145855 20110722084720
+64.27.0.27 1 1 4523 20110729080935
+64.12.116.200 0 1 2598 
+64.12.116.196 0 1 7527 
+65.96.193.135 1 9 39523 20110710080546
+67.248.11.101 1 9 39523 20110718170950
+68.237.142.70 3 12 103632 20110716115035
+65.200.161.68 1 1 1870 20110723104455
+69.204.173.177 4 12 127095 20110722141214
+65.52.104.117 3 3 2968 20110718194405
+209.105.142.198 4 18 140573 20110716091650
+173.45.109.18 1 1 4522 20110711023813
+209.85.224.87 1 1 1870 20110716102312
+108.73.18.27 0 2 114232 
+151.203.191.102 1 9 39523 20110721150052
+74.209.25.188 0 2 114232 
+174.129.117.237 8 8 1792 20110726064011
+157.55.112.204 3 3 2982 20110729010105
+166.137.138.19 4 18 140574 20110709060650
+72.224.44.192 4 18 140573 20110715115001
+72.70.235.172 4 18 140592 20110729162515
+173.56.82.251 1 3 62824 20110712041127
+70.17.152.75 4 12 127001 20110702190525
+74.70.209.38 7 25 321143 20110729181751
+151.204.157.85 2 6 125671 20110724102309
+209.105.142.132 4 18 140592 20110730113113
+74.76.234.92 4 18 140613 20110723081546
+198.228.193.223 4 18 140592 20110728152055
+71.127.13.46 4 18 140573 20110716203301
+157.55.112.203 8 8 7197 20110717001533
+93.103.151.120 0 18 313152 
+96.233.194.16 4 18 140592 20110729115137
+67.184.58.133 7 25 321053 20110704180932
+178.77.123.35 2 2 3740 20110727035457
+157.55.112.202 4 4 3748 20110727210456
+69.60.183.47 11 46 292239 20110716154119
+74.209.21.13 24 63 658381 20110719093747
+74.70.91.32 1 9 39523 20110720065115
+74.125.94.91 0 2 8417 
+199.80.52.5 3 3 6672 20110722085027
+205.145.19.20 1 9 39523 20110711143124
+67.248.32.218 0 2 114232 
+199.129.152.66 4 18 140613 20110728125159
+71.164.67.77 7 19 223146 20110725142234
+207.46.204.215 5 5 4595 20110726121055
+220.231.27.130 4 4 7480 20110731181520
+146.115.65.218 1 9 39523 20110730080001
+68.194.111.0 4 18 140573 20110719160414
+166.205.138.165 0 2 114232 
+165.212.187.129 4 18 140613 20110728103220
+71.233.31.108 1 9 39523 20110709115112
+108.20.22.2 2 18 79050 20110712163125
+207.46.12.17 1 1 1312 20110702045834
+72.79.215.209 4 10 102920 20110715094925
+72.83.146.93 0 2 114232 
+96.240.210.34 4 18 140613 20110727133619
+74.208.8.48 1 1 1874 20110701133657
+99.73.16.111 1 9 39523 20110724222719
+199.90.240.187 1 9 39523 20110726111407
+173.64.201.132 1 9 39523 20110708234157
+50.74.40.234 5 20 317072 20110713122746
+24.105.240.128 4 18 140592 20110729220923
+74.125.63.33 18 64 605022 20110718094129
+75.100.137.17 3 14 223670 20110729085230
+208.80.194.28 5 5 22615 20110728164607
+72.70.227.11 4 21 150951 20110724083405
+58.61.164.40 10 10 18732 20110710025401
+151.203.147.49 4 18 140592 20110731084201
+24.21.7.160 1 9 39523 20110719173827
+76.202.163.170 12 54 421778 20110728203613
+69.204.170.4 1 9 39523 20110729081039
+166.216.130.26 0 2 114232 
+74.125.112.84 0 1 1488 
+24.47.254.217 0 2 114232 
+74.106.72.13 4 18 140613 20110726082321
+209.85.224.88 0 2 1692 
+98.139.241.243 1 1 4523 20110716170704
+204.210.136.133 9 25 209854 20110710144446
+72.177.32.194 4 18 140519 20110702094717
+71.35.110.172 4 18 140592 20110731022128
+63.240.123.12 10 26 151559 20110707142743
+74.106.80.147 4 18 140592 20110731192403
+207.46.204.168 6 6 5950 20110729235659
+166.137.136.37 4 18 140573 20110719184306
+64.12.116.141 2 2 1185 20110728151359
+174.252.35.92 4 18 140613 20110721231023
+207.46.204.173 3 3 2968 20110714134730
+68.191.54.29 4 18 140592 20110729235028
+69.195.58.190 18 33 157079 20110731133917
+71.21.72.35 7 21 143379 20110730093348
+208.100.40.40 1 5 179080 20110713095859
+67.87.137.210 4 18 140573 20110715094725
+67.150.85.176 4 18 4639 20110712092935
+174.252.53.112 8 28 385784 20110730232939
+64.12.116.66 1 3 2756 20110728151946
+69.204.172.164 3 12 103651 20110730132211
+72.79.217.161 5 21 205233 20110731084639
+77.73.1.145 2 2 9046 20110725035950
+99.56.230.162 2 2 3740 20110723105354
+207.45.43.68 12 30 347284 20110701112738
+99.196.32.59 1 5 13099 20110708124045
+99.197.64.56 0 1 1337 
+69.195.48.14 10 26 151507 20110722212412
+71.235.45.53 17 35 334123 20110715201020
+24.105.240.32 4 18 140573 20110715080828
+74.82.68.19 4 9 69994 20110727165222
+99.111.195.38 8 24 208020 20110731090632
+209.255.226.50 4 18 140613 20110727122430
+207.46.12.69 6 6 5595 20110731033110
+96.228.117.187 0 1 58432 
+66.232.97.32 25 25 26456 20110701134718
+76.119.192.15 8 22 145249 20110730080623
+150.244.58.178 1 1 4523 20110722213728
+64.12.116.6 0 1 890 
+166.137.138.2 0 1 58432 
+64.12.117.8 2 2 1536 20110715202207
+207.46.204.166 4 4 3734 20110713051108
+74.82.68.16 2 8 19352 20110727165033
+184.199.229.79 4 10 102866 20110702102229
+74.209.26.66 7 21 143341 20110720092258
+151.203.150.114 7 20 83326 20110723185705
+71.251.40.162 4 18 140613 20110724090548
+124.115.1.8 10 10 18732 20110710022242
+74.76.65.243 1 9 39527 20110708102509
+74.125.158.80 0 1 845 
+24.103.179.122 17 36 332548 20110728091744
+67.142.173.20 4 18 145855 20110728060914
+98.216.60.148 3 14 219911 20110718142637
+64.251.250.183 4 18 84394 20110707132644
+75.213.254.165 4 18 140573 20110718193829
+69.204.169.163 8 26 321327 20110715195747
+74.125.16.3 6 6 7165 20110723101704
+108.16.213.247 4 12 40570 20110717083029
+67.158.165.82 10 24 47947 20110724165942
+69.204.157.213 8 36 281187 20110728102027
+46.4.120.7 2 2 9044 20110711101751
+67.142.167.22 4 22 269166 20110724045845
+66.30.140.139 4 19 196392 20110731150607
+71.164.127.60 0 2 114232 
+98.85.193.233 0 2 114232 
+74.90.190.125 0 2 114232 
+71.164.78.52 4 18 140613 20110727223347
+66.116.153.124 1 9 39527 20110703103518
+172.163.44.202 11 33 500714 20110723112103
+69.98.86.85 31 52 350736 20110704133148
+139.92.43.177 1 1 1361 20110728061638
+71.89.8.209 0 2 114232 
+180.6.188.58 0 2 114232 
+69.204.173.90 4 18 140573 20110719210542
+207.46.12.106 2 2 2814 20110708022956
+74.125.114.85 0 1 23245 
+71.184.38.58 5 19 142393 20110703102520
+69.140.13.80 4 18 140574 20110711095743
+67.158.165.115 4 18 140613 20110728100942
+151.203.182.62 17 38 337258 20110729141615
+24.161.57.113 19 54 476036 20110725220913
+173.2.29.69 5 19 140833 20110724095658
+69.195.54.123 4 18 140574 20110713220133
+74.106.74.22 3 12 103632 20110718112131
+160.97.25.105 18 45 433885 20110722055310
+184.75.36.58 5 18 134935 20110728153039
+71.232.157.228 5 26 120203 20110708102644
+67.142.130.26 1 5 180971 20110715072049
+74.106.86.21 4 18 140613 20110728104032
+24.60.211.180 1 9 39523 20110724092130
+69.118.210.99 3 12 103574 20110702132622
+74.209.27.142 22 55 263444 20110728092022
+62.149.1.75 1 1 1870 20110721141728
+24.148.127.109 4 18 140574 20110712092130
+121.88.225.21 4 18 140519 20110704093219
+67.142.130.15 1 5 180971 20110705071449
+96.240.195.132 10 28 323972 20110725103555
+81.177.167.96 1 1 202 20110717121351
+74.106.122.137 0 2 114232 
+71.232.43.233 4 18 84404 20110725163151
+108.1.96.95 2 6 125530 20110702161553
+72.79.211.81 3 12 42185 20110725213023
+96.224.38.40 4 20 256852 20110710130734
+209.85.224.85 0 1 23245 
+72.225.175.82 6 19 82176 20110721102220
+98.246.43.175 4 18 140613 20110726101859
+157.55.112.206 3 3 2982 20110726133301
+69.204.162.172 8 36 281226 20110728122710
+207.46.12.75 8 8 7329 20110726145502
+68.101.107.193 12 31 327164 20110702184036
+207.46.204.217 7 7 6516 20110730060732
+69.0.75.132 10 30 329179 20110718153924
+157.55.18.50 1 1 1870 20110724214909
+74.76.251.4 16 35 165996 20110724134518
+24.105.204.218 4 18 140592 20110731073757
+69.195.51.102 5 19 142483 20110721191759
+207.46.12.76 3 3 2808 20110725160104
+24.218.122.155 1 9 39527 20110706225232
+74.76.250.12 8 36 281132 20110722104658
+64.12.116.68 0 2 1512 
+199.191.109.229 0 1 55800 
+91.189.113.39 1 1 1870 20110722092655
+117.135.129.73 1 1 1870 20110718205836
+71.192.39.57 1 9 39523 20110731155822
+96.240.237.123 4 18 140592 20110730075204
+74.106.77.197 11 27 153283 20110717215649
+74.82.68.17 0 3 58432 
+24.91.115.125 4 20 256856 20110701163100
+184.153.212.152 12 19 124106 20110722084819
+64.12.116.17 0 1 1337 
+64.121.56.246 2 2 404 20110722130744
+209.150.48.30 4 18 140574 20110710101053
+173.57.168.152 1 9 39527 20110707165048
+24.39.163.34 4 18 140613 20110722154143
+198.228.192.99 4 18 140573 20110717132935
+69.204.168.158 3 12 2768 20110716082424
+67.248.35.77 17 34 162359 20110725194926
+96.233.188.108 4 18 140613 20110721224037
+207.46.12.123 1 1 1336 20110718101311
+114.36.157.229 0 2 114232 
+208.80.194.36 1 1 4523 20110717121558
+207.46.12.202 1 1 1312 20110705021827
+24.189.90.148 9 37 283036 20110729220609
+24.34.78.220 1 9 39523 20110728213859
+70.17.146.110 5 14 46347 20110731080002
+208.91.113.20 2 2 3740 20110718173607
+174.252.35.226 4 18 140573 20110717122956
+207.46.204.219 3 3 2982 20110721141205
+69.204.172.241 11 28 153920 20110728152726
+69.195.52.54 4 4 3735 20110731132354
+166.137.139.226 4 18 140592 20110731103222
+95.211.111.81 5 5 8468 20110718212830
+82.42.75.227 5 18 81550 20110706162136
+67.248.59.155 3 12 47463 20110725043755
+66.65.67.250 9 39 149963 20110727165654
+146.115.80.184 1 9 39523 20110727142457
+64.12.116.132 0 1 2909 
+166.248.70.111 10 30 329250 20110727212707
+114.80.93.71 21 21 39334 20110711040241
+193.28.178.13 1 1 4523 20110715142449
+38.99.96.213 5 5 5569 20110723191833
+125.64.33.80 2 2 3748 20110708021808
+68.184.42.162 4 18 140519 20110701142846
+124.115.1.7 10 10 18732 20110710041313
+67.198.110.196 1 9 39527 20110704134232
+75.9.133.230 4 10 102921 20110710090912
+71.233.57.124 1 9 39523 20110720095706
+67.142.167.21 15 34 265590 20110713140943
+209.131.38.71 1 1 4523 20110726233738
+69.204.170.5 1 1 1530 20110715202208
+64.12.116.207 0 2 6110 
+157.55.112.205 3 3 2787 20110730010907
+67.142.130.38 1 5 180971 20110725191532
+24.34.94.116 4 18 84394 20110702120909
+96.249.17.101 4 18 140592 20110730184925
+209.85.224.86 0 1 1488 
+94.32.111.23 10 10 20759 20110708205644
+74.104.107.251 4 18 140573 20110716220431
+201.196.249.46 11 33 195383 20110712163935
+69.204.173.72 0 2 114232 
+68.237.141.146 0 2 114232 
+67.142.130.27 1 5 180971 20110724154137
+209.190.162.179 1 8 40224 20110701104055
+67.142.130.42 1 5 180971 20110704154019
+173.78.165.102 1 9 39523 20110718094341
+74.125.66.82 0 1 1337 
+71.123.99.54 2 10 41393 20110730134247
+99.141.96.82 1 5 179080 20110726113533
+64.12.117.6 2 3 25921 20110728151359
+71.235.58.241 5 19 142444 20110713095920
+96.240.211.152 4 18 140573 20110719222709
+68.237.137.111 4 18 140613 20110724061306
+67.243.3.64 4 19 196374 20110709090232
+24.89.196.200 3 12 47449 20110706062525
+68.199.187.163 4 18 140613 20110724092623
+71.237.192.169 1 9 39523 20110713231130
+64.12.116.75 1 1 1530 20110715202208
+75.213.94.226 4 18 42310 20110728150125
+176.14.200.81 1 1 4523 20110727162636
+64.12.117.73 0 1 1494 
+68.237.143.10 7 21 142280 20110722223728
+208.75.43.17 1 9 39523 20110729132701
+124.115.10.68 1 1 1870 20110719062503
+74.101.82.108 9 39 209852 20110719221008
+69.37.94.12 1 9 39523 20110715072756
+77.78.109.73 1 1 4520 20110704115124
+71.190.168.70 12 19 111916 20110730123929
+67.142.130.28 1 5 180971 20110717133304
+69.204.173.117 3 12 103651 20110731161114
+64.252.6.168 11 33 148663 20110724174148
+68.237.141.175 10 17 110082 20110730114215
+209.85.224.93 1 1 1870 20110726190209
+64.12.117.65 0 2 63757 
+157.55.112.208 1 1 613 20110721194804
+86.134.18.153 1 5 179080 20110701092552
+99.124.249.245 2 10 41393 20110730082154
+207.46.204.164 3 3 2769 20110710144904
+67.237.129.210 4 18 140519 20110706173520
+166.205.139.231 2 11 64638 20110730151332
+38.99.97.137 23 23 23946 20110720193907
+208.80.194.34 3 3 13560 20110704171447
+207.46.12.72 3 3 2768 20110717174821
+219.142.53.4 1 1 1870 20110715204428
+74.209.23.227 4 18 145855 20110723085738
+95.25.219.11 1 1 4523 20110723103144
+75.60.2.120 3 11 217329 20110707181150
+169.253.4.21 1 9 39523 20110722120936
+69.124.191.28 2 2 3740 20110720224729
+140.247.188.122 17 36 399082 20110720094613
+141.154.187.19 13 32 328220 20110721163958
+24.151.109.71 39 110 842332 20110727114330
+50.17.65.185 1 9 39523 20110728000003
+157.55.112.210 3 3 2808 20110727211753
+24.148.115.50 3 3 5610 20110728111114
+69.120.77.206 7 21 143421 20110722093130
+64.122.190.218 17 38 337474 20110726174932
+74.76.73.80 4 18 140574 20110712164420
+72.70.251.142 6 23 226899 20110730112100
+108.8.215.189 7 20 285207 20110724201545
+119.147.6.60 10 10 18732 20110710011714
+74.70.242.228 8 15 108148 20110716084416
+98.217.149.180 1 9 39523 20110723221049
+96.240.229.193 8 36 281147 20110719124057
+69.195.54.209 1 9 39523 20110709070146
+75.104.128.55 1 4 36600 20110708124046
+71.164.66.77 7 19 225170 20110728181434
+207.46.12.68 10 10 9591 20110722114029
+74.209.19.194 4 20 257477 20110724090922
+98.139.241.247 3 3 9245 20110729222746
+64.12.117.74 0 1 845 
+69.28.58.42 2 2 9043 20110719033056
+157.55.112.201 3 3 2982 20110731023338
+8.28.16.254 5 5 16997 20110730142750
+198.228.193.187 1 3 64641 20110731114929
+69.204.174.196 4 18 140613 20110727084948
+151.203.179.69 7 23 148591 20110701120655
+68.116.191.228 4 18 140573 20110719114714
+68.237.136.63 1 7 293312 20110712195652
+72.224.40.183 11 32 440638 20110723140740
+96.228.124.102 8 23 145834 20110730103038
+184.236.62.97 4 18 140573 20110719081119
+67.248.35.121 7 21 144956 20110729195856
+157.55.112.199 6 6 5041 20110721162106
+124.154.219.63 1 9 39523 20110724075834
+96.228.116.65 1 8 41946 20110726094433
+74.125.158.84 0 1 890 
+188.165.240.42 1 1 1870 20110726165323
+75.197.44.33 15 43 288628 20110731093023
+99.111.194.117 35 96 844284 20110727220834
+64.12.117.72 0 2 1732 
+75.9.132.165 17 38 337258 20110731091757
+207.46.204.170 5 5 4268 20110723120910
+114.80.93.73 9 9 40698 20110715014955
+64.223.199.10 1 1 4523 20110730142751
+69.36.233.15 2 10 41393 20110726203504
+75.104.128.37 2 6 86521 20110708124046
+99.1.188.88 7 9 8551 20110708171930
+98.139.241.240 1 1 4520 20110702122335
+58.61.164.39 9 9 40699 20110715044057
+109.230.221.170 2 2 1804 20110703145347
+198.228.196.227 4 18 140613 20110723205715
+74.76.251.171 3 11 40861 20110702162815
+68.198.147.75 17 38 337258 20110730145657
+108.8.192.75 0 2 114232 
+76.24.139.211 1 9 39523 20110727145636
+96.248.63.114 11 48 384804 20110726083935
+173.2.111.163 4 18 140574 20110713130311
+68.197.227.110 4 17 133046 20110717102424
+69.183.241.148 19 35 154851 20110726110855
+74.106.95.202 4 18 84390 20110710101855
+67.244.67.251 8 24 207982 20110717222059
+75.105.0.38 0 2 2962 
+198.228.196.18 4 18 140573 20110716123851
+67.142.167.23 15 50 521739 20110720102829
+157.55.112.207 11 11 10112 20110727214255
+24.62.194.5 26 44 339592 20110711212453
+74.70.217.85 16 27 293411 20110731103837
+150.70.75.37 2 2 4 20110722094415
+166.137.139.203 5 12 128054 20110730155224
+64.252.181.101 16 46 335869 20110730213330
+38.105.174.65 4 18 140573 20110719145350
+67.248.44.136 11 27 153283 20110716130121
+208.80.194.26 9 9 40701 20110730015740
+108.72.201.127 5 18 81550 20110704121404
+71.31.241.45 0 2 114232 
+206.183.1.74 18 18 18393 20110715231317
+71.164.68.144 6 15 106438 20110730112226
+74.125.94.86 0 1 1337 
+72.70.238.174 5 19 142393 20110707170000
+195.23.5.122 0 2 114232 
+69.204.134.32 12 54 421776 20110731105554
+74.125.66.80 0 1 847 
+46.4.104.35 10 10 18712 20110729041158
+208.80.194.35 2 2 9046 20110727213305
+208.80.194.29 7 7 31652 20110731234044
+98.229.58.25 13 31 327741 20110721000115
+74.82.64.17 1 3 12897 20110731143910
+67.142.167.26 15 51 527731 20110720164929
+207.46.12.73 1 1 847 20110707002805
+166.137.139.224 7 23 148591 20110705185450
+207.46.204.212 4 4 3381 20110718003338
+58.61.164.140 10 10 18732 20110710004716
+50.75.0.218 15 55 136831 20110721152210
+74.70.208.139 2 10 41393 20110730095223
+124.115.1.66 1 1 1874 20110703034932
+98.229.161.159 1 9 39523 20110730203539
+98.232.242.161 4 18 140613 20110724124145
+12.23.30.144 1 1 1870 20110729082028
+173.166.180.186 11 29 324747 20110703165906
+208.81.90.211 4 18 140613 20110722122822
+208.105.158.66 4 18 140573 20110715160712
+98.14.255.233 8 36 281147 20110718234508
+74.70.210.1 15 34 330097 20110724114004
+74.209.18.234 5 19 142443 20110715092113
+75.74.163.137 0 2 114232 
+74.209.20.66 10 24 289444 20110730223039
+24.105.242.201 4 18 140574 20110710231906
+74.73.131.82 14 35 334492 20110722083724
+96.228.124.76 4 19 196413 20110728091441
+174.252.127.90 5 13 47448 20110725170959
+24.213.241.66 1 1 1870 20110729092946
+64.12.117.15 1 3 117494 20110715201019
+69.204.168.168 10 42 169312 20110731072737
+66.69.211.155 5 21 258739 20110730194317
+64.12.116.12 1 1 1312 20110715201020
+166.137.137.42 4 18 140613 20110722121259
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20110701 86 223 2110580 27
+20110702 75 196 1405942 33
+20110703 53 111 873954 20
+20110704 84 206 1643889 24
+20110705 73 171 1442813 17
+20110706 48 160 857247 25
+20110707 51 161 1316326 24
+20110708 138 314 1964289 27
+20110709 68 213 1527600 30
+20110710 143 376 2874778 29
+20110711 116 242 2028203 21
+20110712 77 258 2276159 29
+20110713 117 350 2996775 25
+20110714 80 297 2482858 25
+20110715 171 485 2873893 44
+20110716 86 307 2102925 22
+20110717 96 308 2519130 23
+20110718 136 338 2512916 28
+20110719 99 291 1861194 23
+20110720 67 188 1726566 13
+20110721 172 474 3078206 26
+20110722 151 458 3544031 31
+20110723 127 393 3373273 31
+20110724 142 471 3562714 33
+20110725 140 407 3047620 30
+20110726 111 338 2321706 37
+20110727 156 491 3436448 39
+20110728 176 631 4914313 52
+20110729 122 397 3402518 32
+20110730 197 618 4646087 47
+20110731 217 659 4939967 45
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 3
+5mn-15mn 33
+15mn-30mn 11
+2mn-5mn 37
+30s-2mn 99
+0s-30s 723
+30mn-1h 6
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 25
+/ 867 1995258 743 403
+/MenuBar.html 786 740934 14 115
+/InfoFrame.html 522 729962 17 213
+/info.htm 510 313697 41 5
+/HistoryFrame.html 117 256039 16 37
+/berrylinks.htm 112 72342 27 3
+/BerryLinksFrame.html 112 191748 6 53
+/history.htm 110 75282 10 3
+/recipes.htm 91 63671 12 1
+/Muffins.html 90 95494 2 14
+/family/FamilyFrame.htm 4 18808 0 1
+/family/index.htm 2 1495 0 0
+//berrylinks.htm 2 1804 0 0
+/RecipeText.html 89 134456 4 15
+//info.htm 2 1792 0 1
+/v-web/counter/jcount.cgi 7 29 1 2
+/contactus.html 27 29658 0 9
+/family/ 5 15355 3 0
+/FarmMap.htm 30 19950 11 16
+//recipes.htm 2 1930 0 0
+/Pie.html 25 27955 2 8
+/Sauce.html 17 20085 2 3
+/Cornbread.html 17 20195 1 3
+/formbuilder/web/forms/thanks.htm 5 1750 0 3
+/Cake.html 24 28455 0 4
+END_SIDER

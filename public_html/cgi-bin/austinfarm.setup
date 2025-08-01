@@ -1,0 +1,189 @@
+#!/usr/bin/perl
+
+####################### Start Configuration Section ##########################
+
+
+# The name of your matchmaker
+$SITE_NAME  = "austinfarm.com";
+
+
+# Defines the path to the directory on the server that should be used
+# as the folder to save the data file. No trailing slash.
+
+#$DATA_DIR = "/home/users/web/b410/dh.80049145 /matchdata";
+
+# Defines the path to the directory on the server that should be used
+# as temp directory. Chmod it to 777. No trailing slash.
+
+#$TEMP_DIR  = "/home/users/web/b410/dh.80049145 /temp";
+
+# Defines the URL of your cgi-bin directory (keeps all .cgi and .setup files).
+# No trailing slash.
+$CGI_URL = "home/users/web/b410/dh.80049145/cgi-bin";
+
+
+# Defines the URL of main matchmaker directory (keeps all .htm and .html files).
+# No trailing slash.
+#$BASE_URL = "http://www.austinfarm.com";
+
+# The administrator email address (don't froget the "back slash" before
+# "at sign")
+$ADMIN_EMAIL = "win\@austinfarm.com";
+$RETURN_EMAIL = "win\@austinfarm.com";
+
+# The path to mail sender program on your server.
+$MAILPROG = "http://www.domainhost.com/scripts/formemail.bml";
+
+
+# Enter the BODY TAG information
+$BODY = "<BODY TEXT=\"#000000\" BGCOLOR=\"#FFFFFF\" LINK=\"#0000FF\" VLINK=\"#0000FF\" ALINK=\"#FF0000\">";
+
+
+# Enter the top of your page (your logo, banner and information for the page)
+# Don't forget to scape all Dollar Signs.
+$HEADER = "
+<table cellspacing=5 cellpadding=5><tr>
+
+<td valign=top bgcolor=#ff9999 width=\"20%\">
+<img src=\"$BASE_URL/small.gif\" align=center><br><br>
+
+<a href=\"$BASE_URL/photo.htm\"><img src=\"$BASE_URL/placefreead.gif\" border=0></a><br>
+
+<a href=\"$BASE_URL/search.htm\"><img src=\"$BASE_URL/search.gif\" border=0></a><br>
+
+<a href=\"$BASE_URL/edit.htm\"><img src=\"$BASE_URL/editprofile.gif\" border=0></a><br>
+
+<a href=\"http://www.justbi.com/chat/index.html\"><img src=\"$BASE_URL/chat.gif\" border=0></a><br>
+
+<a href=\"http://www.justbi.com/cgi-bin/ccShare.pl?cmnd=join\"><img src=\"$BASE_URL/diamond.gif\" border=0></a><br>
+
+<a href=\"http://www.justbi.com/match/about.htm\"><img src=\"$BASE_URL/about.gif\" border=0></a><br>
+
+<a href=\"$BASE_URL/tellfriend.htm\"><img src=\"$BASE_URL/tellfriend.gif\" border=0></a><br>
+
+<a href=\"http://www.justbi.com/webmasters.htm\"><img src=\"$BASE_URL/webmasters.gif\" border=0></a>
+</td>
+
+<td valign=top width=\"80%\" bgcolor=\"#eeeeee\">
+
+<table width=\"100%\"><tr>
+<td bgcolor=#ff9999><a href=\"http://www.justbi.com/cgi-bin/match/mm_showpic.cgi?action=random&gender=Single\"><font color=\"#000000\" face=\"arial\" size=\"-2\">Random Women Photos</font></a></td>
+<td bgcolor=#ff9999><a href=\"http://www.justbi.com/cgi-bin/match/mm_showpic.cgi?action=random&gender=Couple\"><font color=\"#000000\" face=\"arial\" size=\"-2\">Random Couple Photos</font></a></td>
+<td bgcolor=#ff9999><a href=\"http://www.justbi.com/cgi-bin/match/mm_showpic.cgi?action=browse&gender=Single\"><font face=\"arial\" color=\"#000000\" size=\"-2\">Browse All Women Photos</font></a></td>
+<td bgcolor=#ff9999><a href=\"http://www.justbi.com/cgi-bin/match/mm_showpic.cgi?action=browse&gender=Couple\"><font face=\"arial\" color=\"#000000\" size=\"-2\">Browse All Couple Photos</font></a></td>
+</tr></table>
+";
+
+
+$HEADER2 = "
+<table cellspacing=5 cellpadding=5><tr>
+
+<td valign=top bgcolor=#ff9999 width=\"20%\">
+<img src=\"$BASE_URL/small.gif\" align=center><br><br>
+
+<a href=\"$BASE_URL/photo.htm\"><img src=\"$BASE_URL/placefreead.gif\" border=0></a><br>
+
+<a href=\"http://www.justbi.com/about.htm\"><img src=\"$BASE_URL/about.gif\" border=0></a><br>
+
+<a href=\"$BASE_URL/tellfriend.htm\"><img src=\"$BASE_URL/tellfriend.gif\" border=0></a><br>
+
+<input type=\"image\" BORDER=0 SRC=\"$BASE_URL/bookmark.gif\"
+onclick=\"javascript:window.external.AddFavorite(\'http://justbi.com/?bookmark\',\'Justbi.com - Bi Personals\')\"><br>
+
+<a href=\"http://www.justbi.com/webmasters.htm\"><img src=\"$BASE_URL/webmasters.gif\" border=0></a>
+
+
+</td>
+
+<td valign=top width=\"80%\" bgcolor=\"#eeeeee\">
+
+
+";
+
+
+
+# Enter the information for the bottom of the page
+# Don't forget to scape all Dollar Signs.
+$FOOTER = "
+</td>
+</table>
+
+<br>
+<center>
+<font face=\"arial\" size=\"1\">Copyright © 2001- <a href=\"http://www.justbi.com/match/about.htm\">Justbi.com</a>. All rights reserved. <a href=\"http://www.justbi.com/match/disclaimer.htm\">Disclaimer</a></font>
+</center>
+";
+
+$FOOTER2 = "
+</td>
+</table>
+
+<br>
+<center>
+<font face=\"arial\" size=\"1\">Copyright © 2001- <a href=\"http://www.justbi.com/about.htm\">Justbi.com</a>. All rights reserved. <a href=\"http://www.justbi.com/disclaimer.htm\">Disclaimer</a></font>
+</center>
+";
+
+# Change this vaiable to "no" if you wish to disable the Email, URL and
+# Badwords filtering option.
+$FILTER = "no";
+
+# Change this variable to "yes" if  you wish to run a fee based matchmaker.
+$FEE_BASED  =  "yes";
+
+# Define your membership plan names (Required only for fee based systems).  
+# Don't forget to scape all Dollar Signs.
+
+$ONE_MONTH_MEMBERSHIP = "1 Month (\$19)";
+$THREE_MONTHS_MEMBERSHIP = "3 Months (\$49)";
+$SIX_MONTHS_MEMBERSHIP = "6 Months (\$79)";
+$ONE_YEAR_MEMBERSHIP = "One Year (\$129)";
+
+####################### End Configuration Section ##########################
+
+
+sub Read_Parse {
+
+  $buffer = "";
+  $request_method = $ENV{ 'REQUEST_METHOD' }; 
+
+  # Get or Post? 
+  if ( "POST" eq $request_method ) { 
+    read( STDIN, $buffer, $ENV{ 'CONTENT_LENGTH' } ); 
+  } 
+  else { 
+    $buffer = $ENV{ 'QUERY_STRING' }; 
+  } 
+	
+  @pairs=split(/&/,$buffer);
+  foreach $pair (@pairs)  {
+     @a = split(/=/,$pair);
+     $name=$a[0];
+     $value=$a[1];
+     $value =~ s/%([a-fA-F0-9][a-fA-F0-9])/pack("C", hex($1))/eg;
+     $value =~ s/~!/ ~!/g;
+     $value =~ s/\+/ /g;
+     $value =~ s/\</\&lt\;/g;  # html tag removal (remove these lines to enable HTML tags in messages)
+     $value =~ s/\>/\&gt\;/g;  # html tag removal (remove these lines to enable HTML tags in messages)
+     $value =~ s/\r//g;
+     push (@data,$name);
+     push (@data, $value);
+  }
+
+  %form=@data;
+  %form;
+
+}
+
+sub incorrect_password {
+
+print "<html><title>Incorrect Password</title>\n";
+print "<body bgcolor=\"#eeeeee\">\n";
+print "<center><h2><font face=\"arial\" color=\"navy\">Incorrect Password</font></h2></center><br>\n";
+print "Note that passwords are CASE sensitive.<br><br>\n";
+print "Please use the Back button on your browser to enter your password again.\n";
+print "</body></html>\n";
+exit;
+
+}
+

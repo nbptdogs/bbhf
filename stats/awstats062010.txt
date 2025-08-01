@@ -1,0 +1,743 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201006 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2551                
+POS_VISITOR 12807               
+POS_DAY 21457               
+POS_DOMAIN 3394                
+POS_LOGIN 3626                
+POS_ROBOT 3814                
+POS_WORMS 4831                
+POS_EMAILSENDER 4962                
+POS_EMAILRECEIVER 5105                
+POS_SESSION 22253               
+POS_SIDER 22456               
+POS_FILETYPES 5240                
+POS_OS 5400                
+POS_BROWSER 5588                
+POS_SCREENSIZE 6083                
+POS_UNKNOWNREFERER 6157                
+POS_UNKNOWNREFERERBROWSER 7244                
+POS_ORIGIN 8005                
+POS_SEREFERRALS 8149                
+POS_PAGEREFS 8373                
+POS_SEARCHWORDS 9660                
+POS_KEYWORDS 11098               
+POS_MISC 2214                
+POS_ERRORS 11722               
+POS_CLUSTER 3482                
+POS_SIDER_404 11850               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20100701000232 5715 1159095 33742979661
+FirstTime 20100601023616
+LastTime 20100630235140
+LastUpdate 20100701024003 5715 5388 326 0 0
+TotalVisits 285                 
+TotalUnique 204                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 223                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 94 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 11 20 67710 80 90 355447
+1 18 18 53495 60 60 111774
+2 11 35 264023 64 90 129540
+3 34 71 486543 64 76 120496
+4 15 37 205928 61 75 126276
+5 4 21 110418 33 33 75140
+6 9 21 245536 49 49 108000
+7 36 68 290543 39 63 100156
+8 56 155 1299604 91 142 228172
+9 39 106 991659 53 72 257561
+10 71 182 1299896 70 147 196571
+11 59 200 2823445 60 139 294379
+12 59 213 4273005 88 166 255084
+13 47 182 1351839 94 163 249139
+14 62 203 1453501 63 172 275640
+15 70 176 1026291 57 114 204078
+16 11 37 256019 78 103 166421
+17 14 63 438980 206 243 359178
+18 71 226 1355492 66 149 277290
+19 39 169 1322904 81 143 204731
+20 11 33 315048 50 54 237172
+21 55 175 1406543 54 101 180755
+22 31 91 928867 60 101 236324
+23 32 84 598110 64 78 145590
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 865 2586 22865399
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 10 21 3849578 20100625173921
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 26
+java 1126 1568442 20100630184315 0
+slurp 151 290445 20100630220923 0
+baiduspider 113 295897 20100630094204 0
+bot[+:,\.\;\/\\-] 91 171122 20100623080755 0
+msnbot 89 348788 20100630084957 0
+googlebot 62 623977 20100630121550 0
+yandex 41 72237 20100630095319 0
+voila 38 73504 20100630105547 0
+crawl 32 60247 20100625140955 0
+mail\.ru 30 48590 20100607000335 0
+bspider 1 4320 20100617061713 0
+no_user_agent 14 178208 20100629224452 0
+exabot 4 15635 20100630133717 0
+ia_archiver 1 4320 20100608024426 0
+spider 1 4320 20100630022056 0
+twiceler 16 26495 20100609055425 0
+spiderman 2 8640 20100602010742 0
+custo 1 4320 20100609230427 0
+robot 1 4320 20100612032640 0
+jeeves 11 33741 20100630021336 0
+legs 2 8640 20100629174427 0
+surveybot 3 12960 20100624052412 0
+speedy 8 12987 20100623051423 0
+mj12bot 3 6002 20100611060848 0
+sogou 16 102709 20100629180353 0
+nutch 18 66220 20100630055105 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+html 673 2045578 0 0
+jpg 523 18667989 0 0
+cgi 2 7 0 0
+htm 190 162663 0 0
+class 4 31100 0 0
+gif 1194 1958062 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 14
+winlong 412
+winxp 1061
+win2000 4
+winnt 18
+win98 2
+linuxfedora 10
+linux 64
+winme 1
+macosx 485
+win95 1
+winunknown 1
+win2003 28
+Unknown 88
+win2008 411
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 33
+msie6.0 262
+firefox3.6 34
+chrome 54
+firefox3.6.6 27
+firefox3.5.3 10
+msie8.0 703
+netscape3.0 1
+msie7.0 443
+wget 3
+msie5.0 1
+Unknown 42
+netscape 2
+firefox3.0.4 27
+opera 13
+libwww 1
+firefox3.0.11 38
+firefox3.5.2 9
+msie5.5 1
+firefox2.0.0.6 9
+firefox3.6.4 20
+firefox3.5.10 14
+firefox3.0.5 2
+firefox3.5.5 2
+mozilla 93
+firefox3.0.6 35
+netscape4.0 1
+firefox3.5.9 107
+firefox3.6.3 276
+msie 1
+firefox3.0.10 2
+firefox3.0.19 66
+safari 269
+firefox3.0.15 18
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 15
+Mozilla 20100629163245
+Mozilla/3.0 20100627015427
+www.xexo.it/http://www.xexo.it_(Sexy_shop_online_e_automatico_-_BDSM,_vibratori,_falli,_vagine,_lubrificanti._Il_tuo_sexy_shop_di_fiducia;_http://www.xexo.it;_marketing@xexo.it) 20100621092425
+libwww-perl/5.812 20100617113751
+Mozilla/5.0_(compatible;_ScoutJet;__http://www.scoutjet.com/) 20100605231022
+www.xexo.it/http://www.xexo.it_(Sexy_shop_completamente_automatico_-_Il_tuo_sexy_shop_di_fiducia_;_http://www.xexo.it;_marketing@xexo.it) 20100603234936
+copyright_sheriff_(_http://www.copyrightsheriff.com/) 20100604044650
+BlackBerry9630/4.7.1.57_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/104 20100605194632
+BlackBerry8900/4.6.1.319_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102 20100630155152
+MLBot_(www.metadatalabs.com/mlbot) 20100608104828
+Wget/1.10.2 20100630041327
+Mozilla/5.0_(compatible;_Qualidator.com_Bot_1.0;) 20100618001037
+Mozilla/4.0 20100608032157
+GT::WWW/1.026 20100630104435
+Mozilla/4.0_(compatible;) 20100630151744
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 7
+www.xexo.it/http://www.xexo.it_(Sexy_shop_online_e_automatico_-_BDSM,_vibratori,_falli,_vagine,_lubrificanti._Il_tuo_sexy_shop_di_fiducia;_http://www.xexo.it;_marketing@xexo.it) 20100621092425
+GT::WWW/1.026 20100630104435
+www.xexo.it/http://www.xexo.it_(Sexy_shop_completamente_automatico_-_Il_tuo_sexy_shop_di_fiducia_;_http://www.xexo.it;_marketing@xexo.it) 20100603234936
+copyright_sheriff_(_http://www.copyrightsheriff.com/) 20100604044650
+BlackBerry9630/4.7.1.57_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/104 20100605194632
+BlackBerry8900/4.6.1.319_Profile/MIDP-2.0_Configuration/CLDC-1.1_VendorID/102 20100630155152
+MLBot_(www.metadatalabs.com/mlbot) 20100608104828
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 203 260
+From1 0 0
+From2 85 88
+From3 89 123
+From4 488 2115
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 7
+google 60 62
+search 3 3
+aol 1 1
+google_image 0 1
+yandex 2 2
+ask 2 2
+yahoo 17 17
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 22
+http://samouprav.ru/teach/ch17/ch17.htm 11 11
+http://www.berkshiregrown.org/map.html 8 8
+http://www.mass.gov/agr/massgrown/agritourism_farms.htm 7 7
+http://www.trueblueberry.com/blueberry/links-blueberry-farms-and-nurseries.asp 7 7
+http://www.znaki-textile.ru/company/368/ 7 7
+http://www.firstlink.ru/novosti/stavku-nds-obrekli-na-dolgostroi.html 7 7
+http://www.energetic-news.ru/929/ 7 7
+http://it.how-to.mobi 6 6
+http://www.gov.ns.ca/agri/marketing/recipes/agri/blueber.shtml 5 5
+http://www.pryaniki.org/view/article/7205/ 5 5
+http://us.mg2.mail.yahoo.com/dc/launch 2 2
+http://www.farmerdirect2you.com/ne/farms-MA.aspx 3 3
+http://refhide.com 1 1
+http://www.agmrc.org/commodities__products/fruits/blueberries.cfm 2 2
+http://www.refblock.com 1 1
+http://www.optimum.net/Search 1 1
+http://www.bing.com/search 2 2
+http://www.berkshares.org/directory/dir_alphabet.htm 1 1
+http://www.alexandraflora.com/As_She_Likes/Blog/Entries/2009/8/15_Finding_that_thrill....html 1 1
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 34
+http://www.farmfresh.org/food/farm.php 4 4
+http://www.sentinelfarm.com/links.html 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 47
+blueberry+hill+farm 26
+blueberry+hill+farms 4
+blueberry+hills+farm 3
+blueberries+mt.+washington+ma 2
+blueberry+hill+washington+ma 2
+blueberry+hill+farm+ma 2
+blueberry+farm+in+massachusetts 2
+blueberryhill+picking+in+de 2
+bluberry+hill+farm 1
+blueberry+farm+austin+tx 1
+blue+berry+in+mass 1
+blueberry+farm+massachusetts 1
+bluesberry+picking+mt+washington+ma 1
+blueberry+hill+farm+berkshires 1
+mt+washington+blueberry+farm 1
+www.blueberryhillfarms.com 1
+blueberry+hill+massachusetts 1
+smallest+town+in+massachusetts 1
+middlefield+ma+blueberry+farm 1
+blueberryhillfarm 1
+blueberry+hill+farm+mt.+washington 1
+homepage 1
+blueberry+farm+austin 1
+blueberry+farm 1
+austin+farm+ny 1
+blueberry+picking+in+washington+mnt+in+mass 1
+you+pick+blueberry+farms+in+ny 1
+blue+berry+hill+york 1
+austin+blueberry 1
+blue+berry+hill+farm 1
+abmany 1
+merrill+blueberries+in+mass 1
+blueberry 1
+blueberry+history+washington 1
+austin+blueberry+farm 1
+blueberry+hill+ma 1
+blueberryh+hill+farms 1
+austinfarm 1
+blueberry+farms+in+ct 1
+rancoca+blueberry 1
+blueberry+hill+ct 1
+%f1%ec%ee%f2%f0%e5%f2%fc+%ee%ed%eb%e0%e9%ed+%f2%e0%f0%e0%f1+%e1%f3%eb%fc%e1%e0 1
+blueberry+picking+chester+ma 1
+copake+falls+history 1
+%f8%ee%ef%e5%ed%e3%e0%f3%fd%f0 1
+blueberry+hill+farm+mount+washington 1
+blueberry+hill+farm+washington 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 50
+blueberry 61
+farm 47
+hill 45
+washington 11
+in 11
+ma 10
+farms 7
+austin 5
+picking 5
+massachusetts 5
+middlefield 1
+%f2%e0%f0%e0%f1 1
+you 1
+town 1
+berry 3
+%e1%f3%eb%fc%e1%e0 1
+mass 3
+copake 1
+blueberries 3
+history 2
+www.blueberryhillfarms.com 1
+mount 1
+blueberryhillfarm 1
+pick 1
+mnt 1
+hills 3
+homepage 1
+york 1
+bluesberry 1
+de 2
+falls 1
+blueberryhill 2
+abmany 1
+merrill 1
+mt. 3
+smallest 1
+ct 2
+mt 2
+blue 3
+blueberryh 1
+rancoca 1
+%ee%ed%eb%e0%e9%ed 1
+%f1%ec%ee%f2%f0%e5%f2%fc 1
+tx 1
+chester 1
+austinfarm 1
+bluberry 1
+berkshires 1
+ny 2
+%f8%ee%ef%e5%ed%e3%e0%f3%fd%f0 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+403 24 19800
+401 63 25263
+301 27 6588
+404 633 791857
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 18
+/counter 4 http://www.austinfarm.com/
+/robots.txt 600 -
+/jack-off/jack-off_27.html 6 -
+/javascript:popUp('contactus.html') 1 -
+/jack-off/jack-off_4.html 2 -
+/URL, 1 http://it.how-to.mobi/
+/templates/ 1 -
+/jack-off/jack-off_44.html 2 -
+/pUp( 2 -
+/didlo/didlo_47.html 2 -
+/didlo/didlo_7.html 2 -
+/transvestite/transvestite_23.html 1 -
+/didlo/didlo_42.html 2 -
+/jerk-off/jerk-off_30.html 2 -
+/jerk-off/jerk-off_1.html 1 -
+/piss/piss_16.html 1 -
+/plugins/editors/tinymce/jscripts/tiny_mce/plugins/tinybrowser/tinybrowser.php 1 austinfarm.com/plugins/editors/tinymce/jscripts/tiny_mce/plugins/tinybrowser/tinybrowser.php
+/jack-off/jack-off_30.html 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 223
+87.118.86.131 37 37 159840 20100630120339
+98.14.153.30 33 54 375087 20100623183331
+204.210.131.132 23 52 393174 20100601210413
+96.233.205.158 22 54 365659 20100616090034
+173.162.169.161 19 42 411219 20100627105437
+65.222.155.130 18 39 348729 20100623110508
+76.192.4.162 18 27 137603 20100620151140
+74.208.8.48 18 18 36997 20100625071321
+38.105.83.12 16 16 28615 20100623153054
+65.19.74.163 14 34 341569 20100624082810
+68.89.219.48 11 30 330704 20100604101756
+41.202.67.122 1 1 4320 20100627022310
+99.29.224.139 1 9 39427 20100603175259
+128.59.10.130 3 3 12960 20100630041327
+74.70.130.183 7 23 150387 20100619134118
+116.125.141.7 1 1 4320 20100617160819
+69.86.207.213 7 21 144704 20100607230815
+71.117.246.46 1 9 39427 20100626181514
+84.196.240.90 1 1 4320 20100627015427
+70.128.138.116 7 20 86012 20100615183921
+71.135.228.119 0 2 113590 
+208.80.193.34 1 1 4320 20100614160115
+66.196.97.157 4 4 17280 20100628095701
+95.27.124.53 1 9 39427 20100617200713
+72.173.28.147 14 63 373975 20100615180325
+67.142.163.22 6 28 2703442 20100616123436
+99.253.238.246 3 12 47289 20100614082840
+76.23.236.115 1 9 39427 20100628083616
+124.115.11.38 0 1 22924 
+69.121.196.201 14 30 163613 20100621104347
+69.230.196.179 4 17 83416 20100625173921
+198.97.41.12 1 9 39427 20100606142429
+208.80.193.27 3 3 12960 20100618072554
+58.61.164.18 3 3 12960 20100618170656
+192.28.0.14 6 20 144009 20100605194632
+69.205.52.112 9 23 150836 20100614114121
+198.80.208.16 1 9 39427 20100607132537
+88.214.206.81 1 1 4320 20100611094214
+75.89.105.49 1 9 39427 20100603160014
+134.95.9.150 1 1 4320 20100629163245
+208.73.195.118 0 1 55479 
+38.99.98.122 9 9 18234 20100605231022
+67.142.163.32 3 14 1351721 20100621123305
+208.80.193.29 1 1 4320 20100627024157
+24.61.11.97 1 9 39427 20100614184916
+74.106.79.127 1 9 39427 20100629215434
+173.76.81.212 4 18 85086 20100613020859
+208.80.193.38 5 5 21600 20100628031108
+72.18.152.6 1 1 4320 20100617113751
+76.194.236.238 4 10 105144 20100620121417
+188.168.83.90 1 1 4320 20100619132619
+199.184.196.196 1 9 39427 20100603104739
+71.192.24.157 4 18 140251 20100613094741
+174.129.59.246 1 9 39427 20100630044110
+125.25.164.100 0 1 62966 
+72.52.96.35 2 2 8640 20100630103646
+72.22.183.40 7 21 144704 20100621113621
+8.21.4.254 1 1 4320 20100608032157
+208.80.193.42 3 3 12960 20100629131633
+137.165.70.21 4 18 140251 20100621131254
+74.241.49.87 1 9 39427 20100604143619
+69.118.39.177 7 21 144704 20100628193625
+207.46.199.20 1 1 3552 20100610184734
+208.80.193.30 1 1 4320 20100610052752
+95.25.64.215 1 9 39427 20100626053629
+76.203.217.239 1 9 39427 20100604230057
+74.106.87.146 4 18 140251 20100620105236
+71.233.192.38 4 18 140251 20100607122357
+66.189.51.15 7 23 150387 20100622210716
+69.58.178.32 10 10 18935 20100610015920
+76.183.214.195 1 9 39427 20100610023034
+71.161.143.11 4 18 140251 20100602195745
+72.94.249.38 1 1 4320 20100613141422
+66.29.219.12 5 5 7461 20100618001037
+208.124.28.230 1 8 38900 20100608223716
+69.207.37.43 1 5 179488 20100603225623
+78.5.250.218 2 2 8640 20100621092425
+99.52.161.250 1 9 39427 20100620175101
+88.214.206.83 5 5 11023 20100610094314
+67.232.112.149 1 9 39427 20100609122706
+70.251.101.11 1 9 39427 20100602110639
+169.253.4.21 9 27 127878 20100630151914
+208.125.139.103 0 2 113590 
+99.173.162.222 1 8 38897 20100610130404
+63.66.112.5 4 18 140251 20100623145810
+97.80.114.92 1 9 39427 20100606143339
+24.222.204.79 1 1 4320 20100617152249
+68.226.118.217 0 2 113590 
+209.105.143.207 7 25 322660 20100618155525
+24.147.82.146 9 41 161839 20100629134102
+151.205.166.51 1 3 62666 20100616175437
+64.27.5.162 7 7 13305 20100625071535
+71.190.73.11 7 25 322660 20100615111823
+137.165.245.131 13 27 159609 20100618142417
+68.15.60.30 1 3 7495 20100608135321
+76.28.4.227 5 15 105423 20100623084126
+24.147.141.217 6 30 301106 20100630214914
+68.160.54.173 6 22 206177 20100619083442
+217.39.77.79 0 2 113590 
+155.49.108.51 4 18 140251 20100604145445
+69.155.209.214 1 9 39427 20100628195235
+168.212.239.3 0 2 113590 
+98.151.200.215 0 2 113590 
+110.9.249.22 4 18 140251 20100630043040
+71.233.139.244 6 17 226035 20100628140508
+216.104.15.138 1 1 2 20100630141231
+74.76.13.77 4 17 133043 20100630182113
+70.36.96.138 1 1 4320 20100627225318
+64.252.135.54 1 9 39427 20100626123745
+99.192.79.228 0 4 227180 
+208.80.193.37 4 4 17280 20100619172617
+218.25.91.78 2 10 40128 20100623035704
+71.192.235.167 3 12 47289 20100611192926
+74.138.56.159 2 10 43747 20100613155218
+173.48.176.17 0 2 113590 
+72.48.7.137 1 9 39427 20100630110511
+79.184.130.158 1 9 39427 20100622191107
+65.11.243.212 0 2 113590 
+98.231.128.95 1 9 39427 20100616215018
+70.112.199.159 1 9 39427 20100604142440
+69.114.112.164 11 29 333453 20100623215644
+63.193.105.218 9 22 235366 20100629135808
+75.67.134.69 4 18 140251 20100630095750
+208.54.175.186 4 18 85086 20100611075616
+98.216.126.34 12 31 335024 20100614120707
+68.212.246.176 1 9 39427 20100621210740
+24.147.87.165 1 9 39427 20100630173458
+72.224.46.67 8 23 148295 20100628120806
+199.245.32.210 1 9 39427 20100629110926
+129.112.109.250 1 9 39427 20100610182821
+137.71.23.54 1 5 179488 20100621140159
+92.228.255.158 6 6 11781 20100604044650
+65.119.255.135 11 29 328925 20100625094627
+70.22.202.201 1 1 4320 20100610183000
+208.104.89.98 1 9 39427 20100624055545
+142.167.123.111 6 15 52957 20100621222540
+69.204.170.217 1 8 32219 20100621115127
+70.19.88.123 1 3 62666 20100621081637
+216.196.164.187 3 12 47289 20100608071945
+184.73.122.118 1 1 4320 20100604081153
+116.227.9.168 5 18 82994 20100622125930
+69.177.215.128 4 18 140251 20100621211946
+88.198.40.22 1 1 0 20100630104435
+99.6.36.159 1 11 54977 20100610103317
+72.83.177.127 1 9 39427 20100611071707
+173.76.116.3 4 21 86716 20100605142928
+207.46.204.161 2 2 3880 20100621105453
+173.66.202.187 4 18 140251 20100618115711
+99.175.159.178 4 18 140251 20100630184316
+204.167.92.26 1 9 39427 20100621170114
+76.88.155.245 1 9 39427 20100608032158
+74.70.240.136 0 2 113590 
+99.158.3.170 4 18 85086 20100605150817
+41.207.195.195 1 1 4320 20100611094559
+74.47.249.248 1 9 39427 20100614105830
+67.19.59.170 1 1 4320 20100623115054
+69.204.170.93 5 11 109464 20100626212454
+24.34.97.164 3 12 47289 20100628234222
+208.80.193.35 2 2 8640 20100611023248
+71.232.135.41 1 1 4320 20100607142122
+174.129.74.98 2 2 8640 20100618004432
+173.86.66.80 1 1 4320 20100620132500
+192.249.47.165 6 19 84596 20100611144124
+174.129.126.172 1 1 4320 20100605205247
+207.46.12.167 1 1 1509 20100607044945
+88.214.206.85 1 1 4320 20100624063932
+24.161.78.32 0 2 113590 
+71.42.151.123 1 9 39427 20100615150352
+72.181.130.79 1 9 39427 20100605193945
+69.204.172.12 3 12 47289 20100605195507
+208.80.193.40 1 1 4320 20100611104923
+24.215.113.133 6 15 52957 20100614151011
+83.242.21.75 0 2 113590 
+69.118.222.150 0 2 113590 
+78.140.138.39 2 2 8640 20100618205906
+63.230.177.44 1 9 39427 20100629182953
+74.76.73.212 4 10 105144 20100615222403
+93.125.44.206 14 35 340840 20100605035611
+41.155.75.20 1 1 4320 20100622090945
+24.12.70.118 0 2 113590 
+74.96.197.197 1 9 39427 20100630154001
+67.252.54.167 1 5 179488 20100626063950
+110.138.159.172 0 1 22924 
+72.92.182.81 1 9 39427 20100621130031
+99.69.146.124 0 2 113590 
+74.130.65.129 1 9 39427 20100616064629
+67.150.87.85 1 9 39427 20100601190832
+68.239.57.244 1 9 39427 20100604194254
+4.153.250.198 3 14 219562 20100609094635
+122.117.26.67 1 1 4320 20100618192351
+216.142.228.244 1 9 39427 20100622161231
+78.137.163.133 4 21 86716 20100619002521
+97.80.103.17 1 9 39427 20100610184606
+208.80.193.28 5 5 21600 20100622140202
+67.252.54.128 1 9 39427 20100608125508
+24.193.25.2 4 18 140251 20100616220720
+194.44.92.106 3 3 5668 20100626031804
+213.236.208.22 1 10 40446 20100630095823
+173.58.124.63 1 9 39427 20100606132400
+208.80.193.121 12 12 51840 20100630235140
+207.46.12.115 4 4 6868 20100614165152
+66.219.58.43 11 11 21962 20100608104828
+208.105.158.66 4 18 140251 20100607125736
+69.230.177.64 4 18 140251 20100615180559
+151.203.190.114 1 9 39427 20100628115004
+208.80.193.39 8 8 34560 20100628125448
+74.105.228.147 2 10 43747 20100629113324
+66.235.124.132 7 33 134005 20100627213850
+74.66.4.93 7 23 150387 20100626222129
+207.179.154.184 3 12 47289 20100629203626
+24.145.114.227 1 5 179488 20100627204137
+60.53.233.208 1 1 4320 20100603134833
+69.26.114.226 11 26 152748 20100630141415
+74.209.25.249 1 5 179488 20100621143612
+68.88.130.29 1 9 39427 20100627161501
+98.117.255.159 4 18 140251 20100621142708
+91.200.108.218 1 1 4320 20100630062619
+58.61.164.19 1 1 4320 20100615092235
+166.216.130.41 4 18 140251 20100630155144
+72.64.3.215 4 17 83416 20100623102519
+98.137.126.241 1 1 4320 20100610100418
+71.240.166.160 4 18 140251 20100605134532
+99.194.93.12 1 9 39427 20100603214039
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20100601 28 78 1902232 4
+20100602 7 31 301908 4
+20100603 9 50 604580 9
+20100604 27 92 649084 9
+20100605 48 145 914812 11
+20100606 4 30 236191 4
+20100607 21 73 594632 9
+20100608 21 56 270426 9
+20100609 8 40 537778 4
+20100610 24 65 258625 12
+20100611 20 64 282318 9
+20100612 2 4 122230 2
+20100613 18 63 393138 8
+20100614 38 115 829165 9
+20100615 37 144 1013082 10
+20100616 34 111 2121381 8
+20100617 10 19 133786 9
+20100618 39 85 673181 12
+20100619 21 62 425453 7
+20100620 37 92 819294 9
+20100621 55 188 2729430 20
+20100622 18 63 329515 7
+20100623 99 204 1481022 15
+20100624 19 47 398276 6
+20100625 44 75 479923 8
+20100626 23 77 807748 11
+20100627 35 95 784347 11
+20100628 37 112 841394 14
+20100629 27 98 574362 13
+20100630 55 208 1356086 22
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 7
+2mn-5mn 13
+15mn-30mn 4
+30s-2mn 25
+0s-30s 235
+30mn-1h 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 22
+/ 280 1205280 250 182
+/MenuBar.html 159 308460 2 14
+/InfoFrame.html 77 139986 2 32
+/info.htm 75 52125 0 0
+/berrylinks.htm 42 29442 14 4
+/BerryLinksFrame.html 37 111999 1 18
+/HistoryFrame.html 34 120768 6 12
+/history.htm 30 29430 3 0
+/Muffins.html 26 38714 1 5
+/recipes.htm 26 19864 1 0
+/family/FamilyFrame.htm 5 26490 0 4
+/family/index.htm 2 1402 0 0
+/RecipeText.html 25 66875 0 4
+/contactus.html 11 19932 0 0
+/v-web/counter/jcount.cgi 2 7 1 1
+/family/ 3 2103 3 0
+/FarmMap.htm 4 2896 0 2
+/Pie.html 6 8496 0 1
+/Sauce.html 3 4206 0 0
+/Cornbread.html 5 7545 1 1
+/formbuilder/web/forms/thanks.htm 6 1014 0 2
+/Cake.html 7 11214 0 3
+END_SIDER

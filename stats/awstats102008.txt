@@ -1,0 +1,1039 @@
+AWSTATS DATA FILE 6.5 (build 1.857)
+# If you remove this file, all statistics for date 200810 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2550                
+POS_VISITOR 24183               
+POS_DAY 30963               
+POS_DOMAIN 3387                
+POS_LOGIN 3619                
+POS_ROBOT 3802                
+POS_WORMS 4675                
+POS_EMAILSENDER 4806                
+POS_EMAILRECEIVER 4949                
+POS_SESSION 31781               
+POS_SIDER 31990               
+POS_FILETYPES 5084                
+POS_OS 5278                
+POS_BROWSER 5428                
+POS_SCREENSIZE 5747                
+POS_UNKNOWNREFERER 5821                
+POS_UNKNOWNREFERERBROWSER 7169                
+POS_ORIGIN 7720                
+POS_SEREFERRALS 7863                
+POS_PAGEREFS 8077                
+POS_SEARCHWORDS 8699                
+POS_KEYWORDS 9448                
+POS_MISC 2213                
+POS_ERRORS 9806                
+POS_CLUSTER 3475                
+POS_SIDER_404 9943                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20081101004733 2090 390934 44079319766
+FirstTime 20081001003141
+LastTime 20081031190049
+LastUpdate 20081101085242 2090 1972 117 0 0
+TotalVisits 272                 
+TotalUnique 154                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 184                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 40 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 32 106 497197 141 142 171081
+1 12 29 107907 102 105 119413
+2 15 41 181701 201 203 240089
+3 14 23 77357 227 227 189148
+4 10 20 82443 104 104 108286
+5 29 89 509544 65 66 72999
+6 33 61 107444 145 147 119815
+7 17 44 324746 120 124 124064
+8 20 68 233360 165 165 135574
+9 74 144 627408 89 90 91365
+10 16 26 83222 114 122 160915
+11 55 145 1734989 100 101 88718
+12 23 89 494409 80 80 66384
+13 43 189 858588 62 66 63332
+14 84 344 1362442 88 92 93393
+15 17 48 236130 56 59 50943
+16 53 143 642322 65 72 200794
+17 39 115 572198 84 85 92687
+18 46 163 805897 84 87 183602
+19 55 157 1345822 104 106 139960
+20 36 117 797086 51 52 99711
+21 36 103 322555 86 87 169603
+22 19 31 146259 104 104 91207
+23 18 63 270011 90 90 96956
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 796 2358 12421037
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 6286 20081022124806
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 22
+slurp 331 636191 20081031173831 0
+googlebot 89 360854 20081031194243 0
+spider 73 137228 20081030104952 0
+msnbot 60 130093 20081030062956 0
+voila 44 81473 20081028215115 0
+yandex 36 64361 20081031222804 0
+robot 27 237382 20081030075744 0
+speedy 18 30370 20081031022824 0
+\wbot[\/\-] 15 40029 20081029144029 0
+gigabot 11 18231 20081028082038 0
+spiderman 1 3856 20081030084518 0
+becomebot 1 3856 20081028021207 0
+robozilla 1 3856 20081005002729 0
+python 2 7712 20081001082602 0
+jeeves 6 12007 20081027190143 0
+surveybot 4 15424 20081026132308 0
+psbot 3 60484 20081023123942 0
+turnitinbot 1 3856 20081004095104 0
+mj12bot 1 3856 20081028075038 0
+baiduspider 7 26992 20081028214133 0
+crawl 11 21464 20081010003327 0
+nutch 2 7712 20081019020718 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+html 552 1495908 0 0
+js 1 148 0 0
+jpg 354 8329840 0 0
+cgi 39 195 0 0
+htm 205 162283 0 0
+class 81 531086 0 0
+gif 1124 1099555 0 0
+swf 2 802022 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 10
+winlong 199
+winxp 1267
+winnt 16
+win2000 55
+win98 2
+linuxfedora 10
+linux 211
+macosx 156
+win2003 85
+Unknown 357
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 21
+msie6.0 376
+webcapture 1
+msie5.01 2
+firefox3.0.1 1
+opera 1
+msie3.0 1
+libwww 1
+firefox2.0.0.6 15
+firefox2.0.0.5 35
+firefox3.0.3 110
+msie8.0 43
+firefox1.0.7 10
+mozilla 252
+firefox1.0 1
+msie7.0 791
+firefox2.0.0.17 9
+netscape4.0 382
+msie5.0 1
+msie 1
+Unknown 245
+safari 80
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 23
+Mozilla/5.0_(compatible;_ScoutJet;__http://www.scoutjet.com/) 20081022041039
+Mozilla/4.0_(Windows_Vista_6.0)_Java/1.6.0_02 20081006144847
+Java1.3.1_15 20081026144727
+Java/1.6.0_07 20081025065850
+Yanga_WorldSearch_Bot_v1.1/beta_(http://www.yanga.co.uk/) 20081031120500
+Mozilla/4.0_(Windows_Vista_6.0)_Java/1.6.0_01 20081023002131
+panscient.com 20081030160422
+Mozilla/4.0_(compatible;_http://search.thunderstone.com/texis/websearch/about.html) 20081009113109
+tags2dir.com/0.8_(_http://tags2dir.com/directory/) 20081002074916
+- 20081026101649
+Mozilla/4.0_(Windows_Vista_6.0)_Java/1.6.0_03 20081003190144
+Mozilla/5.0_(compatible;_MSIE_or_Firefox_mutant;_not_on_Windows_server;__http://ws.daum.net/aboutWebSearch.html)_Daumoa/2.0 20081016112734
+Xenu_Link_Sleuth_1.2i 20081008102740
+libwww-perl/5.816 20081012161345
+PHP_version_tracker_(http://www.nexen.net/phpversion/bot.php) 20081017052643
+Mozilla/3.0_(compatible) 20081030172905
+Mozilla/3.0_(compatible;_WebCapture_2.0;_Auto;_Windows) 20081024074205
+Mozilla/4.0_(Windows_Vista_6.0)_Java/1.6.0-rc 20081007232723
+oBot 20081023132126
+Java_1.1 20081004114753
+wikiwix-bot-3.0 20081002165252
+Mozilla/5.0_(compatible;_Charlotte/1.1;_http://www.searchme.com/support/) 20081031174533
+Xenu_Link_Sleuth_1.2j 20081016133846
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 12
+Java1.3.1_15 20081026144727
+Java/1.6.0_07 20081025065850
+Yanga_WorldSearch_Bot_v1.1/beta_(http://www.yanga.co.uk/) 20081031120500
+panscient.com 20081030160422
+tags2dir.com/0.8_(_http://tags2dir.com/directory/) 20081002074916
+oBot 20081023132126
+- 20081026101649
+Xenu_Link_Sleuth_1.2i 20081008102740
+wikiwix-bot-3.0 20081002165252
+Java_1.1 20081004114753
+PHP_version_tracker_(http://www.nexen.net/phpversion/bot.php) 20081017052643
+Xenu_Link_Sleuth_1.2j 20081016133846
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 432 894
+From1 0 0
+From2 43 53
+From3 26 28
+From4 295 1383
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 6
+google 20 20
+search 10 10
+aol 1 1
+google_image 4 9
+msn 2 2
+yahoo 6 11
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 9
+http://www.gov.ns.ca/agri/marketing/recipes/agri/blueber.shtml 12 12
+http://www.trueblueberry.com/blueberry/links-blueberry-farms-and-nurseries.asp 7 7
+http://www.goodsearch.com/Search.aspx 2 2
+http://www.agmrc.org/agmrc/commodity/fruits/blueberries/ 2 2
+http://www.wikiwix.com 1 1
+http://tags2dir.com/directory/category/farm/ 1 1
+http://www.esitesbuilder.com/pid/1/index.html 1 1
+http://images.snap.com/javascript/viewer.swf 0 1
+http://blog.empas.com/psc1939/read.html 0 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 23
+blueberry 6
+blueberry+hill+farm 3
+blueberry+hill+farm+massachusetts 2
+blueberry+hill+farm+mt.+washington+ma 2
+bluberry+farm 2
+washington 2
+blueberry+farming 2
+blueberry+hill+farm+mt.+washington 2
+blueberry+hill+farm+washington+ma 2
+www.austinfarm.com 2
+blueberry+muffins+from+16th+century 1
+blueberry+hills+farm 1
+rubel+highbush+blueberry 1
+blue+heaven+blueberry+farm+middlefield+ma 1
+classic+blueberry+muffins 1
+blueberry+colony+new+york+state 1
+blueberry+hill+farms 1
+blueberry+hill+massachusetts 1
+smallest+town+in+massachusetts 1
+bish+hill+oregon 1
+blueberry+farm 1
+blueberry+hill 1
+season 2
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 32
+blueberry 29
+farm 16
+hill 15
+washington 8
+ma 5
+mt. 4
+massachusetts 4
+farming 2
+www.austinfarm.com 2
+season 2
+middlefield 1
+bish 1
+town 1
+state 1
+in 1
+rubel 1
+new 1
+colony 1
+farms 1
+16th 1
+hills 1
+york 1
+highbush 1
+oregon 1
+heaven 1
+century 1
+smallest 1
+blue 1
+from 1
+classic 1
+bluberry 2
+muffins 2
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 5
+401 58 23026
+403 9 7425
+500 1 530
+301 9 2160
+404 1755 1029611
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 411
+/Gallery/tmp/hans-zatzka.html 1 -
+/virgin/virgin_7.html 4 http://search.live.com/results.aspx
+/transvestite/transvestite_18.html 2 -
+/didlo/didlo_49.html 2 -
+/virgin/virgin_11.html 7 -
+/blow-job/blow-job_16.html 4 -
+/jerk-off/jerk-off_19.html 3 -
+/didlo/didlo_48.html 3 -
+/piss/piss_0.html 6 -
+/didlo/didlo_26.html 2 -
+/blow-job/blow-job_28.html 1 -
+/jack-off/jack-off_16.html 7 -
+/xxx_23.html 1 -
+/blow-job/blow-job_12.html 3 -
+/xxx_15.html 1 -
+/transvestite/transvestite_17.html 1 -
+/didlo/didlo_47.html 5 -
+/transvestite/transvestite_5.html 1 http://search.live.com/results.aspx
+/transvestite/transvestite_37.html 6 -
+/transvestite/transvestite_46.html 1 -
+/jerk-off/jerk-off_46.html 2 http://search.live.com/results.aspx
+/piss/piss_3.html 1 -
+/xxx_21.html 1 -
+/jerk-off/jerk-off_1.html 4 -
+/virgin/virgin_42.html 4 -
+/jerk-off/jerk-off_14.html 6 -
+/blow-job/blow-job_23.html 3 -
+/jerk-off/jerk-off_3.html 5 -
+/jack-off/jack-off_14.html 2 -
+/transvestite/transvestite_41.html 2 http://search.live.com/results.aspx
+/piss/piss_1.html 2 -
+/xxx_24.html 1 -
+/xxx_27.html 1 -
+/didlo/didlo_13.html 1 http://search.live.com/results.aspx
+/jack-off/jack-off_10.html 4 -
+/jerk-off/jerk-off_36.html 2 http://search.live.com/results.aspx
+/piss/piss_9.html 3 http://search.live.com/results.aspx
+/jack-off/jack-off_2.html 4 -
+/Gallery/tmp/xena-amazons.html 1 -
+/jerk-off/jerk-off_0.html 4 -
+/transvestite/transvestite_15.html 5 -
+/blow-job/blow-job_42.html 3 -
+/xxx_29.html 1 -
+/virgin/virgin_39.html 2 -
+/jesus2008/ 2 -
+/blow-job/blow-job_9.html 4 -
+/jerk-off/jerk-off_21.html 1 -
+/virgin/virgin_36.html 5 -
+/didlo/didlo_18.html 3 http://search.live.com/results.aspx
+/transvestite/transvestite_6.html 3 -
+/transvestite/transvestite_20.html 2 -
+/jerk-off/jerk-off_4.html 5 -
+/piss/piss_30.html 3 -
+/xxx_45.html 1 -
+/didlo/didlo_28.html 2 http://search.live.com/results.aspx
+/piss/piss_27.html 4 -
+/xxx_2.html 1 -
+/piss/piss_33.html 3 -
+/jack-off/jack-off_34.html 4 -
+/counter 2 http://www.austinfarm.com/
+/virgin/virgin_45.html 2 -
+/didlo/didlo_29.html 1 -
+/piss/piss_6.html 4 -
+/xxx_8.html 1 -
+/virgin/virgin_24.html 1 -
+/didlo/didlo_4.html 5 -
+/didlo/didlo_5.html 5 -
+/didlo/didlo_36.html 2 -
+/jack-off/jack-off_7.html 2 -
+/blow-job/blow-job_35.html 3 -
+/xxx_43.html 1 -
+/blow-job/blow-job_39.html 5 -
+/piss/piss_2.html 3 http://search.live.com/results.aspx
+/didlo/ 1 -
+/blow-job/blow-job_5.html 8 -
+/blow-job/blow-job_32.html 5 -
+/piss/piss_43.html 4 -
+/index.shtml 7 -
+/blow-job/blow-job_4.html 4 -
+/piss/piss_22.html 1 http://search.live.com/results.aspx
+/xxx_36.html 1 -
+/blow-job/blow-job_49.html 1 -
+/SlurpConfirm404/fanficbsbindex.htm 1 -
+/didlo/didlo_9.html 5 -
+/jerk-off/jerk-off_28.html 5 -
+/piss/piss_19.html 3 http://search.live.com/results.aspx
+/jerk-off/jerk-off_5.html 5 -
+/jack-off/jack-off_24.html 4 -
+/xxx_11.html 1 -
+/virgin/virgin_34.html 3 -
+/transvestite/transvestite_40.html 5 -
+/favicon.gif 3 -
+/jack-off/jack-off_27.html 1 http://search.live.com/results.aspx
+/virgin/virgin_15.html 1 http://search.live.com/results.aspx
+/jerk-off/jerk-off_44.html 6 -
+/virgin/virgin_23.html 2 http://search.live.com/results.aspx
+/blow-job/blow-job_19.html 4 -
+/blow-job/blow-job_15.html 1 http://search.live.com/results.aspx
+/jerk-off/jerk-off_16.html 1 http://search.live.com/results.aspx
+/xxx_4.html 1 -
+/blow-job/blow-job_24.html 7 -
+/blow-job/blow-job_14.html 5 -
+/jerk-off/jerk-off_26.html 5 -
+/blow-job/blow-job_47.html 3 -
+/didlo/didlo_7.html 1 http://search.live.com/results.aspx
+/virgin/virgin_4.html 3 http://search.live.com/results.aspx
+/virgin/virgin_31.html 2 -
+/jerk-off/jerk-off_11.html 2 http://search.live.com/results.aspx
+/jack-off/jack-off_47.html 1 -
+/transvestite/transvestite_4.html 6 -
+/xxx_9.html 1 -
+/jack-off/jack-off_35.html 1 -
+/piss/piss_15.html 1 -
+/robots.txt 569 -
+/images/farmmap1.jpg 2 -
+/piss/piss_46.html 5 -
+/transvestite/transvestite_3.html 2 http://search.live.com/results.aspx
+/belchertown/ma 1 -
+/jack-off/jack-off_31.html 2 -
+/transvestite/transvestite_0.html 4 -
+/jerk-off/jerk-off_12.html 1 http://search.live.com/results.aspx
+/jack-off/jack-off_15.html 2 -
+/virgin/virgin_13.html 1 -
+/xxx_16.html 1 -
+/transvestite/transvestite_35.html 2 http://search.live.com/results.aspx
+/didlo/didlo_38.html 1 -
+/virgin/virgin_41.html 3 -
+/jerk-off/jerk-off_31.html 4 -
+/SlurpConfirm404/subjtop.htm 1 -
+/jerk-off/jerk-off_2.html 4 -
+/blow-job/blow-job_48.html 3 -
+/didlo/didlo_34.html 2 -
+/piss/piss_36.html 5 -
+/piss/piss_39.html 6 -
+/piss/piss_11.html 2 -
+/v-web/counter/counterBeanInfo.class 1 -
+/virgin/virgin_43.html 1 -
+/piss/piss_7.html 1 -
+/images/massmap.jpg 2 -
+/piss/piss_5.html 4 -
+/jack-off/jack-off_39.html 1 -
+/SlurpConfirm404/CarpeNoctrem.htm 1 -
+/xxx_22.html 1 -
+/transvestite/transvestite_33.html 6 -
+/virgin/virgin_37.html 5 -
+/jack-off/ 3 -
+/blow-job/blow-job_38.html 3 -
+/jerk-off/jerk-off_35.html 4 -
+/transvestite/transvestite_7.html 3 -
+/jack-off/jack-off_12.html 4 -
+/transvestite/transvestite_13.html 2 -
+/didlo/didlo_25.html 5 -
+/didlo/didlo_11.html 5 -
+/jack-off/jack-off_1.html 1 http://search.live.com/results.aspx
+/virgin/virgin_50.html 2 -
+/virgin/ 3 -
+/jack-off/jack-off_21.html 7 -
+/didlo/didlo_27.html 4 -
+/virgin/virgin_38.html 3 -
+/blow-job/blow-job_17.html 3 -
+/blow-job/blow-job_41.html 3 -
+/jerk-off/jerk-off_22.html 1 http://search.live.com/results.aspx
+/xxx_5.html 1 -
+/SlurpConfirm404/python/curiositats.htm 1 -
+/jesusloves08.php 1 -
+/jerk-off/jerk-off_49.html 2 http://search.live.com/results.aspx
+/transvestite/transvestite_45.html 2 http://search.live.com/results.aspx
+/infomat.htm 1 -
+/jack-off/jack-off_26.html 4 -
+/jerk-off/jerk-off_39.html 4 -
+/blow-job/blow-job_40.html 7 -
+/xxx_26.html 1 -
+/piss/piss_26.html 2 http://search.live.com/results.aspx
+/xxx_35.html 1 -
+/piss/piss_42.html 3 -
+/jerk-off/ 3 -
+/virgin/virgin_33.html 7 -
+/piss/piss_17.html 2 -
+/blow-job/ 3 -
+/transvestite/transvestite_32.html 3 -
+/xxx_31.html 1 -
+/transvestite/transvestite_27.html 2 -
+/didlo/didlo_41.html 4 -
+/didlo/didlo_1.html 3 http://search.live.com/results.aspx
+/didlo/didlo_40.html 5 -
+/didlo/didlo_32.html 5 -
+/transvestite/transvestite_47.html 3 -
+/didlo/didlo_16.html 2 -
+/jerk-off/jerk-off_38.html 2 -
+/didlo/didlo_43.html 2 -
+/didlo/didlo_39.html 3 -
+/Gallery/tmp/clam-steam.html 1 -
+/piss/piss_16.html 4 -
+/jerk-off/jerk-off_32.html 5 -
+/jack-off/jack-off_8.html 6 -
+/transvestite/transvestite_1.html 3 -
+/piss/piss_10.html 1 http://search.live.com/results.aspx
+/transvestite/transvestite_24.html 1 http://search.live.com/results.aspx
+/javascript:popUp('contactus.html') 1 -
+/piss/piss_29.html 3 -
+/didlo/didlo_24.html 2 -
+/transvestite/transvestite_22.html 2 http://search.live.com/results.aspx
+/xxx_25.html 1 -
+/virgin/virgin_30.html 5 -
+/virgin/virgin_14.html 1 -
+/xxx_14.html 1 -
+/virgin/virgin_29.html 2 http://search.live.com/results.aspx
+/transvestite/transvestite_16.html 2 -
+/jerk-off/jerk-off_25.html 2 -
+/jack-off/jack-off_18.html 1 http://search.live.com/results.aspx
+/didlo/didlo_17.html 4 -
+/jack-off/jack-off_48.html 2 -
+/jack-off/jack-off_23.html 4 -
+/didlo/didlo_14.html 6 -
+/piss/piss_34.html 2 http://search.live.com/results.aspx
+/virgin/virgin_44.html 5 -
+/virgin/virgin_40.html 2 http://search.live.com/results.aspx
+/SlurpConfirm404/linux_net_ipv4_tcp_timer.c/arch/star.htm 1 -
+/didlo/didlo_19.html 2 -
+/piss/piss_25.html 1 -
+/didlo/didlo_20.html 4 -
+/transvestite/transvestite_44.html 8 -
+/transvestite/transvestite_48.html 2 http://search.live.com/results.aspx
+/transvestite/transvestite_25.html 5 -
+/xxx_17.html 1 -
+/jerk-off/jerk-off_17.html 5 -
+/transvestite/transvestite_31.html 2 -
+/piss/piss_38.html 1 http://search.live.com/results.aspx
+/virgin/virgin_17.html 4 -
+/transvestite/transvestite_42.html 6 -
+/jack-off/jack-off_33.html 5 -
+/xxx_28.html 1 -
+/blow-job/blow-job_3.html 3 http://search.live.com/results.aspx
+/didlo/didlo_37.html 3 -
+/piss/piss_13.html 5 -
+/piss/piss_41.html 2 -
+/piss/piss_48.html 1 http://search.live.com/results.aspx
+/blow-job/blow-job_30.html 3 -
+/jerk-off/jerk-off_48.html 4 -
+/xxx_34.html 1 -
+/piss/piss_47.html 2 -
+/virgin/virgin_1.html 6 -
+/jack-off/jack-off_9.html 1 -
+/transvestite/transvestite_23.html 1 -
+/blow-job/blow-job_10.html 5 -
+/transvestite/transvestite_49.html 4 -
+/virgin/virgin_3.html 2 -
+/virgin/virgin_5.html 5 -
+/blow-job/blow-job_29.html 3 -
+/jerk-off/jerk-off_37.html 1 -
+/didlo/didlo_15.html 3 -
+/jack-off/jack-off_5.html 3 http://search.live.com/results.aspx
+/transvestite/transvestite_2.html 3 -
+/jack-off/jack-off_44.html 5 -
+/jerk-off/jerk-off_50.html 6 -
+/didlo/didlo_46.html 4 -
+/jack-off/jack-off_0.html 3 -
+/jerk-off/jerk-off_34.html 5 -
+/jerk-off/jerk-off_6.html 1 http://search.live.com/results.aspx
+/jerk-off/jerk-off_27.html 1 -
+/blow-job/blow-job_34.html 3 -
+/jack-off/jack-off_50.html 4 -
+/blow-job/blow-job_6.html 4 -
+/xxx_3.html 1 -
+/virgin/virgin_6.html 1 http://search.live.com/results.aspx
+/jack-off/jack-off_32.html 4 -
+/didlo/didlo_33.html 2 -
+/virgin/virgin_49.html 3 -
+/jack-off/jack-off_43.html 1 -
+/piss/piss_14.html 4 -
+/transvestite/transvestite_30.html 1 -
+/didlo/didlo_45.html 5 -
+/xxx_1.html 1 -
+/didlo/didlo_50.html 4 -
+/blow-job/blow-job_33.html 6 -
+/virgin/virgin_46.html 4 -
+/jerk-off/jerk-off_10.html 1 -
+/jack-off/jack-off_41.html 3 http://search.live.com/results.aspx
+/transvestite/ 3 -
+/virgin/virgin_35.html 2 http://search.live.com/results.aspx
+/jerk-off/jerk-off_24.html 1 -
+/piss/piss_44.html 1 http://search.live.com/results.aspx
+/blow-job/blow-job_31.html 6 -
+/xxx_46.html 1 -
+/blow-job/blow-job_26.html 2 -
+/didlo/didlo_21.html 3 -
+/transvestite/transvestite_38.html 1 -
+/jack-off/jack-off_29.html 3 -
+/blow-job/blow-job_0.html 1 http://search.live.com/results.aspx
+/virgin/virgin_12.html 3 -
+/didlo/didlo_42.html 2 -
+/xxx_39.html 1 -
+/jerk-off/jerk-off_8.html 3 -
+/jack-off/jack-off_42.html 1 -
+/blow-job/blow-job_43.html 3 -
+/jack-off/jack-off_37.html 1 http://search.live.com/results.aspx
+/jack-off/jack-off_13.html 3 -
+/Gallery/tmp/veltec-sports.html 1 -
+/jerk-off/jerk-off_18.html 1 -
+/transvestite/transvestite_11.html 2 http://search.live.com/results.aspx
+/blow-job/blow-job_13.html 4 -
+/blow-job/blow-job_2.html 6 -
+/blow-job/blow-job_46.html 6 -
+/piss/piss_8.html 4 -
+/virgin/virgin_16.html 4 -
+/jack-off/jack-off_4.html 6 -
+/piss/piss_24.html 1 http://search.live.com/results.aspx
+/jack-off/jack-off_19.html 4 -
+/jerk-off/jerk-off_47.html 4 -
+/virgin/virgin_48.html 8 -
+/jerk-off/jerk-off_40.html 6 -
+/jerk-off/jerk-off_43.html 3 -
+/jerk-off/jerk-off_7.html 5 http://search.live.com/results.aspx
+/virgin/virgin_2.html 2 http://search.live.com/results.aspx
+/xxx_49.html 2 -
+/xxx_30.html 1 -
+/piss/piss_21.html 2 http://search.live.com/results.aspx
+/jack-off/jack-off_40.html 2 http://search.live.com/results.aspx
+/jerk-off/jerk-off_15.html 1 -
+/transvestite/transvestite_26.html 2 -
+/piss/piss_45.html 5 -
+/transvestite/transvestite_9.html 3 -
+/virgin/virgin_47.html 1 -
+/blow-job/blow-job_8.html 3 -
+/xxx_50.html 1 -
+/blow-job/blow-job_45.html 3 -
+/piss/piss_37.html 2 http://search.live.com/results.aspx
+/SlurpConfirm404/pete/BLAH/FFWTrogen.htm 1 -
+/virgin/virgin_28.html 2 http://search.live.com/results.aspx
+/didlo/didlo_22.html 2 -
+/xxx_32.html 1 -
+/piss/ 3 -
+/blow-job/blow-job_1.html 1 -
+/transvestite/transvestite_28.html 4 -
+/jerk-off/jerk-off_13.html 4 http://search.live.com/results.aspx
+/transvestite/transvestite_8.html 5 -
+/blow-job/blow-job_22.html 2 -
+/jack-off/jack-off_20.html 5 -
+/blow-job/blow-job_7.html 5 -
+/virgin/virgin_32.html 5 -
+/didlo/didlo_12.html 3 -
+/didlo/didlo_10.html 1 -
+/didlo/didlo_2.html 6 -
+/jerk-off/jerk-off_33.html 4 -
+/jerk-off/jerk-off_45.html 2 -
+/transvestite/transvestite_34.html 2 -
+/transvestite/transvestite_10.html 6 -
+/piss/piss_28.html 2 http://search.live.com/results.aspx
+/transvestite/transvestite_12.html 2 http://search.live.com/results.aspx
+/jack-off/jack-off_38.html 2 -
+/jerk-off/jerk-off_23.html 2 -
+/SlurpConfirm404.htm 1 -
+/piss/piss_23.html 5 -
+/Gallery/tmp/fragrant-fir.html 1 -
+/jerk-off/jerk-off_42.html 1 -
+/blow-job/blow-job_11.html 5 -
+/xxx_40.html 1 -
+/jack-off/jack-off_6.html 3 http://search.live.com/results.aspx
+/blow-job/blow-job_36.html 4 -
+/jack-off/jack-off_22.html 2 -
+/transvestite/transvestite_43.html 6 -
+/jack-off/jack-off_45.html 3 -
+/transvestite/transvestite_19.html 2 http://search.live.com/results.aspx
+/xxx_38.html 1 -
+/jack-off/jack-off_11.html 3 -
+/blow-job/blow-job_50.html 4 -
+/jack-off/jack-off_36.html 4 -
+/transvestite/transvestite_14.html 6 -
+/Gallery/tmp/carabella-coupon.html 1 -
+/blow-job/blow-job_37.html 2 http://search.live.com/results.aspx
+/SlurpConfirm404/acce/dgreureir.htm 1 -
+/virgin/virgin_25.html 7 -
+/jack-off/jack-off_46.html 6 -
+/xxx_41.html 1 -
+/didlo/didlo_6.html 5 -
+/SlurpConfirm404/hatred/accounting.htm 1 -
+/transvestite/transvestite_50.html 2 http://search.live.com/results.aspx
+/images/recipesLink.gif 2 -
+/virgin/virgin_8.html 2 http://search.live.com/results.aspx
+/virgin/virgin_10.html 4 -
+/piss/piss_50.html 6 -
+/didlo/didlo_35.html 2 -
+/piss/piss_49.html 7 -
+/blow-job/blow-job_27.html 3 -
+/virgin/virgin_18.html 4 -
+/piss/piss_31.html 1 -
+/blow-job/blow-job_20.html 7 -
+/transvestite/transvestite_21.html 3 -
+/xxx_6.html 1 -
+/virgin/virgin_19.html 2 http://search.live.com/results.aspx
+/piss/piss_35.html 4 -
+/piss/piss_12.html 6 -
+/didlo/didlo_44.html 2 -
+/SlurpConfirm404/programm/media_f/ad_kit.htm 1 -
+/jerk-off/jerk-off_9.html 2 http://search.live.com/results.aspx
+/virgin/virgin_27.html 1 -
+/jack-off/jack-off_25.html 2 -
+/didlo/didlo_0.html 2 http://search.live.com/results.aspx
+/jack-off/jack-off_3.html 1 -
+/didlo/didlo_30.html 7 -
+/virgin/virgin_20.html 1 -
+/didlo/didlo_8.html 2 -
+/transvestite/transvestite_36.html 5 -
+/didlo/didlo_31.html 2 -
+/virgin/virgin_22.html 2 -
+/piss/piss_40.html 7 -
+/virgin/virgin_21.html 5 -
+/transvestite/transvestite_29.html 1 -
+/jack-off/jack-off_49.html 1 -
+/piss/piss_32.html 2 http://search.live.com/results.aspx
+/jack-off/jack-off_30.html 5 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 184
+91.205.124.21 93 101 198672 20081031120500
+82.195.228.206 34 34 59858 20081025065850
+65.214.44.28 23 117 477745 20081031142856
+116.81.110.15 23 54 363268 20081027094141
+72.14.77.20 22 102 479382 20081024162832
+38.100.8.50 20 20 35764 20081030160422
+63.244.5.1 19 45 169020 20081002173103
+76.65.77.244 19 42 37641 20081008142516
+206.183.1.74 18 18 31418 20081009113109
+38.105.83.11 16 16 28117 20081008093123
+38.108.180.12 10 10 17218 20081022041039
+222.124.223.3 3 12 47155 20081027001056
+24.224.185.231 3 12 47155 20081015110339
+82.99.30.58 1 1 695 20081022141637
+99.239.116.97 1 1 3856 20081002074916
+208.80.194.37 1 1 3856 20081031123918
+96.246.27.71 7 34 160743 20081028211208
+82.99.30.32 1 1 981 20081030034712
+65.96.227.187 1 21 55953 20081016185148
+195.93.21.35 0 1 122 
+64.119.99.50 1 1 3856 20081006231942
+216.64.169.240 4 4 15424 20081017235434
+195.93.21.98 0 1 527 
+208.80.194.30 4 4 15424 20081025220523
+117.93.159.141 1 10 50125 20081006000201
+190.135.5.206 2 22 55958 20081006144847
+216.145.16.235 0 8 36622 
+72.45.118.217 3 12 47155 20081029191538
+82.99.30.71 1 1 701 20081030035242
+209.160.65.50 1 1 3856 20081026101649
+24.222.77.82 3 12 47155 20081017052846
+208.80.194.57 2 2 7712 20081015163853
+116.44.217.57 0 2 22924 
+85.248.20.194 12 55 293282 20081005141929
+24.153.203.247 2 10 40565 20081011222606
+72.171.0.141 0 1 55904 
+195.93.21.72 0 1 1156 
+64.40.112.50 1 1 3856 20081020205934
+24.173.210.90 5 5 10221 20081030025302
+82.136.216.21 0 2 117866 
+211.189.224.198 15 75 355771 20081023062445
+67.142.130.40 0 1 58111 
+208.80.194.43 4 4 15424 20081026220416
+24.2.147.250 1 5 179488 20081031190049
+70.49.163.216 10 24 237608 20081019115908
+208.80.194.32 2 2 7712 20081020090346
+208.80.194.55 1 1 3856 20081016154615
+192.197.71.225 3 12 47155 20081008104656
+65.55.109.118 4 4 6868 20081001050209
+24.136.147.154 3 14 219562 20081015073109
+163.230.114.60 0 1 22924 
+195.93.21.68 0 1 11162 
+65.55.110.19 1 1 3856 20081024004939
+75.104.96.58 1 7 4532 20081026184320
+69.230.183.2 7 25 322296 20081021193112
+64.246.165.236 1 6 15985 20081024115009
+98.24.81.215 1 3 62766 20081019222922
+195.93.21.42 0 1 158 
+195.93.21.37 0 1 139 
+69.58.178.28 10 10 18571 20081002092459
+195.221.21.171 1 1 3856 20081002165252
+208.80.194.41 6 6 23136 20081030044543
+208.80.194.53 2 2 7712 20081018171134
+81.169.154.94 6 6 0 20081027050328
+66.77.138.70 1 9 38963 20081010170552
+24.161.102.48 15 69 358518 20081004114752
+24.62.206.92 2 22 55958 20081008213150
+75.127.106.144 1 1 3856 20081030222212
+217.174.203.41 1 1 0 20081017052643
+81.84.27.132 4 12 45197 20081029185347
+194.153.113.23 0 21 0 
+216.118.143.114 3 12 47155 20081019082749
+82.161.231.16 1 1 3856 20081009020027
+86.212.207.7 2 2 7712 20081016110113
+71.197.212.163 1 11 73049 20081023002129
+61.82.9.53 0 1 22924 
+12.182.80.222 9 37 162724 20081015145958
+72.10.101.129 3 24 70976 20081008095738
+72.173.26.148 0 11 16678 
+122.163.254.100 1 1 3856 20081013014806
+67.64.139.99 8 54 195855 20081015233704
+200.63.42.85 2 2 7712 20081024074205
+68.9.155.237 4 24 55968 20081028214930
+220.91.64.67 1 1 3856 20081012161345
+208.80.194.39 2 2 7712 20081010043858
+72.70.34.111 12 31 331321 20081022192137
+76.118.176.93 6 23 155447 20081009205020
+85.193.221.219 1 1 3856 20081030172905
+75.104.96.57 0 9 124592 
+208.111.154.15 3 3 2440 20081028193752
+222.231.42.202 1 1 3856 20081016112734
+66.6.48.3 4 20 85638 20081025070059
+82.99.30.50 1 1 3856 20081021171451
+65.55.232.38 3 3 4553 20081016021443
+68.239.8.116 1 9 38963 20081005010218
+24.91.17.223 15 38 355897 20081022195139
+68.55.188.68 2 23 38968 20081007154308
+59.0.191.250 0 2 45848 
+87.114.0.12 1 1 3856 20081015230209
+67.197.38.148 2 22 55958 20081021145800
+208.80.194.50 2 2 7712 20081020140331
+116.227.181.84 1 1 3856 20081022212431
+195.93.21.70 0 2 7738 
+72.230.110.203 6 24 94310 20081010205212
+208.80.194.31 3 3 11568 20081007134807
+195.93.21.97 0 2 299 
+161.215.18.51 7 52 155665 20081022124808
+205.237.127.155 4 4 0 20081016133846
+82.99.30.33 1 1 764 20081022142301
+4.154.200.194 7 21 144440 20081030185556
+220.181.61.192 2 2 7712 20081026172629
+76.117.168.191 6 32 156887 20081027025018
+208.19.61.240 1 5 990161 20081021112535
+72.24.0.172 3 43 94921 20081003190144
+80.77.80.253 4 4 8873 20081017055127
+74.52.245.146 1 1 3856 20081024233922
+65.55.232.45 3 3 6473 20081026095129
+89.210.53.73 1 1 701 20081012055814
+209.202.18.9 3 13 49435 20081022130723
+195.93.21.39 1 2 4875 20081016140432
+65.55.232.43 1 1 3856 20081026090837
+67.87.26.138 4 12 45197 20081019145011
+195.93.21.65 0 1 125 
+81.220.43.28 1 1 3856 20081015192337
+208.80.192.6 1 1 3856 20081019105346
+65.92.202.80 2 2 7712 20081023234953
+209.53.185.194 3 12 47155 20081008180749
+208.80.194.36 2 2 7712 20081031020542
+208.80.194.28 3 3 11568 20081012142808
+64.246.165.235 0 2 297 
+114.137.148.74 2 2 4551 20081021140934
+195.93.21.8 1 1 5 20081016140451
+71.231.125.149 13 59 294226 20081027004603
+69.205.50.43 11 56 367131 20081026144739
+65.55.232.37 7 7 12402 20081026095846
+208.124.138.206 3 12 47155 20081017140833
+195.93.21.103 0 1 147 
+98.216.170.21 2 22 55958 20081027180441
+82.99.30.15 1 1 3856 20081028184618
+68.114.15.46 1 3 7361 20081004131500
+96.240.203.95 14 58 349517 20081004135201
+220.184.143.247 1 1 701 20081003203535
+85.17.49.65 1 1 3856 20081030113533
+195.93.21.40 0 1 573 
+208.111.154.16 9 9 13013 20081031174533
+142.177.25.44 3 12 47155 20081001083228
+74.5.110.255 1 21 55953 20081015175127
+72.232.203.50 1 1 0 20081005190540
+65.55.110.49 3 3 4553 20081020053747
+209.82.162.26 4 20 155437 20081007232723
+208.80.194.35 2 2 7712 20081022183225
+208.80.194.29 6 6 23136 20081029185727
+24.89.244.139 6 19 229564 20081004172951
+65.55.232.39 4 4 6868 20081019154209
+208.66.193.171 9 9 34704 20081005015507
+63.135.55.117 1 11 54513 20081020142815
+208.88.17.163 1 1 764 20081026015516
+208.80.194.40 2 2 7712 20081027064836
+82.99.30.66 1 1 764 20081030035036
+220.65.167.34 0 1 22924 
+78.137.163.133 16 84 344472 20081028064540
+195.93.21.38 0 1 4388 
+82.99.30.10 1 1 701 20081022142603
+81.153.25.149 2 22 55958 20081020133604
+67.123.170.68 3 14 219562 20081027131000
+123.220.114.235 1 1 3856 20081019014840
+65.55.232.36 3 3 6473 20081014151402
+64.246.165.130 0 1 148 
+208.111.154.26 1 1 981 20081003013311
+208.80.194.33 2 2 7712 20081024103239
+75.104.96.37 4 13 164584 20081026184321
+195.93.21.2 0 1 22924 
+204.196.203.45 3 14 219562 20081031123139
+75.101.216.124 1 1 3856 20081008155412
+129.173.158.196 6 15 52689 20081029131504
+65.112.5.1 5 14 51988 20081010095203
+82.99.30.51 1 1 981 20081022142042
+75.104.96.39 5 15 112896 20081026184352
+195.93.21.100 0 2 300 
+208.80.194.38 1 1 3856 20081028002338
+212.85.115.19 2 2 7712 20081024203946
+64.246.165.237 0 4 2901 
+76.119.243.25 7 25 322296 20081004204643
+195.93.21.71 0 2 1320 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20081001 14 32 112746 7
+20081002 37 83 267375 10
+20081003 12 49 135945 9
+20081004 48 179 1286536 10
+20081005 22 81 385917 8
+20081006 7 36 114496 6
+20081007 17 66 354260 7
+20081008 51 141 337533 11
+20081009 41 68 267883 10
+20081010 26 56 212902 9
+20081011 12 29 102429 5
+20081012 8 26 117455 6
+20081013 21 23 65693 8
+20081014 12 20 67158 8
+20081015 30 144 704081 12
+20081016 13 53 132869 9
+20081017 11 29 106642 7
+20081018 4 4 11568 4
+20081019 31 82 505472 10
+20081020 21 68 222957 11
+20081021 28 100 1614126 14
+20081022 42 119 847914 11
+20081023 19 110 440388 4
+20081024 48 149 650367 10
+20081025 24 41 127615 5
+20081026 37 135 864437 14
+20081027 55 208 1210991 9
+20081028 18 73 272626 9
+20081029 16 42 156609 6
+20081030 56 72 236697 16
+20081031 15 40 487350 7
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 1
+5mn-15mn 8
+0s-30s 227
+15mn-30mn 2
+30s-2mn 15
+2mn-5mn 15
+30mn-1h 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 22
+/ 199 721072 175 139
+/MenuBar.html 115 223100 11 20
+/berrylinks.htm 59 41359 26 14
+/BerryLinksFrame.html 52 150436 7 25
+/info.htm 47 32665 11 7
+/history.htm 46 45126 14 8
+/InfoFrame.html 42 80556 1 7
+/v-web/counter/jcount.cgi 39 195 1 18
+/recipes.htm 39 29796 14 11
+/HistoryFrame.html 35 124320 5 5
+/family/FamilyFrame.htm 1 5058 0 0
+/family/index.htm 1 701 0 0
+/RecipeText.html 26 69550 1 2
+/Muffins.html 29 43181 0 5
+/contactus.html 11 19932 0 0
+/test/ 1 1253 1 1
+/FarmMap.htm 10 7240 4 1
+/Pie.html 11 15576 0 0
+/Sauce.html 9 12618 0 3
+/Cornbread.html 10 15090 0 0
+/formbuilder/web/forms/thanks.htm 2 338 0 1
+/Cake.html 12 19224 1 5
+END_SIDER

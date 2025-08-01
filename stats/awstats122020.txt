@@ -1,0 +1,1972 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 202012 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2537                
+POS_VISITOR 54844               
+POS_DAY 77935               
+POS_DOMAIN 3387                
+POS_LOGIN 3619                
+POS_ROBOT 3774                
+POS_WORMS 4501                
+POS_EMAILSENDER 4632                
+POS_EMAILRECEIVER 4775                
+POS_SESSION 78782               
+POS_SIDER 78975               
+POS_FILETYPES 4910                
+POS_OS 5071                
+POS_BROWSER 5228                
+POS_SCREENSIZE 5811                
+POS_UNKNOWNREFERER 5885                
+POS_UNKNOWNREFERERBROWSER 19566               
+POS_ORIGIN 20016               
+POS_SEREFERRALS 20164               
+POS_PAGEREFS 20331               
+POS_SEARCHWORDS 49573               
+POS_KEYWORDS 49757               
+POS_MISC 2201                
+POS_ERRORS 49848               
+POS_CLUSTER 3475                
+POS_SIDER_404 49997               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20210101000433 5989 1042717 41141420153
+FirstTime 0
+LastTime 20201231193619
+LastUpdate 20210101020903 5989 5848 140 0 0
+TotalVisits 1912                
+TotalUnique 596                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 604                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 57 57 128175 85 87 143528
+1 57 57 136589 59 62 60935
+2 62 72 205030 60 60 67667
+3 100 108 288527 56 57 146187
+4 63 65 167212 116 119 152242
+5 54 70 214038 86 89 240975
+6 50 50 139002 70 79 145129
+7 117 131 447926 55 57 100738
+8 203 222 544356 588 591 999405
+9 167 183 191220 81 82 128377
+10 167 205 580247 63 67 174566
+11 221 241 514450 75 77 131646
+12 119 127 202845 68 79 124289
+13 105 137 325681 91 92 111256
+14 150 150 239204 136 144 144470
+15 124 139 368681 81 87 101892
+16 108 131 725192 86 95 142298
+17 88 160 951945 91 91 103881
+18 128 144 450643 96 104 146385
+19 372 414 475465 86 94 105943
+20 271 332 847837 65 77 117849
+21 122 150 449090 89 90 79342
+22 49 59 195714 112 125 173966
+23 47 62 184077 79 84 141572
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 3001 3466 8973146
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 17
+spider 485 955260 20201231084618 2
+bot[+:,\.\;\/\\-] 442 773283 20201231230544 260
+infobot 406 439069 20201231023832 71
+googlebot 344 905124 20201231214044 97
+yandex 99 230815 20201230023755 46
+cfnetwork 38 0 20201228154840 0
+wordpress 32 0 20201231125333 0
+mail\.ru 30 49282 20201225230000 11
+robot 24 21775 20201230045220 19
+unknown 21 0 20201228102256 21
+no_user_agent 5 21775 20201221095656 0
+slurp 1 4355 20201216050721 0
+python 10 27724 20201231073815 0
+testbot 1 4355 20201217133530 0
+netcraft 8 34840 20201231080022 0
+baiduspider 9 39462 20201220161238 0
+crawl 7 15451 20201230035117 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+php 1177 2595713 0 0
+png 2 0 0 0
+html 1642 1667717 0 0
+jpg 139 4019156 0 0
+htm 182 143567 0 0
+gif 324 546993 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 11
+winxp 17
+winlong 162
+unix 4
+win2000 3
+winnt 325
+winvista 9
+linux 1255
+macosx 531
+win2003 160
+Unknown 797
+win2008 203
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 40
+firefox57.0 2
+msie6.0 2
+chrome 559
+msie4.00 203
+firefox52.0 49
+firefox4.0 3
+firefox18.0 2
+curl 6
+msie6.00 202
+firefox62.0 1176
+msie7.0 3
+firefox3.6.1 2
+msie10.6 1
+msie9.0 32
+firefox79.0 1
+Unknown 40
+firefox11.0 3
+firefox82.0 2
+msie3.00 186
+firefox53.0 9
+firefox40.0 2
+firefox17.0 9
+firefox72.0 10
+msie5.00 182
+msie2.00 211
+firefox45.0 1
+firefox83.0 19
+firefox68.0 1
+firefox33.0 1
+mozilla 51
+firefox81.0 1
+netscape5.0 7
+msie7.00 190
+firefox3.6.28 2
+firefox80.0 1
+firefox3.0.19 1
+firefox3.5 2
+firefox35.0 1
+firefox15.0.1 1
+safari 290
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 216
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2006) 20201216150747
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2009) 20201216150747
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2009) 20201226190217
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2009) 20201229082848
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2006) 20201220092555
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2007) 20201221204644
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2006) 20201227093227
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2006) 20201208193341
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2002) 20201231142710
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2007) 20201224191307
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2002) 20201231142748
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2006) 20201229084226
+ZoomInformation_Bot 20201212210809
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2004) 20201213200926
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2002) 20201213195055
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2007) 20201222193600
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2009) 20201231142720
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2009) 20201217202122
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2007) 20201230210122
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2007) 20201226192129
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2002) 20201216150755
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2006) 20201227194656
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2004) 20201222195010
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2009) 20201211184930
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2007) 20201230210134
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2004) 20201231143050
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2007) 20201230085233
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2002) 20201224191307
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2009) 20201220203932
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2006) 20201229081825
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2004) 20201228125740
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2004) 20201221074555
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2007) 20201227095409
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2002) 20201229193014
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2006) 20201230081537
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2009) 20201218211620
+Mozilla/5.0_(compatible;_Dataprovider.com) 20201222135638
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2007) 20201212200303
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2007) 20201226185938
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2006) 20201229192904
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2006) 20201230084613
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2004) 20201212201204
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2009) 20201207202147
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2004) 20201230205808
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2009) 20201218090347
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2004) 20201214190901
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2004) 20201227200756
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2004) 20201230084713
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2006) 20201229082511
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2009) 20201223080647
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2009) 20201229191455
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2009) 20201215093431
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2004) 20201227194656
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2006) 20201218114341
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2009) 20201223193123
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2002) 20201225202953
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2004) 20201218211543
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2002) 20201213194618
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2006) 20201229193706
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2007) 20201229082221
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2004) 20201230084108
+Mozilla/5.0_(compatible;_Domains_Project/1.2.9;__https://domainsproject.org) 20201210223345
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2006) 20201229081721
+GuzzleHttp/6.5.5_curl/7.47.0_PHP/7.4.12 20201221221032
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2002) 20201220204343
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2004) 20201221192422
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2006) 20201227194842
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20201212205715
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2004) 20201219102313
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2004) 20201219105459
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2002) 20201227094903
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2004) 20201221192317
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2006) 20201225195940
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2006) 20201227093307
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2004) 20201229082306
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2004) 20201220092657
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2002) 20201230081934
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2007) 20201222082611
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2006) 20201201121849
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2009) 20201227195855
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2002) 20201231143419
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2009) 20201217101056
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2009) 20201225203035
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2007) 20201216150755
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2004) 20201225200206
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2002) 20201224093248
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2002) 20201228195944
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2002) 20201222092041
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2007) 20201220091842
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2009) 20201225203030
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2007) 20201229191836
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2002) 20201227195353
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2006) 20201229083702
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2009) 20201228132205
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2002) 20201218091831
+node-fetch/1.0_(_https://github.com/bitinn/node-fetch) 20201210000850
+Mozilla/5.0_(compatible;_intelx.io_bot__https://intelx.io) 20201222164923
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2007) 20201226190414
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2002) 20201221193527
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2007) 20201230210134
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2007) 20201230084109
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2004) 20201226112546
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2002) 20201231150257
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2004) 20201211112822
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2009) 20201231142749
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2006) 20201214190918
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2007) 20201227195352
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2006) 20201222194257
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2007) 20201217202122
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2009) 20201226192130
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2006) 20201230084624
+curl/7.35.0 20201222142232
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2004) 20201224095103
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2002) 20201218210925
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2006) 20201224092405
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2007) 20201227195603
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2009) 20201219192724
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2009) 20201218085624
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2006) 20201220091841
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2009) 20201231142708
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2009) 20201223192556
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2004) 20201230084222
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2002) 20201230084648
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2002) 20201226113016
+facebookexternalua 20201208075103
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2004) 20201227095340
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2009) 20201228132110
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2004) 20201230193657
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2009) 20201220092632
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2002) 20201226190235
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2009) 20201220092908
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2006) 20201225200206
+Embarcadero_URI_Client/1.0 20201231192827
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2002) 20201228200000
+Go-http-client/1.1 20201228125815
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2004) 20201226192238
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2004) 20201219192010
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2007) 20201224192026
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2006) 20201225104610
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2007) 20201229083716
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2002) 20201222194903
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2006) 20201220204930
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2006) 20201218210927
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2002) 20201204185914
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2007) 20201227195841
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2006) 20201227194656
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2002) 20201231143051
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2002) 20201228195944
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2002) 20201222193826
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2006) 20201225080531
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2006) 20201218092210
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2007) 20201228125740
+Mozilla/5.0_(compatible;_ips-agent) 20201228102259
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2007) 20201226112215
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2009) 20201228195411
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2004) 20201231144002
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2006) 20201208193251
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2007) 20201217202120
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2002) 20201230210452
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2007) 20201223193826
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2007) 20201230084108
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2007) 20201230210138
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2002) 20201221192636
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2004) 20201228195411
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2006) 20201231142842
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2004) 20201218211544
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2007) 20201223192212
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2009) 20201213195523
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2007) 20201219102257
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2007) 20201228195943
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2009) 20201227195215
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2009) 20201231142727
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2002) 20201226111121
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2006) 20201227094903
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2009) 20201226185937
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2004) 20201231142711
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2004) 20201230084614
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2004) 20201221075330
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2009) 20201229083646
+Mozilla/5.0_Firefox/35.0 20201216234602
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2006) 20201229191142
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2006) 20201227093426
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2009) 20201223193123
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2006) 20201223192212
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2009) 20201230210208
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2004) 20201229191837
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2007) 20201222193600
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2002) 20201228132103
+Mozilla/5.0 20201231064334
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2007) 20201230210349
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2006) 20201229083642
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2007) 20201228200721
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2004) 20201227094844
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2004) 20201230210321
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2007) 20201228195925
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2007) 20201228132242
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2007) 20201213200812
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2009) 20201231150257
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2009) 20201228200027
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2002) 20201213200416
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2002) 20201213111544
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2007) 20201223193238
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2004) 20201228130839
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2004) 20201226111707
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2006) 20201230081345
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2006) 20201210114228
+AngleSharp/0.14.0.0 20201216211405
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2006) 20201227095201
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2009) 20201224194210
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2002) 20201231143112
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2009) 20201223193124
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2002) 20201222194257
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2002) 20201216150747
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2007) 20201219192748
+Magic_Browser 20201211132750
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2002) 20201229081721
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 8
+ZoomInformation_Bot 20201212210809
+Embarcadero_URI_Client/1.0 20201231192827
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20201212205715
+AngleSharp/0.14.0.0 20201216211405
+facebookexternalua 20201208075103
+Go-http-client/1.1 20201228125815
+node-fetch/1.0_(_https://github.com/bitinn/node-fetch) 20201210000850
+Magic_Browser 20201211132750
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 1573 1587
+From1 8 8
+From2 68 69
+From3 1193 1193
+From4 159 609
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 2
+google 67 68
+yahoo 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 619
+https://coronavirus-inform.ru 10 10
+https://tidenstudio.com 9 9
+https://www.tsekhovik.com.ua/memorialnaya-skulptura.html 9 9
+https://ritual.net.ua/uslugi/krematsiya.html 9 9
+http://artlife.rv.ua 9 9
+http://uzinform.com.ua/index.php 9 9
+https://vauto.pro 9 9
+https://velesritual.com.ua/cremation.html 9 9
+https://pamjatnik.com.ua/ritualnaja-productsia/exclusive-memorial 9 9
+https://voltik.kz 8 8
+https://clinicgarant.ru/kodirovanie-ot-alkogolizma/ 1 1
+https://spb-pansion.ru/pansionat-vyborg/ 1 1
+https://clinicgarant.ru/kodirovanie-ot-alkogolizma/po-gorodam/hadyzhensk/ 1 1
+https://ri.dp.ua 2 2
+https://realty-konsult.ru 5 5
+https://simonswindows.com/2020/03/10/house-window-washing/ 1 1
+https://propansionaty.ru/pyatigorsk/dobro-pt/ 1 1
+https://invoice36.ru/buhgalterskoe-soprovozhdenie-ooo 1 1
+https://www.perevod24.com 1 1
+https://uzvo.ru/catalog/dozatory_dlya_fasovki/dozirovanie-v-meshki-big-beg/ 1 1
+https://manekens.ru/katalog/manekeny/tsvetnyye/ 1 1
+https://nissan-auto.in/2019/09/14/vse-o-variatore-nissan-murano/ 1 1
+https://o2life.ru 1 1
+https://cleaningservices.kiev.ua 1 1
+https://coronavirus-control.ru/latest-news/ 1 1
+https://rg-gaming.ru 2 2
+https://loancards.online/100days-alfabank/ 2 2
+https://vetamed.ru 1 1
+https://veselyiturist.ru 1 1
+https://toyota-cars.info 1 1
+https://woplan.net 2 2
+https://manekens.ru/katalog/vitrinistika/oformlenie-zala/gotovye-kompozicii/ 2 2
+https://nizniynovgorod.dienai.ru 1 1
+https://priliv.com.ua 2 2
+https://spb-pansion.ru/medicine/uhod-za-tyazhelobolnymi/ 1 1
+https://clinicgarant.ru/vyvod-iz-zapoya-v-stacionare/ 1 1
+https://ryazan.dienai.ru 2 2
+https://polotsk-portal.ru 1 1
+https://malinca.ru 1 1
+https://stop-zavisimost.com/vyvod-iz-zapoya-brovary/ 1 1
+https://freepesni.site 1 1
+https://onlikassa.ru 4 4
+https://kompleksnoe-zdorovie.ru/%d1%82%d1%80%d0%b5%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bf%d0%be%d1%85%d1%83%d0%b4%d0%b5%d0%bd%d0%b8%d1%8f/ 1 1
+https://dietabez.ru/dlya-pohudeniya/bananovaya-dieta-dlya-pohudeniya-kogda-dopustima-i-kak-pravilno-soblyudat.html 1 1
+https://ivanovo.dienai.ru 2 2
+https://ekobatarei.ru/category/dlya_doma 1 1
+https://loancards.online/no-reference/ 1 1
+http://gubernya63.ru/culture/theaters/ 1 1
+https://needmana.com 2 2
+https://noutboouk.ru/category/domashniy-noutbuk/ 1 1
+https://www.perevod24.com/pismennyj-perevod 1 1
+https://manekens.ru/katalog/veshalki/ 1 1
+https://help-insects.ru/uslugi/dezinfektsiya/dezinfektsiya-avtotransporta/ 1 1
+https://kirov.dienai.ru 1 1
+https://rest-zaim.ru/loan_term/7-dney/ 1 1
+https://kupime.kz/uslugi/ 1 1
+https://vse-pro-bmw.info/bmw-x6-mercedes-benz-g-class/ 1 1
+https://dezcenternsk.ru 4 4
+https://postroitbanju.ru 1 1
+https://toyota-cars.info/2020/05/03/toyota-yaris-2018-2019/ 1 1
+https://elkivastane.kz 4 4
+https://qubolos.ru/category/promyshlennye-filtry-ochistki-vody/ 2 2
+https://sochi.melanikalab.ru 1 1
+https://get-driver.ru/sochi 1 1
+https://agusya.com.ua/magazin/kolybel-kacheli-ukachivayushchie-tsentry 1 1
+https://www.zlatvrata.ru 4 4
+https://wega55.ru/informaczionnyie-stendyi 1 1
+https://noutboouk.ru/category/obzor-radar-detektora/ 1 1
+https://toyota-cars.info/amp/2019/12/02/toyota-urban-cruiser/ 1 1
+https://coffeetee.ru/2019/06/27/luchshie-10-kofeen-v-nju-jorke/ 1 1
+https://coffeetee.ru/2019/03/18/kofe-kapuchino-sostav-vidny-i-recepty/ 1 1
+https://sochi.melanikalab.ru/mikrotokovaya-terapiya/ 1 1
+https://skachat-muzyka.mobi 1 1
+https://ekobatarei.ru/category/sdelaj_sam 1 1
+https://turboseo.net.ua/cena-seo-prodvigeniya.htm 8 8
+https://nlpsychology.kz/treningi-po-psihologii/eriksonovskij-gipnoz/ 2 2
+https://clinic-ultra.ru/lechenie-zapoya/ 1 1
+https://spb-pansion.ru/rehab/artrit/ 1 1
+https://mebel-trade.su/svoimi-rukami/ 1 1
+http://tv-express.ru/arhiv-vypuskov-novostej 1 1
+https://propansionaty.ru/doma-dlya-prestarelyh/mineralnye-vody/ 1 1
+https://metaphysican.com/dom/ 1 1
+https://coffeetee.ru/2019/03/21/regiony-vyrashhivanija-kofe/ 1 1
+https://fabcred.ru 4 4
+https://kompleksnoe-zdorovie.ru/%d0%b0%d0%ba%d1%81%d0%b5%d1%81%d1%81%d1%83%d0%b0%d1%80%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b5%d0%b3%d0%b0/ 2 2
+https://advpalata.ru/nashi-uslugi/nalogovoe-pravo.html 1 1
+https://vse-pro-bmw.info/novyj-bmw-x2-samyj-protivorechivyj-krossover/ 1 1
+https://mp3mix.online 1 1
+https://get-driver.ru/didi-kyrgan 1 1
+https://spb-pansion.ru/medicine/pansionat-dlya-slepyh/ 1 1
+https://stravopys.com 3 3
+https://womanem.com 1 1
+https://window-10.ru 3 3
+https://manekens.ru/katalog/manekeny/zhenskie/zhenskiye-sharnirnyye/ 1 1
+https://ruspoll.ru 4 4
+https://dietabez.ru/pri-saharnom-diabete/saharnyy-diabet-u-beremennyh-dieta-kak-osnova-lecheniya.html 1 1
+https://coronavirus-control.ru/simptomy/ 1 1
+https://ergohaus.ru/catalog/steklyannye-kryshi 3 3
+https://coffeetee.ru/2020/02/17/kofe-pohudeniya-minceur/ 1 1
+https://pravosovetnic.ru 3 3
+https://bystik.net/g20111704-zhenskie-trusy-bolshih 1 1
+https://kozhnye.ru 3 3
+https://manekens.ru/katalog/manekeny/lezhachiye/ 1 1
+https://kompleksnoe-zdorovie.ru 2 2
+https://spektr-clinic.ru 1 1
+https://lawsexp.com 4 4
+https://maxmp3.site 1 1
+https://tvoidrug.com 2 2
+https://wega55.ru/produkcziya 2 2
+https://pansionat-seasons.ru/uslugi/reabilitaciya/posle-insulta-sochi/ 4 4
+https://komputers-best.ru/kompyuternye-uslugi-it 1 1
+https://pansionat-seasons.ru/uslugi/medicine/uhod-za-onkobolnymi-sochi/ 1 1
+https://freelancehack.ru 4 4
+https://top-znakomstva.su 3 3
+http://dab-info.ru 4 4
+https://nissan-auto.in/2019/12/14/sravnenie-almera-klassik/ 1 1
+https://sochi.melanikalab.ru/biorevitalizatsiya/ 2 2
+https://nlpsychology.kz/treningi-po-psihologii/art-therapy/ 1 1
+https://ri.dp.ua/product/lending/ 1 1
+https://postroitbanju.ru/vnutrennyaya-otdelka 3 3
+https://zaokotak.ru/frukty-yagody/kak-pravilno-vybrat-i-hranit-orehi.html/ 1 1
+https://sochi.melanikalab.ru/uvelichenie-gub/ 1 1
+https://music-mp3.xyz 1 1
+https://zaokotak.ru/ovoschi-zelen/kak-xranit-chesnok-vse-sposoby-i-sekrety.html/ 1 1
+https://bymosque.ru 2 2
+https://malinaexpert.ru/kak-samomu-vyrastit-malinu-semyan/ 1 1
+http://rupolitshow.ru/otkrytyj-efir 1 1
+https://inzuro.ru/partner/alfabank/ 1 1
+https://dietabez.ru/pri-podagre/lechenie-podagry-narodnymi-sredstvami-simptomy-zabolevaniya-girudoterapiya-dieticheskoe-pitanie-i-retsepty-netraditsionnoy-meditsiny.html 1 1
+https://booktube.ru 3 3
+https://autorazborka.kiev.ua 3 3
+https://krymmedtrans.ru 2 2
+https://lbuckshee.com/forum/shoping-moda/vzimootnosheniya/ 2 2
+https://novokuzneck.dienai.ru 1 1
+https://www.svoimi-rukamy.com 1 1
+http://telik.online 1 1
+https://spb-pansion.ru 1 1
+https://get-driver.ru/nn 1 1
+https://kupime.kz/moda-i-stil/odezhda/ 1 1
+https://vapp.group/catalog/parts 3 3
+https://rest-zaim.ru/loan_getting/kontakt/ 2 2
+https://polotsk-portal.ru/sport/ 1 1
+https://www.perevod24.com/ustnyj-perevod 2 2
+https://newssome.ru 2 2
+https://kursk.dienai.ru 2 2
+https://coffeetee.ru/2020/01/07/kofe-chon-lyuvak/ 1 1
+https://mp3disc.site 1 1
+https://nissan-auto.in/2020/07/02/otzyv-nissan-atlas/ 1 1
+https://domsoveti.ru 2 2
+https://turvpolshu.ru 4 4
+https://sportsfan.ru/standings-vtb-united-league.html 1 1
+https://help-insects.ru 1 1
+https://bystik.net/g85285118-byustgalter-chashka 1 1
+https://help-insects.ru/insect_repellent/stroitelnye-ploshchadki/ 1 1
+http://worldtranslation.org/news/9-literature/ 1 1
+https://help-insects.ru/uslugi/deratizatsiya/unichtozhenie-myshey/ 1 1
+https://toyota-cars.info/2019/10/15/tojota-kamri-2006-2009-goda-obzor-preimushhesta-i-nedostatki/ 1 1
+https://magnitogorsk.dienai.ru 2 2
+https://saryarkatour.kz 5 5
+https://all-my-services.com/sochi/remont-stroitelstvo/santekhnika/santehnik 1 1
+https://ri.dp.ua/product/premium-service-for-shop/ 4 4
+https://toyota-cars.info/2019/11/26/toyota-supra/ 1 1
+https://spb-pansion.ru/rehab/ 1 1
+https://law-enc.net 6 6
+https://get-driver.ru/rstnadonu 1 1
+https://kurgan.dienai.ru 4 4
+https://vetamed.ru/kodirovka-ot-alkogolya/ 1 1
+https://pansionat-kyiv.com.ua/medicine/uhod-za-bolnymi-dementsiej/ 2 2
+https://bystik.net/g20111708-zhenskie-trusy-srednih 1 1
+https://electricdoma.ru/category/bytovye-elektropribory/ 2 2
+https://stop-zavisimost.com/vyvod-iz-zapoya-borispol/ 1 1
+https://glavgeo.ru 3 3
+https://ergohaus.ru/catalog/vhodnye-dveri 2 2
+https://narkolog-madeira.ru/vyvedenie-iz-zapoya/ 1 1
+https://veselyiturist.ru/catalog/tury-po-stranam/tury-v-tanzaniyu/ 2 2
+https://o2life.ru/apparaty-dlya-ventilyatsii-legkikh/ 1 1
+https://aromagolik.kz/muzhskoy-parfyum/ 3 3
+https://apple-tree.com.ua 4 4
+https://gamebattlegrounds.ru 4 4
+https://spektr-clinic.ru/kodirovka-ot-alkogolya/ 1 1
+https://stop-zavisimost.com/vyzov-narkologa/ 1 1
+https://avtovykup-24.ru 2 2
+https://www.bnkomi.ru/data/relize/117640/ 3 3
+https://needmana.com/wow-gold/buy-sunwell-frosthold-wotlk-gold/ 1 1
+https://kompleksnoe-zdorovie.ru/%d0%bf%d0%be%d0%bb%d1%8c%d0%b7%d0%b0-%d0%b1%d0%b5%d0%b3%d0%b0/ 1 1
+https://vyrashhivanie-iz-semyan.ru 2 2
+https://dtp-avarii.ru 3 3
+https://redmetsplav.ru 4 4
+https://stop-zavisimost.com/lechenie-narkomanii-korosten/ 1 1
+https://agusya.com.ua 3 3
+https://malinaexpert.ru/napitki-malinoj/ 1 1
+https://mosad.online 4 4
+http://ekobatarei.ru 1 1
+https://loancards.online/free-service/ 1 1
+https://kompleksnoe-zdorovie.ru/%d1%80%d0%b0%d1%84%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b5-%d0%bf%d1%80%d0%be%d0%b4%d1%83%d0%ba%d1%82%d1%8b/ 1 1
+https://pravda-o-coronaviruse.ru 5 5
+https://mifepristone24.site 4 4
+https://propansionaty.ru/reabilitacionnye-centry/nalchik/ 1 1
+https://supercoloring.biz/bravo-stars 1 1
+https://toyota-cars.info/amp/2020/02/04/toyota-verso-2009-2012/ 1 1
+https://pskov.dienai.ru 3 3
+https://ua-jerelia.com/catalog.php 2 2
+https://mistymag.ru 1 1
+https://inspina.ru 4 4
+https://bestpesnya.xyz 1 1
+https://spektr-clinic.ru/reabilitaciya/ 1 1
+https://nissan-auto.in 1 1
+https://krymmedtrans.ru/perevozka-iz-bolnitsy-domoj/ 1 1
+https://narkolog-madeira.ru/narkomaniya/kodirovanie/ 1 1
+https://dietabez.ru/pri-gepatite/dieta-pri-zhirovom-gepatoze-osnovnye-printsipy-sostavleniya-menyu-ratsion-na-nedelyu-i-retsepty.html 1 1
+https://o2life.ru/poleznye-tovary/ 1 1
+https://propansionaty.ru/essentuki/dobro-es/ 1 1
+http://pesni-mp3.top 1 1
+https://wowmusic.site 1 1
+https://zaokotak.ru/sousy-spetsii/hranit-hrenovinu.html/ 1 1
+https://tula.dienai.ru 2 2
+https://vse-pro-bmw.info/o-parametrah-razboltovki-koles-na-bmv-bmw/ 1 1
+https://zaokotak.ru/produkty/xoroshij-vopros-kak-xranit-xleb.html/ 1 1
+https://ritual.net.ua 1 1
+https://uzvo.ru/catalog/vesy_avtomobil_nye/avtomobilnye-vesy-vityaz/ 2 2
+https://clinicgarant.ru/vyvod-iz-zapoya-na-domu/po-gorodam/primorsko-ahtarsk/ 1 1
+https://avrspb.ru 8 8
+https://ulyanovsk.dienai.ru 2 2
+https://blog-invest.online 4 4
+https://dietabez.ru/pri-saharnom-diabete/salaty-pri-saharnom-diabete-2-tipa-poshagovye-retsepty-i-rekomendatsii.html 1 1
+https://gidroprochistka52.ru 3 3
+https://www.realgres.ru/catalog/stupeni_22.html 1 1
+https://bystik.net 3 3
+https://spektr-clinic.ru/kodirovanie/podshivka-ot-alkogolizma/ 2 2
+http://teledays.net 4 4
+https://sportsfan.ru/tablicy-i-rezultaty-po-futbolu/standings-of-fnl.html 1 1
+https://idolstore.net 2 2
+https://coronavirus-control.ru/polozhitelnyj-test-na-koronavirus/ 1 1
+https://kupitoo.com.ua 1 1
+https://veselyiturist.ru/catalog/tury-po-stranam/tury-na-maldivy-maldivskie-ostrova/ 2 2
+https://propansionaty.ru/mahachkala/vdohnovenie/ 1 1
+https://malinaexpert.ru/uhod-za-malinoj-do-vo-vremja-cvetenija/ 1 1
+https://xn-----7kcodbeuflg7a8aiyj7m.xn--p1acf/articles/credit-card-0-2020 2 2
+https://k-ti.ru 4 4
+https://k-ti.ru/konveyer-vintovoy/ 1 1
+https://dontimes.news/policy-ukraine/ 1 1
+https://veselyiturist.ru/catalog/tury-po-stranam/tury-v-oae/ 1 1
+https://clinic-ultra.ru/lechenie-narkomanii/detoksikaciya/ 1 1
+https://komputers-best.ru/ustanovka-windows 1 1
+https://ua-jerelia.com/registration.php 1 1
+https://k-ti.ru/konveyer-lentochnyy/ 1 1
+https://loancards.online/no-rejection/ 2 2
+https://decor-of-today.com/catalog/mebel/stulya_skami/stulya/loft_chairs/ 7 7
+https://noutboouk.ru/category/noutbuki-acep/ 2 2
+https://needmana.com/wow-gold/tauriwow-crystalsong-x1-7/ 1 1
+https://sportsfan.ru/tablicy-i-rezultaty-po-futbolu/chempionat-uzbekistana-po-futbolu.html 1 1
+https://enresurs24.ru 4 4
+https://o2life.ru/kislorodnoe-oborudovanie/ 1 1
+https://nissan-auto.in/2019/11/16/obzor-nissan-rogue-nissan-rog-2016-2017-goda/ 1 1
+https://chistayrabota.ru 1 1
+https://vapp.group 1 1
+https://damoney.ru 3 3
+https://nahera.site 3 3
+https://mobilemp3.top 1 1
+https://kupime.kz/elektronika/ 1 1
+https://vse-pro-bmw.info/bmw-7-e32/ 1 1
+https://cleaningservices.kiev.ua/uborka-kvartir-v-kieve 1 1
+http://worldtranslation.org/en/ 1 1
+https://uadiplomy.com 3 3
+https://manekens.ru/katalog/vitrinistika/oformlenie-vitrin/svetyashiesya-figury/ 1 1
+https://fandbox.ru 4 4
+https://qubolos.ru/category/ochistnye-hozyajstvenno-bytovyh-stochnyh-vod/ 1 1
+https://lbuckshee.com/forum/shoping-moda/ya-mama/ 1 1
+https://mp3-muzyka.mobi 1 1
+https://vse-pro-bmw.info/bmw-x5-mercedes-ml/ 1 1
+https://ax4.ru 1 1
+https://pansionat-kyiv.com.ua/medicine/uhod-za-onkobolnymi/ 1 1
+https://awtolub.ru 4 4
+https://mebel-trade.su 5 5
+https://oteplicah.ru 4 4
+https://zaokotak.ru/produkty/srok-godnosti-i-pravila-hranenija-kolbasy.html/ 1 1
+https://sochi.dienai.ru 3 3
+https://lodki-pvh.com.ua 3 3
+https://needmana.com/wow-gold/vanilla-gaming-gold/ 2 2
+https://oteplicah.ru/category/stroitelstvo/iz-polikarbonata 1 1
+https://piteika.com 5 5
+https://www.stroysmi.ru/blagoustrojstvo/ruberoid-vostrebovannyj-v-stroitelstve-material/ 1 1
+https://propansionaty.ru/stavropol/yutpansion/ 1 1
+https://chartmp3.top 1 1
+http://tokshow.online 3 3
+https://asbh.ru 3 3
+https://kyiv.media 8 8
+https://o2life.ru/kislorodnye-bary/ 1 1
+https://laminat-profi33.ru 4 4
+https://pansionat-seasons.ru/armavir-dom/ 1 1
+https://yalta.dienai.ru 2 2
+https://surgut.dienai.ru 2 2
+https://coronavirus-control.ru/test-antitela/ 1 1
+https://get-driver.ru/ekb 1 1
+https://noutboouk.ru/category/noutbuki-sony/ 1 1
+https://foiz.ru 6 6
+https://help-insects.ru/uslugi/dezinsektsiya/unichtozhenie-blokh/ 1 1
+https://zaokotak.ru/ovoschi-zelen/kak-hranit-belye-griby-svezhye-sushennye-marinovanye-sroki-uslovija.html/ 1 1
+https://o2life.ru/medicinskaya-tehnika/ 1 1
+https://narkolog-madeira.ru 1 1
+https://big-data.dev 3 3
+https://uzvo.ru/catalog/dozatory_dlya_fasovki/dozator-dlya-fasovki-v-big-begi-s-nizhnim-vzveshivaniem/ 1 1
+http://rupolitshow.ru/exo-moskvy-osoboe-mnenie-2016.html 1 1
+https://avia.bet 2 2
+https://ergohaus.ru/catalog/zimnie-sady-oranzherei-terrasy 1 1
+https://dapsi.com.ua/g61675226-salyuty-fejerverki 3 3
+https://vetamed.ru/vyvod-iz-zapoya-na-domu/ 2 2
+https://novgorod.dienai.ru 1 1
+https://l.facebook.com 1 1
+https://s-d.com.ua 1 1
+https://samara-comfort.ru 4 4
+https://samgarant.tiu.ru 3 3
+http://cdqbx.pzcklife.net/blog/11141932/view/ 1 1
+http://rupolitshow.ru/voskresnoe-vremya 1 1
+https://noutboouk.ru/category/igrovoy-noutbuk/ 1 1
+https://inzuro.ru/osago/nissan/x-trail/ 1 1
+https://toyota-cars.info/2019/10/07/obzor-toyota-corolla-2006-2010-goda/ 1 1
+https://wega55.ru/fasadnyie-tablichki 1 1
+http://oliaus.ru 1 1
+https://pansionat-kyiv.com.ua/medicine/uhod-za-bolnymi-alcgeymerom/ 2 2
+https://pansionat-kyiv.com.ua 3 3
+https://nlpsychology.kz/treningi-po-psihologii/manipulator/ 1 1
+https://zaokotak.ru/frukty-yagody/finiki-kak-hranit.html/ 1 1
+https://kupime.kz/moda-i-stil/odezhda/zhenskaya-odezhda/ 1 1
+https://toyota-cars.info/2020/02/02/obzor-toyota-hilux-2018-2019/ 1 1
+https://nlpsychology.kz/treningi-po-psihologii/mezhdunarodnaya-programma-podgotovki-kouchej/ 1 1
+https://coronavirus-control.ru/chto-delat-esli-zabolel-koronavirusom/ 2 2
+https://qubolos.ru/category/nasosnye-stanczii-qubo/ 1 1
+https://partymp3.site 1 1
+https://nahera.ru 3 3
+https://clinicgarant.ru/vyvod-iz-zapoya-na-domu/po-gorodam/dagomys/ 2 2
+https://invoice36.ru/vosstanovlenie-buhgalterskogo-uceta 1 1
+https://help-insects.ru/uslugi/dezodoratsiya/ 2 2
+https://www.stroysmi.ru/novosti/tri-osobo-znachimyh-obekta-vveli-v-tsentre-stolitsy/ 1 1
+https://sochi.melanikalab.ru/obertyvanie/ 1 1
+https://vetamed.ru/kodirovanie-ot-alkogolizma/vshivanie-esperal/ 1 1
+https://met77.ru 8 8
+http://worldtranslation.org/news/15-politics/ 1 1
+http://worldtranslation.org/news/19-health/ 1 1
+https://www.realgres.ru/profiles/profil/profil-iz-hromirovannoj-latuni/ 1 1
+https://get-driver.ru/omsk 1 1
+https://ua.carivka.com.ua 3 3
+https://dienai.ru 3 3
+https://toyota-cars.info/amp/2020/05/27/toyota-vios-2016-2017/ 1 1
+https://itech.co.ua 4 4
+https://inzuro.ru/strahovanie-ipoteki/ 1 1
+https://inzuro.ru/osago/saratovskaya/ 1 1
+https://malinaexpert.ru/pjat-luchshih-sortov-remontantnoj-maliny/ 1 1
+https://www.realgres.ru/profiles/profil/profil-iz-latuni/ 1 1
+https://findmerr.com 1 1
+https://sport-fits.ru 4 4
+https://puzanet.net 5 5
+https://supercoloring.biz/cats-cats-and-kittens 2 2
+https://komputers-best.ru/ustanovka-i-nastrojka-3g-4g-antenny 1 1
+https://ergohaus.ru 2 2
+https://mdpu.org.ua 6 6
+https://sochi.melanikalab.ru/konturnaya-plastika/korrekciya-nososlioznoy-borozdy/ 1 1
+https://www.sxn.io 3 3
+http://biorent.ru 1 1
+https://stop-zavisimost.com/lechenie-narkomanii-krivoj-rog/ 1 1
+https://dietabez.ru/pri-problemah-s-kishechnikom/dieta-bolnyh-pri-vospalenii-kishechnika-pravilnye-retsepty.html 1 1
+https://torgkomplekt.ru/uslugi/torgovoe-oborudovanie-dlya-magazinov-aksessuarov/ 1 1
+https://erikaretouch.com 5 5
+https://mhp.ooo 1 1
+http://pbie.wzhek.com/blog/11141932/view/ 1 1
+https://propansionaty.ru/pansionaty-dlja-pozhilyh/sochi/ 1 1
+https://krymmedtrans.ru/perevozka-v-pansionat/ 1 1
+https://komputers-best.ru/remont-noutbukov 1 1
+http://rupolitshow.ru/vesti-v-20-00.html 1 1
+https://simonswindows.com/2020/01/12/outdoor-cleaning-service/ 1 1
+https://murmansk.dienai.ru 2 2
+http://worldtranslation.org/news/7-art/ 1 1
+https://promoiogorod.ru 1 1
+https://zaokotak.ru/produkty/kak-pravilno-xranit-med-sovety-pchelovodov.html/ 1 1
+https://torgkomplekt.ru/katalog/korziny/ 1 1
+https://www.realgres.ru/profiles/profil/profil-iz-nerzaveusej-stali/ 1 1
+https://all-my-services.com 3 3
+https://propansionaty.ru/doma-dlya-prestarelyh/sochi/ 1 1
+https://postroitbanju.ru/service-category/krasnodar 1 1
+https://postroitbanju.ru/service-category/moskva 1 1
+https://workez.ru 5 5
+https://all-my-services.com/barnaul/remont-stroitelstvo/santekhnika 2 2
+https://sochi.melanikalab.ru/lipolitiki/ 1 1
+http://worldtranslation.org/news/13-science-technology/ 1 1
+https://k-ti.ru/zatvor/ 1 1
+https://malinaexpert.ru/zhelejnye-konfety-maliny/ 1 1
+http://best-rupesni.com 1 1
+https://habautostroy.ru 3 3
+https://mp3mnogo.site 1 1
+https://coffeetee.ru/category/sorta-kofe/ 1 1
+https://ocarsharinge.ru 1 1
+https://uzvo.ru/catalog/platformennye_vesy/platformennye_vesy_iz_nerzhaveyuschey_stali/ 1 1
+http://bcqh.niuting.org/blog/11141932/view/ 1 1
+https://dietabez.ru 2 2
+https://k-ti.ru/nestandartnoe-oborudovanie/ 1 1
+https://darbe.ru 2 2
+https://nlpsychology.kz/treningi-po-psihologii/nlp-praktik/ 1 1
+https://www.realgres.ru/catalog/finfloor_29.html 1 1
+https://shoustar.com 4 4
+https://bystik.net/g84603792-byustgalter-chashka 1 1
+http://advoka-t.ru/vosstanovleniye-dokumentov 1 1
+https://narkolog-madeira.ru/vyvod-iz-zapoya/lechenie/ 1 1
+https://ekobatarei.ru/category/osveshhenie 1 1
+https://pravosovetnic.ru/bankruptcyofindividuals 1 1
+https://pipeplast.com.ua 4 4
+https://qubolos.ru/category/shkafy-upravleniya/ 1 1
+https://kompleksnoe-zdorovie.ru/%d0%ba%d0%b0%d0%ba-%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d1%81%d1%82%d0%b0%d0%bb-%d0%b1%d0%be%d1%8f%d1%82%d1%8c%d1%81%d1%8f-%d0%bf%d1%80%d0%b8%d0%b7%d1%80%d0%b0%d0%ba%d0%be%d0%b2/ 1 1
+https://kupime.kz/detyam/ 1 1
+https://belgorod.dienai.ru 3 3
+https://express-zaem.ru/offers/mikrozaymy/ 4 4
+https://qwertysh.ru 1 1
+https://needmana.com/shop/ 1 1
+https://tri-ieroglifa.ru 3 3
+https://clinicgarant.ru 1 1
+https://get-driver.ru/yandex-taxi-kirov 1 1
+https://komputers-best.ru/remont-kompyuterov 2 2
+http://worldtranslation.org/news/24-psychology/ 2 2
+https://oteplicah.ru/category/vyrashchivanie/yagody 1 1
+https://spb-pansion.ru/medicine/varikoz/ 1 1
+https://aromagolik.kz/zhenskiy-parfyum/ 2 2
+https://nissan-auto.in/2019/08/07/nissan-almera-2017-test-drajv-videoobzor/ 1 1
+https://kompleksnoe-zdorovie.ru/%d0%ba%d1%83%d1%80%d0%b5%d0%bd%d0%b8%d0%b5/ 1 1
+https://spb-pansion.ru/pansionat-tihvin/ 1 1
+https://openoblokah.ru 3 3
+https://mp3top.site 1 1
+https://clinicgarant.ru/vyvod-iz-zapoya-na-domu/po-gorodam/timashevsk/ 1 1
+https://maykop.dienai.ru 2 2
+https://kupime.kz 2 2
+https://xn-----7kcodbeuflg7a8aiyj7m.xn--p1acf 6 6
+https://uproshenka.online 3 3
+https://uzvo.ru/catalog/dlya_vzveshivaniya_zhivotnyh/podvesnaya-kletka/ 1 1
+https://oteplicah.ru/category/vidy-teplits 1 1
+https://narkolog-madeira.ru/narkomaniya/ 1 1
+http://tv-express.ru/obcshestvo 1 1
+https://get-driver.ru/krsn 1 1
+https://www.grand-ritual.kiev.ua 1 1
+https://malinaexpert.ru/tart-malinoj/ 1 1
+https://chistayrabota.ru 1 1
+http://firstsmi.ru 4 4
+https://ssoft.su 2 2
+https://rest-zaim.ru/offers1/turbozajm-2/ 1 1
+https://vse-pro-bmw.info/otzyvy-bmw-e38/ 1 1
+https://malinaexpert.ru/malina-sort-tarusa-malinovoe-derevo/ 2 2
+https://lbuckshee.com 4 4
+https://www.remontradiatorov.com 4 4
+https://ekobatarei.ru 1 1
+https://vetamed.ru/rehab/ 1 1
+https://uzvo.ru/catalog/dozatory_dlya_fasovki/ 1 1
+https://vetamed.ru/lechenie-zapoya/ 1 1
+https://www.realgres.ru/catalog/plitka-dlya-kuhni_7.html 1 1
+http://rupolitshow.ru/zheleznaya-logika 1 1
+https://yaroslavl.dienai.ru 3 3
+https://coffeetee.ru/2020/07/27/kofe-shokoladom/ 1 1
+https://torgkomplekt.ru/katalog/zashitnye-ekrany-dlya-kassovyh-modulej/ 1 1
+https://oteplicah.ru/category/vyrashchivanie 1 1
+https://sportsfan.ru/review-matches-rpl.html 2 2
+https://cleaningservices.kiev.ua/tseni-na-uborku-kvartir 1 1
+https://narkolog-madeira.ru/narkomaniya/lechenie-ot-soley/ 1 1
+https://sekret.me 3 3
+https://ua-jerelia.com 5 5
+https://vse-pro-bmw.info 1 1
+https://star-cats.com 3 3
+https://simonswindows.com/all-services/ 2 2
+https://express-zaem.ru 4 4
+https://sportsfan.ru/sports-academy/all-season-sports.html 2 2
+https://medicaltranslate.ru 2 2
+https://www.nm.org/doctors/1588892509/Qamer-Syeda-MD 4 4
+https://oteplicah.ru/category/obustrojstvo/otoplenie 1 1
+https://krymmedtrans.ru/perevozka-invalidov/ 1 1
+https://centraltv.net 4 4
+https://ua-jerelia.com/product_dlya_tila_dlya_vanny_ta_dushu.php 1 1
+https://deart-13.ru 1 1
+https://uproshenka.online/otchyotnost/ 2 2
+https://uproshenka.online/vidy-deyatelnosti/ 3 3
+https://torgkomplekt.ru/katalog/aksessuary/ 1 1
+https://hololenses.ru 3 3
+https://l2-top.ru 3 3
+https://club.exchange 4 4
+https://agusya.com.ua/magazin/prygunki-khodunki-katalki 1 1
+http://gubernya63.ru/history/date/step-1-20 1 1
+https://vkladovke.com.ua 3 3
+https://findmerr.com 8 8
+https://komputers-best.ru/sistema-umnyj-dom 1 1
+https://trubymaster.ru 3 3
+https://loancards.online/for-decree/ 1 1
+https://www.business-gazeta.ru/article/480751 3 3
+https://kaluga.dienai.ru 3 3
+https://noutboouk.ru/category/vyibor-noutbukov/ 2 2
+https://lbuckshee.com/forum/shoping-moda/ 3 3
+https://sportsfan.ru/tablicy-i-rezultaty-po-futbolu/chempionat-kazahstana-po-futbolu.html 1 1
+https://help-insects.ru/uslugi/ 1 1
+https://kupime.kz/moda-i-stil/dlya-svadby/ 1 1
+https://needmana.com/wow-gold/world-of-warcraft-classic-na-wow-gold-na/ 1 1
+https://inzuro.ru/osago/orenburgskaya/ 1 1
+https://tver.dienai.ru 1 1
+https://kachai.xyz 1 1
+https://wega55.ru 1 1
+https://wega55.ru/poligrafiya 2 2
+https://torgkomplekt.ru/uslugi/torgovoe-oborudovanie-dlya-magazinov-obuvi-i-kozhgalanterei/ 1 1
+https://nissan-auto.in/2019/09/20/nissan-350z-z33/ 1 1
+https://cpstest.me 3 3
+https://www.stroysmi.ru/novosti/programma-rasseleniya-avarijnogo-zhilya-vypolnena-na-95/ 1 1
+https://pravosovetnic.ru/businesssupport 3 3
+https://rest-zaim.ru/loan_size/15000-r/ 1 1
+https://stop-zavisimost.com 1 1
+https://in-vk.com 8 8
+https://vesnavsadu.ru 1 1
+https://narkolog-madeira.ru/vyvod-iz-zapoya/stacionar/ 1 1
+https://nissan-auto.in/amp/2019/08/17/nissan-maxima-2017/ 1 1
+https://muzyka-pesni.mobi 1 1
+https://elki.site 4 4
+https://vse-pro-bmw.info/otzyvy-bmw-e60/ 1 1
+https://www.motiongraphicsbag.com 4 4
+https://krym-stopalko.ru/alkogolizm/ 1 1
+https://coronavirus-control.ru/profilaktika/ 1 1
+https://dontimes.news/donbass/dnr/gorlovka/ 1 1
+https://pipsik.club 3 3
+https://musicbank.mobi 1 1
+https://aromagolik.kz 1 1
+https://thezabor.ru 5 5
+https://aromagolik.kz/unisex/ 3 3
+https://advpalata.ru/nashi-uslugi/tamozhennye-spory.html 1 1
+https://clinicgarant.ru/kodirovanie-ot-alkogolizma/vshivanie-ampuly/ 1 1
+http://givingbeauty.ru 4 4
+https://news54.ru 4 4
+https://ak-magnat.ru 2 2
+https://yamoscow.ru 5 5
+https://alkozakaz24.xyz 8 8
+https://ri.dp.ua/product/nastrojka-kontekstnoj-reklamy-google-ads/ 1 1
+https://vse-pro-bmw.info/obzor-bmw-m3-e92/ 1 1
+https://www.komplaens-audit.top 3 3
+https://krymmedtrans.ru/mezhdugorodnyaya-transportirovka-bolnyh/ 1 1
+https://electricdoma.ru/category/elektrodvigateli/ 1 1
+https://xn--24-6kcuxbmpuw7i.xn--p1ai 2 2
+https://priliv-new.com.ua 3 3
+https://www.perevod24.com/konsulskaya-legalizaciya 3 3
+https://kazan.dienai.ru 2 2
+https://pesni-mp3.site 1 1
+https://www.stroysmi.ru/novosti/zhitelej-avarijnogo-doma-v-bryanske-pereselyat-v-novye-doma-do-kontsa-goda/ 1 1
+https://supercoloring.biz/letters 3 3
+https://www.stroysmi.ru/novosti/pervyj-realizovannyj-v-velikobritanii-ekskavator-hyundai-r125lcr-9a/ 1 1
+http://xn--80aaic9ahigbz7m.xn--p1ai 1 1
+https://coronavirus-control.ru/ingavirin-pri-koronaviruse/ 1 1
+https://invoice36.ru/buhgalterskoe-soprovozhdenie-ip 1 1
+https://topsounds.xyz 1 1
+https://narkolog-madeira.ru/kodirovanie-ot-alkogolizma/ukolom/ 1 1
+https://stop-zavisimost.com/lechenie-narkomanii-mariupol/ 1 1
+http://www.ntk-novosibirsk.ru 4 4
+https://help-insects.ru/insect_repellent/zagorodnye-doma-kottedzhi/ 1 1
+https://o2life.ru/rent/ 2 2
+https://simonswindows.com/2020/02/25/local-window-washers/ 2 2
+https://krutiminst.ru 2 2
+https://www.stroysmi.ru/materialy/pilomaterialy/ 1 1
+https://electricdoma.ru/category/svoimi-rukami/ 1 1
+https://advpalata.ru 2 2
+https://zabor-shtaketnik.ru 2 2
+https://invoice36.ru/ucet-zastrahovannyh-lic 3 3
+https://torgkomplekt.ru/katalog/demonstracionnye-stoly/ 2 2
+https://meinung.de 2 2
+http://nlpsychology.kz 3 3
+https://ekobatarei.ru/category/energia 1 1
+http://pallcare.ru 1 1
+https://electricdoma.ru 5 5
+https://sciartel.ru 1 1
+http://polotsk-portal.ru 1 1
+https://sciartel.ru 2 2
+https://mebel-trade.su/cherteji-mebeli/ 3 3
+https://torgkomplekt.ru/katalog/torgovye-sistemy/ 1 1
+https://otravleniya-yadi.ru 5 5
+https://android-1.ru 1 1
+http://rupolitshow.ru/territoriya-zabluzhdenij-s-igorem-prokopenko.html 1 1
+https://murmansk.dienai.ru/tag/bad-dlya-povysheniya-potencii-u-muzhchin/ 1 1
+https://interjer-plus.ru 1 1
+https://coffeetee.ru 1 1
+https://krymmedtrans.ru/perevozka-bolnogo-na-protsedury/ 1 1
+https://komputers-best.ru/vosstanovlenie-dannykh 1 1
+https://xn--80aea1cgpdh6f.xn--p1ai/katalog/volkswagen-polo-mt 1 1
+https://simonswindows.com/2020/01/14/window-washing-cost-how-does-it-form/ 1 1
+https://waysi.ru 2 2
+https://startup.career 3 3
+https://vapp.group/catalog/gvozdi_dlya_montazhnogo_pistoleta 3 3
+https://invoice36.ru/rascet-s-postavsikami-i-pokupatelami 1 1
+https://www.yrielt.com.ua 4 4
+https://spektr-clinic.ru/kodirovanie/vshivanie-ampuly/ 3 3
+https://ergohaus.ru/catalog/panoramnoe-osteklenie 2 2
+https://manekens.ru/katalog/manekeny/muzhskie/muzhskiye-matovyye/ 1 1
+https://truemusic.xyz 1 1
+https://znaki-zodiaki.ru 4 4
+https://coffeetee.ru/2020/07/23/kofe-raf/ 1 1
+https://metaphysican.com/kulinariya/ 1 1
+https://coronavirus-control.ru/diareya-pri-koronaviruse/ 1 1
+https://all-my-services.com/barnaul/remont-stroitelstvo/elektrika 2 2
+https://dontimes.news 1 1
+https://supercoloring.biz/colorin-pages 1 1
+https://nlpsychology.kz/treningi-po-psihologii/psixosomatika-ponimanie-pervoprichin/ 1 1
+https://sportsfan.ru 1 1
+https://rest-zaim.ru 2 2
+https://simonswindows.com/2020/02/28/residential-window-cleaning-services/ 1 1
+http://worldtranslation.org/news/8-computers/ 1 1
+https://krymmedtrans.ru/platnaya-skoraya-pomoshh/ 1 1
+https://www.stroysmi.ru/tehnologii/chervyachnyj-reduktor-ch-125-ot-a-do-ya/ 1 1
+https://rfserials.online 4 4
+https://qubolos.ru/category/ochistnye-sooruzheniya-livnevoj-i-dozhdevoj-kanalizaczii/ 2 2
+https://krym-stopalko.ru/vyvedenie-iz-zapoya/ 1 1
+https://nissan-auto.in/2020/05/21/otzyvy-nissan-pathfinder/ 1 1
+https://inzuro.ru/osago/ivanovskaya/ivanovo/ 1 1
+https://all-my-services.com/kemerovo/remont-stroitelstvo/elektrika 1 1
+https://vetamed.ru/kodirovanie-ot-alkogolizma/lazernoe/ 1 1
+https://krym-stopalko.ru/kodirovanie-ot-alkogolizma/vshivanie/ 2 2
+https://dietabez.ru/pri-gepatite/vernaya-dieta-pri-gepatite-s-eto-dieta-5.html 1 1
+https://qubolos.ru/category/tehnologicheskie-zdaniya/ 1 1
+https://qubolos.ru/category/yomkostnoe-rezervuarnoe-oborudovanie-iz-stekloplastika-polipropilena-oczinkovannoj-gofrirovannoj-stali/ 1 1
+https://muzyka-mp3.mobi 1 1
+https://pansionat-seasons.ru/ejsk-dom/ 1 1
+https://kuhni.co.il 5 5
+https://krym-stopalko.ru/narkomaniya/detoksikaciya/ 1 1
+https://ohitalia.ru 4 4
+https://krym-stopalko.ru 2 2
+https://krym-stopalko.ru/narkomaniya/lechenie-ot-soley/ 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 2
+5872812135737 1
+5276630821730 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 2
+5872812135737 1
+5276630821730 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 6
+401 160 60960
+302 7 2023
+206 10 34840
+500 5 6415
+301 2 526
+404 443 357204
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 172
+/wordpress/ 2 -
+/contact 1 -
+//wordpress/wp-content/class.php 2 -
+/new-site/ 2 -
+/bak/ 2 -
+/time.php 1 -
+/web/ 2 -
+/panel/kcfinder/browse.php 1 -
+/iks/spring/login 2 -
+/backup/wp-admin/ 3 http://austinfarm.com/
+/blog/wp-admin/setup-config.php 1 -
+//wp-content/plugins/ubh/up.php 1 -
+/install/ 2 -
+/editor/editor/ 1 http://www.baidu.com/
+/wp-config.php.save 2 -
+//wordpress/wp-includes/css/css.php 2 -
+/js/editor/editor/ 1 http://www.baidu.com/
+/wp-config.php.old 1 -
+//blog/wp-1ogin_bak.php 2 -
+/wp/wp-admin/install.php 1 -
+/th1s_1s_a_4o4.html 31 http://www.google.com/url
+/wp-includes/fonts/css.php 1 -
+/external.php 1 -
+//wp-includes/css/css.php 2 -
+/austinfarm.com.sql 1 -
+/austinfarm.com.sql.tar.gz 1 -
+/magmi/web/magmi.php 1 -
+/infophp.php 1 -
+//old/wp-includes/css/css.php 2 -
+/assets/admin/ckeditor/kcfinder/browse.php 1 -
+/2019/ 2 -
+/emergency.php 4 -
+/xo.php 1 www.austinfarm.com
+/dump.sql 1 -
+/wp-content/themes/wp-update.php 5 -
+//old/wp-content/class.php 2 -
+/administrator/ 1 -
+/wp-admin.zip 1 -
+/wp-config.php.bak 1 -
+/OLD/wp-admin/ 3 http://austinfarm.com/
+//wp-content/class.php 2 -
+/wordpress/wp-admin/install.php 1 -
+/assets/js/kcfinder/browse.php 1 -
+/administrator/language/en-GB/install.xml 1 -
+/austinfarm.com.tar.z 1 -
+/wp/wp-admin/ 3 http://austinfarm.com/
+/.well-known.zip 1 -
+/austinfarm.com.7z 1 -
+/mindex.php 1 www.austinfarm.com
+/ajax-index.php 1 www.austinfarm.com
+/dbdump.sql 1 -
+/new/wp-admin/install.php 1 -
+/assets/ckeditor/kcfinder/browse.php 1 -
+//mobi/ 1 -
+/cgi-bin.zip 1 -
+/Archive.zip 1 -
+/ckeditor/kcfinder/browse.php 1 -
+/tmp/ 2 -
+/old/wp-admin/install.php 1 -
+/austinfarm.com.z 1 -
+/sitemaps.xml 5 -
+/suitecrm/index.php 2 -
+/wp-config.php.orig 2 -
+/ads.txt 61 -
+/admin/view/javascript/common.js 1 -
+/temp.sql 1 -
+//wordpress/wp-1ogin_bak.php 2 -
+//blog/wp-content/class.php 2 -
+/public/Fckeditor/editor/ 1 http://www.baidu.com/
+/wp-content/plugins/ubh/con.php 1 -
+/v2/ 2 -
+/install.php 2 -
+/wp/wp-admin/setup-config.php 1 -
+//vendor/phpunit/phpunit/phpunit.xsd 1 -
+/blog/wp-admin/install.php 1 -
+//blog/wp-includes/css/css.php 2 -
+/old-wp/ 2 -
+/admin/kcfinder/browse.php 1 -
+/wordpress/wp-admin/ 4 http://austinfarm.com/
+/temp/ 2 -
+/public_html.zip 2 -
+/dev/ 2 -
+//wp/wp-includes/css/css.php 2 -
+/sitemap.xml.gz 6 -
+/public/FCKeditor/editor/ 1 http://www.baidu.com/
+/home/ 2 -
+/installer-backup.php 1 -
+//old/wp-1ogin_bak.php 2 -
+/admin/fckeditor/editor/ 1 http://www.baidu.com/
+/sitemap.xml 6 -
+/localhost.sql 1 -
+///wp-json/wp/v2/users/ 14 -
+/wp-config.php.bak.a2 2 -
+/austinfarm.com.zip 1 -
+/wso.php 2 -
+/web/crm/start 2 -
+/new/ 2 -
+/austinfarm.com.tar.gz 1 -
+/admin/index.php 1 -
+/m/ 1 -
+/web.config 1 -
+/admin/Fckeditor/editor/ 1 http://www.baidu.com/
+/old/ 2 -
+/main/ 2 -
+/kcfinder/browse.php 1 -
+//wp/wp-content/class.php 2 -
+/bk/ 2 -
+/.well-known/security.txt 2 -
+/backup.zip 2 -
+//wordpress/wp-admin/install.php 1 -
+/website-sitemap.xml 1 -
+//wp-content/plugins/wp-file-manager/lib/php/connector.minimal.php 1 -
+/wp2/ 2 -
+/magento_version 2 -
+/magmi/web/download_file.php 1 -
+//.env 1 -
+/login/ 2 -
+/wordpress/wp-admin/setup-config.php 2 -
+/wikindex.php 2 www.austinfarm.com
+/baindex.php 2 www.austinfarm.com
+/wp-includes/css/css.php 1 -
+/mobile 1 -
+//wp/wp-1ogin_bak.php 2 -
+/humans.txt 4 -
+/new/wp-admin/setup-config.php 1 -
+/old/wp-admin/ 2 http://austinfarm.com/
+/js/webforms/upload/index.php 1 -
+/2018/ 2 -
+/wp1/ 2 -
+//sitemap.html 2 -
+/blog/ 2 -
+/site/ 2 -
+//wp-1ogin_bak.php 2 -
+/old/wp-admin/setup-config.php 1 -
+/wp-config.php~ 1 -
+/.env 15 -
+/wp-content/plugins/easy-wp-smtp/ 4 google.com
+/wp/ 2 -
+/test/wp-admin/install.php 1 -
+/sql.sql 1 -
+/v1/ 2 -
+/sitemap.html 1 -
+/info.php 1 -
+/administrator/help/en-GB/toc.json 1 -
+/util/login.aspx 2 -
+/2020/ 2 -
+/admin/FCKeditor/editor/ 1 http://www.baidu.com/
+/1.txt 1 -
+/FCKeditor/editor/ 1 http://www.baidu.com/
+/test/wp-admin/setup-config.php 1 -
+/assets/kcfinder/browse.php 5 -
+/demo/ 2 -
+/well-known.zip 1 -
+/fckeditor/editor/ 1 http://www.baidu.com/
+/user/register/ 1 -
+/admin/editor/editor/ 1 http://www.baidu.com/
+/wp-content/plugins/wp-dbase-cache/wp-cache.php 1 www.austinfarm.com
+/austinfarm.com.lz 1 -
+/backup/ 2 -
+/sitemap_index.xml 31 -
+/wp-content/plugins/drag-and-drop-multiple-file-upload-contact-form-7/assets/css/dnd-upload-cf7.css 2 www.google.com
+/austinfarm.com.sql.lz 1 -
+/admin/ckeditor/kcfinder/browse.php 1 -
+/installer.php 1 -
+/plugins/system/debug/debug.xml 1 -
+//old/wp-admin/install.php 1 -
+/cms/ 2 -
+/atom.xml 18 -
+/config.bak.php 5 -
+/js/kcfinder/browse.php 1 -
+/app/etc/local.xml 1 -
+/old-site/ 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 604
+185.125.219.13 59 59 0 20201231142710
+85.209.89.216 58 58 0 20201231143114
+85.209.89.217 58 58 0 20201231142842
+212.86.109.31 58 58 0 20201231142748
+77.220.215.153 58 58 0 20201231142749
+185.241.52.68 58 58 0 20201231142729
+85.209.89.205 58 58 0 20201231142842
+85.209.89.241 58 58 0 20201231143112
+85.209.89.224 58 58 0 20201231142926
+194.67.207.94 58 58 0 20201231142710
+62.171.188.160 3 3 6769 20201202132522
+192.64.114.145 3 3 6769 20201202193601
+45.158.12.112 6 6 13538 20201205044644
+117.216.139.109 3 3 6769 20201227153653
+185.112.33.46 3 3 6769 20201202160828
+31.220.108.130 1 1 4355 20201227044149
+103.149.172.141 2 2 7154 20201226130216
+45.151.248.50 4 4 12602 20201228045823
+37.17.225.253 4 4 12588 20201228070558
+217.160.250.117 1 1 4355 20201231155622
+52.152.170.230 6 6 13538 20201206031517
+66.249.83.77 1 3 12582 20201214223314
+167.172.198.193 1 1 485 20201205115121
+107.174.43.77 1 1 4355 20201228170129
+194.67.210.77 56 56 0 20201231142708
+35.240.234.239 6 6 12848 20201205165144
+161.35.162.232 3 3 6769 20201205133213
+66.249.88.39 1 2 5150 20201224042755
+52.64.124.109 3 3 6769 20201202151835
+185.203.240.129 57 57 0 20201231150257
+178.128.163.4 6 6 13546 20201206173551
+165.227.141.39 3 3 6769 20201204170117
+135.181.111.21 3 3 6769 20201226155709
+161.35.158.99 2 2 3284 20201205160737
+196.44.176.55 6 6 13538 20201204190240
+128.199.167.82 1 1 485 20201205182633
+24.194.9.20 1 1 700 20201214201539
+35.244.120.253 6 6 13538 20201206063318
+152.32.251.40 1 1 485 20201221113315
+46.163.73.81 3 3 6079 20201226215437
+63.88.73.69 3 13 104995 20201217221743
+188.166.152.114 3 3 6769 20201227121729
+34.83.234.2 1 1 0 20201209020857
+165.22.182.202 3 3 6769 20201227231925
+46.150.240.108 1 1 4355 20201204210956
+202.102.144.121 4 4 17420 20201231064334
+34.93.246.200 1 1 485 20201205180823
+95.216.222.171 3 3 6079 20201205123958
+18.206.155.5 1 1 4355 20201209191639
+129.213.203.59 6 6 13538 20201205201358
+208.113.132.108 4 4 12588 20201228022232
+35.200.60.134 3 3 6769 20201203103851
+66.102.6.106 0 2 113590 
+52.231.102.178 3 3 6769 20201226094003
+209.127.110.98 1 1 4355 20201216035927
+38.18.36.42 1 1 4355 20201210215315
+51.38.187.226 3 3 6769 20201202154216
+209.127.40.78 1 1 4355 20201211071840
+65.35.162.215 5 19 285462 20201217074848
+158.69.128.56 3 3 6769 20201202160047
+18.232.38.148 1 1 4355 20201220021107
+103.101.162.244 1 1 485 20201205163738
+209.97.150.153 3 3 6769 20201206003443
+161.35.161.13 3 3 6777 20201206145537
+104.248.125.221 3 3 6769 20201227181924
+103.124.94.243 1 1 485 20201221125916
+3.0.104.229 1 1 4355 20201229104907
+134.209.149.17 3 3 6769 20201204153257
+136.52.80.253 3 3 6769 20201226124712
+185.214.126.160 3 3 6769 20201226151803
+167.172.161.169 3 3 6769 20201206041008
+34.207.202.86 1 1 4355 20201202160234
+103.27.239.185 3 3 6769 20201205050402
+91.250.100.111 3 3 6769 20201227194343
+24.194.163.89 1 9 39462 20201230111026
+116.203.72.132 3 3 6769 20201205092201
+136.244.105.12 3 3 6769 20201202122247
+52.206.255.249 1 1 4355 20201205215808
+207.32.217.136 1 1 4355 20201225112238
+192.81.214.168 3 3 6769 20201202125800
+104.161.44.54 3 3 6769 20201205141530
+192.185.130.170 6 6 12848 20201202153052
+193.124.191.92 43 43 0 20201231144002
+188.40.80.240 1 1 4355 20201208212432
+107.180.103.185 6 6 12848 20201206052408
+119.18.52.177 3 3 6769 20201205142426
+184.154.139.8 6 6 26130 20201227084947
+167.71.46.185 3 3 6769 20201203061236
+67.205.174.190 6 6 13538 20201205065700
+118.27.2.245 1 1 485 20201221180343
+206.108.48.242 3 3 6769 20201205193508
+203.217.244.131 1 1 4355 20201215203402
+193.124.190.18 50 50 0 20201231143419
+68.183.65.222 6 6 12848 20201205195441
+51.68.5.179 3 3 6769 20201205120412
+128.199.152.154 6 6 13538 20201203083619
+45.132.107.248 57 57 0 20201231142727
+23.250.118.38 1 1 4355 20201209010320
+103.221.220.131 1 1 485 20201205141318
+163.44.193.60 3 3 6769 20201227032615
+5.10.105.45 3 3 6777 20201207000247
+52.62.23.37 2 2 7154 20201210053816
+35.186.146.50 3 3 6769 20201202151250
+134.175.228.189 2 2 8710 20201209082408
+167.99.41.235 2 2 8710 20201231080908
+35.240.37.80 11 11 24057 20201210165559
+62.210.217.36 5 5 13053 20201205223424
+167.114.252.180 1 1 4355 20201219102849
+158.255.80.210 3 3 6769 20201205155139
+51.89.21.1 3 3 6769 20201202163150
+192.36.53.165 1 1 4355 20201223051014
+85.128.142.97 3 3 6769 20201205024906
+107.172.52.150 5 5 7509 20201222204854
+188.72.76.37 1 1 4355 20201223192131
+159.69.52.240 3 3 6769 20201202144845
+73.61.117.38 4 18 85062 20201231172045
+151.138.13.148 4 4 17420 20201228205335
+103.111.30.40 9 9 20315 20201206160735
+34.80.173.236 6 6 13538 20201202235215
+81.69.2.119 1 1 4355 20201211104833
+35.232.24.85 1 1 707 20201207055705
+35.238.239.179 1 1 768 20201207055706
+31.132.220.2 1 1 4355 20201227132443
+194.67.207.9 57 57 0 20201231142711
+192.71.142.35 1 1 4355 20201205173510
+144.76.96.60 3 3 6769 20201227112333
+161.35.63.177 1 1 485 20201205105752
+52.37.53.217 2 4 8710 20201230180844
+173.252.87.6 1 1 0 20201208075054
+164.132.224.68 3 3 6769 20201205114434
+162.144.66.89 3 3 6087 20201207003908
+23.23.223.38 3 3 6769 20201203005116
+35.225.94.95 3 3 6769 20201205060519
+51.15.198.78 1 1 4355 20201218075107
+185.185.217.75 2 2 8710 20201222164923
+161.35.148.121 6 6 13554 20201207073516
+71.105.97.241 8 27 329589 20201230202802
+51.255.85.62 3 3 6769 20201205121229
+34.242.43.77 3 3 6769 20201226142056
+66.249.84.70 0 1 58111 
+51.79.99.219 3 3 6769 20201206040041
+37.187.167.55 3 3 6769 20201206085702
+139.59.76.99 3 3 6777 20201207072428
+198.211.98.90 3 3 6769 20201205150805
+134.2.17.46 3 3 6769 20201227195829
+207.181.192.133 4 12 45201 20201226131944
+108.49.106.28 4 4 10925 20201205215833
+34.78.240.74 1 1 4355 20201206215045
+34.92.91.13 2 2 7154 20201206113426
+37.59.4.155 4 4 12602 20201228032334
+149.28.148.28 4 4 12588 20201228025155
+3.129.0.246 2 2 7154 20201226065427
+35.240.100.238 11 11 24057 20201210154756
+107.172.146.236 1 1 4355 20201215214822
+167.71.53.185 6 6 13546 20201206154543
+159.89.133.84 3 3 6769 20201202143746
+37.113.188.247 11 11 47905 20201231060349
+34.77.58.52 11 11 24057 20201210154756
+95.143.172.238 3 3 6769 20201226115342
+185.196.8.138 1 1 485 20201221203810
+151.106.35.50 3 3 6769 20201203064325
+209.97.167.137 3 3 6769 20201205235950
+197.240.66.197 1 1 4355 20201219032747
+184.154.139.7 7 7 30485 20201226084738
+77.68.112.128 4 4 11912 20201228020645
+52.188.59.49 1 1 4355 20201227083515
+128.199.133.8 3 3 6777 20201206150619
+190.52.169.233 5 5 7509 20201213233220
+64.227.58.145 6 6 13538 20201205011818
+165.22.192.120 6 6 13538 20201205151559
+139.99.49.202 3 3 6769 20201206101224
+146.148.6.170 22 22 38746 20201217142915
+138.197.154.176 6 6 13546 20201207044048
+104.248.186.42 3 3 6777 20201207034731
+159.89.126.252 6 6 13546 20201207120951
+159.89.90.114 3 3 13065 20201217110526
+142.93.253.189 6 6 13538 20201205145904
+139.59.33.242 2 2 7154 20201223065729
+13.211.76.3 3 3 6769 20201227183159
+216.172.129.68 4 4 3154 20201222111001
+103.1.179.162 7 7 19371 20201228041150
+142.93.18.203 3 3 6777 20201206183250
+173.252.87.20 1 1 0 20201208075054
+192.34.62.252 3 3 6769 20201202114605
+49.12.65.77 2 2 775 20201229133534
+159.65.3.164 3 3 6769 20201205124927
+167.86.99.19 2 2 7154 20201204060509
+87.230.110.231 3 3 6769 20201205144129
+46.105.49.88 3 3 6769 20201206010150
+35.183.126.72 2 2 5123 20201224085754
+184.154.139.6 7 7 30485 20201230085504
+51.79.140.161 3 3 6769 20201202154851
+134.122.111.15 2 2 970 20201205124412
+78.46.129.111 3 3 6769 20201202222832
+23.254.10.202 1 1 4355 20201210000850
+188.166.212.238 3 3 6769 20201205061422
+134.122.28.82 6 6 12856 20201206161714
+34.68.97.70 5 5 13923 20201206032404
+136.243.110.247 1 1 485 20201205040247
+206.127.204.198 1 1 4355 20201214092309
+157.245.38.42 2 2 3284 20201207010341
+186.234.80.200 3 3 6769 20201202132008
+13.58.80.203 4 4 17420 20201216032323
+209.126.12.142 6 6 13546 20201206150411
+175.44.42.9 1 1 4355 20201209045644
+113.194.141.91 1 1 4355 20201212201944
+45.77.167.199 3 3 6769 20201202132940
+35.187.19.214 1 1 4355 20201221002252
+51.79.83.205 1 1 485 20201205201329
+67.205.31.50 3 3 6769 20201205174432
+175.44.42.109 1 1 4355 20201231193619
+44.227.166.167 6 6 12856 20201206141212
+45.130.255.13 1 1 4355 20201215100139
+185.224.132.45 56 56 0 20201231142720
+161.35.158.138 1 1 2799 20201207032452
+217.78.1.104 2 2 8710 20201223011728
+159.203.96.160 3 3 6769 20201202174816
+193.51.224.135 2 4 10392 20201210023224
+24.46.24.45 1 9 39462 20201220112536
+134.122.80.217 3 3 6769 20201205215414
+34.105.75.16 1 1 0 20201209020856
+185.65.40.140 3 3 6769 20201227140611
+159.89.168.42 3 3 6777 20201206195044
+149.62.173.124 3 3 6079 20201226095438
+159.89.140.0 3 3 6769 20201203043108
+203.190.53.233 2 2 3970 20201228004207
+134.122.46.215 3 3 6769 20201206042756
+188.166.220.74 3 3 1455 20201219114048
+178.62.1.145 3 3 6769 20201226113604
+3.129.85.136 6 6 12856 20201207125535
+103.16.130.215 3 3 6079 20201205075819
+46.17.42.156 6 6 13538 20201203095042
+67.85.204.164 4 19 142827 20201220212821
+139.180.155.75 1 1 485 20201221220900
+164.90.187.70 2 2 7154 20201204131111
+89.38.248.66 3 3 6769 20201202201230
+73.186.110.99 1 9 39462 20201214085618
+3.94.181.25 3 3 6769 20201205100224
+185.173.176.2 3 3 6769 20201202210336
+123.245.26.235 1 1 4355 20201214060119
+104.199.49.221 1 1 4355 20201205033622
+37.1.219.111 3 3 6769 20201205171814
+164.90.144.24 3 3 1455 20201205222210
+116.202.100.112 1 1 773 20201219073037
+173.252.87.15 3 3 0 20201208075055
+5.165.219.88 1 9 39462 20201222025606
+185.183.98.196 1 1 4355 20201222214308
+179.61.244.75 1 1 4355 20201207044030
+18.236.21.177 1 1 4355 20201205215808
+157.161.155.133 4 12 45201 20201226131934
+104.131.191.194 1 1 485 20201205225948
+66.249.80.233 1 1 4355 20201214182344
+198.57.179.233 3 3 6769 20201203034418
+34.83.216.164 1 1 0 20201209020857
+47.244.226.247 1 1 485 20201203113800
+71.255.86.11 1 9 39462 20201209174253
+45.76.132.197 6 6 13538 20201205190859
+165.227.129.197 1 1 485 20201205160147
+106.53.83.56 1 1 4355 20201207074054
+91.241.183.127 1 1 0 20201212164216
+178.62.77.224 3 3 6769 20201202150228
+142.93.153.126 3 3 6769 20201205035646
+134.122.78.89 3 3 6769 20201202124110
+160.116.240.39 1 1 4355 20201209010322
+184.154.139.5 3 3 9689 20201213084842
+192.161.190.78 3 3 2454 20201201012009
+34.71.174.184 3 3 6769 20201205134112
+72.13.46.5 3 3 6034 20201228102259
+198.12.226.7 3 3 6769 20201227050019
+109.252.80.140 1 1 0 20201214221837
+34.76.33.61 11 11 24057 20201210165558
+51.103.78.185 2 2 8710 20201211090836
+115.171.170.62 1 1 4355 20201212131743
+129.213.213.245 3 3 6769 20201203055030
+13.233.86.41 3 3 6769 20201202192559
+45.143.174.144 1 1 4355 20201221124846
+162.241.114.56 3 3 6769 20201203105204
+68.229.11.40 8 8 5600 20201228154840
+34.224.118.22 3 3 6769 20201206021134
+159.89.81.46 3 3 6769 20201206024013
+149.129.138.6 1 1 485 20201221152946
+210.195.28.199 7 7 23881 20201226212228
+167.114.175.39 10 10 15018 20201207002020
+173.252.87.119 3 3 0 20201208075103
+23.94.151.89 1 1 4355 20201208082816
+161.97.117.104 1 1 4355 20201217031427
+35.192.128.22 1 1 700 20201207055706
+178.128.181.178 2 2 970 20201219120210
+32.218.143.213 9 28 331104 20201231165050
+190.112.195.130 1 1 4355 20201222110959
+207.244.250.95 3 3 6777 20201206154625
+193.8.94.19 1 1 4355 20201211100810
+93.104.215.237 3 3 6769 20201227191519
+62.171.152.24 3 3 6769 20201202191551
+35.202.145.205 2 2 5608 20201212042634
+172.245.251.152 1 1 4355 20201222204851
+47.96.93.135 1 1 485 20201204195123
+204.11.50.131 1 1 4355 20201205044123
+76.184.40.16 3 19 83279 20201211201608
+116.203.71.118 3 3 6769 20201227172251
+69.248.244.61 0 1 22924 
+149.210.224.171 3 3 6769 20201227101142
+31.220.35.56 1 1 4355 20201222111000
+207.244.253.64 3 3 6777 20201207035526
+103.1.237.223 1 1 485 20201221120129
+75.70.38.54 1 1 4355 20201211132750
+24.104.246.14 8 38 285654 20201206190331
+205.169.39.22 1 9 39462 20201225050440
+52.185.135.91 3 3 6769 20201204213014
+45.76.197.74 3 3 6769 20201227190106
+121.78.246.82 6 6 13538 20201203024816
+35.239.230.113 3 3 6769 20201203100242
+80.19.177.242 3 3 6769 20201205135830
+64.207.153.81 7 7 19357 20201228061718
+38.143.28.12 3 3 6777 20201207114920
+45.87.249.173 1 1 4355 20201213203047
+182.253.191.106 5 5 7509 20201218073404
+208.113.181.161 3 3 6769 20201205170928
+52.255.180.155 1 1 4355 20201225235240
+18.133.171.111 1 1 4355 20201218044607
+165.212.164.99 14 43 381343 20201229105857
+173.252.87.17 4 4 0 20201208075101
+24.187.3.226 1 9 39462 20201211194336
+173.212.242.253 1 1 4355 20201213160301
+35.198.14.201 6 6 13538 20201205031546
+66.249.88.41 0 1 2280 
+51.68.137.174 3 3 6769 20201205145008
+157.245.104.163 3 3 6769 20201206053429
+139.59.25.238 6 6 13546 20201206153607
+75.68.134.114 12 29 163098 20201217171557
+34.95.148.137 3 3 6769 20201202161333
+34.239.159.201 3 3 6769 20201205204318
+188.166.247.234 1 1 485 20201205133648
+46.53.241.182 1 1 4355 20201211220201
+45.236.128.115 3 3 6769 20201206000817
+173.252.87.116 2 2 0 20201208075100
+93.125.75.19 3 3 6769 20201202211053
+188.165.228.188 2 2 974 20201225090436
+159.65.83.68 6 6 13538 20201206014535
+173.252.87.112 3 3 0 20201208075049
+70.181.10.34 4 20 257392 20201201183721
+45.33.105.206 3 3 9963 20201203143729
+31.193.131.219 3 3 6769 20201227102510
+35.193.174.100 1 1 979 20201207055706
+94.23.53.58 1 1 2 20201221142843
+35.203.251.234 1 1 4355 20201209062812
+184.154.139.9 6 6 26130 20201231084606
+18.224.181.155 3 3 6769 20201227115932
+5.45.85.25 3 3 6769 20201206011917
+52.237.118.225 3 3 6769 20201205105737
+142.4.30.19 1 1 4355 20201207105349
+118.217.181.116 3 3 6777 20201207141948
+168.81.93.93 4 4 3154 20201211071852
+167.172.30.208 3 3 6769 20201205140658
+162.144.52.59 3 3 6777 20201207150237
+34.77.136.107 11 11 24057 20201210182844
+45.80.183.174 3 3 6769 20201226161746
+95.217.18.83 3 3 1455 20201206005347
+142.93.127.129 6 6 13538 20201205200401
+45.89.206.94 4 4 12588 20201228081054
+192.163.199.39 1 1 485 20201205210756
+134.209.186.168 6 6 12848 20201227144615
+50.30.47.30 9 9 20331 20201207122212
+45.33.40.200 1 1 485 20201219104024
+198.12.250.116 3 3 6769 20201205033959
+66.220.149.19 0 1 22924 
+35.177.142.46 1 1 4355 20201221221032
+85.169.54.125 1 1 4355 20201230094220
+37.187.129.227 3 3 6769 20201202163749
+98.17.99.49 1 2 11563 20201209112142
+100.21.218.158 2 2 8710 20201222013224
+23.250.118.62 2 2 1679 20201209010323
+134.209.234.130 3 3 6769 20201206015401
+134.209.176.202 3 3 6769 20201205000205
+86.101.159.121 5 5 7509 20201216182346
+52.187.65.64 3 3 6769 20201202135736
+45.128.245.54 1 1 4355 20201218112636
+184.94.240.92 9 9 17543 20201205165921
+184.75.209.46 6 6 11864 20201213033908
+3.105.103.30 3 3 6769 20201202115209
+173.212.219.223 3 3 6769 20201204174653
+138.197.138.77 1 1 485 20201205053453
+69.193.14.50 1 9 39462 20201215120717
+45.89.206.47 3 3 6769 20201226192142
+18.219.63.33 2 2 7154 20201216110421
+54.91.171.1 1 1 4355 20201215182455
+34.123.215.94 5 13 56882 20201207055737
+67.205.149.57 6 6 13538 20201205053910
+45.80.155.45 3 3 6769 20201227063933
+67.225.241.126 3 3 6769 20201202183406
+183.87.106.126 1 1 4355 20201210061437
+54.39.22.135 3 3 6769 20201203115606
+35.247.150.80 3 3 6769 20201227110855
+104.160.43.196 3 3 6769 20201227132845
+34.106.199.158 3 3 6777 20201207033003
+102.129.204.10 1 1 4355 20201229025616
+34.212.29.119 1 1 4355 20201215075206
+66.249.83.78 0 2 23454 
+54.36.181.100 3 3 6769 20201203082129
+64.227.16.128 1 1 485 20201205081500
+91.224.13.160 7 7 19357 20201228023803
+37.187.129.23 3 3 6777 20201206143323
+51.178.136.52 3 3 6769 20201202185432
+192.71.126.175 1 1 4355 20201217212905
+5.188.48.33 1 1 4355 20201218203328
+15.223.72.194 1 1 4355 20201204052103
+35.185.241.102 1 1 979 20201203191214
+167.71.154.15 3 3 6769 20201205182133
+93.158.90.107 11 11 24057 20201217143746
+197.242.144.229 3 3 6777 20201207043239
+34.78.0.196 11 11 24057 20201210182844
+119.196.166.188 1 1 485 20201205220306
+185.67.45.51 1 1 2795 20201223003244
+188.226.189.117 3 3 6769 20201205181238
+182.54.239.210 1 1 4355 20201201021429
+178.62.50.212 3 3 6769 20201206033340
+69.204.142.12 1 9 39462 20201211100231
+35.236.41.215 4 4 12588 20201228072757
+159.224.255.154 1 1 4355 20201207183122
+45.136.231.2 1 1 4355 20201207175040
+94.23.45.15 3 3 6777 20201206143433
+34.87.141.181 3 3 6769 20201205090317
+51.222.44.145 5 5 7509 20201222135638
+161.35.41.208 3 3 6769 20201206025718
+209.250.224.76 3 3 6777 20201207100728
+185.129.248.103 3 3 6769 20201226104351
+128.199.10.90 6 6 13546 20201206144451
+121.89.176.79 3 3 1455 20201221183537
+185.40.86.5 3 3 1455 20201206003442
+67.246.7.73 4 20 257392 20201203202538
+54.190.43.12 1 1 4355 20201225221754
+75.134.1.7 7 26 325234 20201210160024
+37.187.91.7 6 6 13538 20201205085353
+157.230.164.216 6 6 13538 20201205180242
+161.35.63.220 11 11 23599 20201207051808
+190.234.212.18 1 1 4355 20201228051909
+23.250.118.32 1 1 707 20201209010357
+51.79.157.254 3 3 6769 20201205155945
+45.32.73.72 3 3 6769 20201227141851
+46.101.148.53 3 3 6769 20201227070007
+198.199.122.68 6 6 13546 20201207030531
+104.198.200.226 4 4 12602 20201228042733
+138.197.171.198 6 6 13546 20201206190933
+51.178.17.214 6 6 13546 20201206153457
+73.125.22.60 6 6 11864 20201221163305
+123.231.46.202 10 10 26126 20201228093327
+94.103.95.137 1 1 4355 20201219224444
+31.134.125.80 1 1 4355 20201205024622
+192.71.225.127 1 1 4355 20201212092953
+74.206.176.225 6 6 13538 20201227175118
+52.188.153.36 3 3 6769 20201202114017
+135.181.61.248 2 2 5055 20201217234408
+77.95.65.69 1 1 2962 20201210023215
+5.39.90.80 3 3 6769 20201202195713
+161.35.174.205 3 3 6769 20201206074353
+67.205.38.108 3 3 6769 20201203112642
+185.155.96.239 3 3 6769 20201202215648
+5.44.174.37 1 1 4355 20201205083707
+212.0.195.70 3 3 6570 20201217222219
+195.154.237.166 6 6 13538 20201206021223
+192.99.4.179 3 3 6769 20201202172138
+150.95.108.246 2 2 970 20201221142927
+204.9.73.210 1 1 4355 20201217233708
+128.199.95.86 2 2 7154 20201216075531
+164.132.228.134 9 9 20307 20201205205313
+207.47.61.9 5 5 21775 20201222142232
+45.55.65.221 3 3 6769 20201205233158
+104.248.33.132 8 8 34840 20201216084615
+89.38.147.61 3 3 6769 20201205224335
+34.194.13.248 4 4 12588 20201228030927
+118.31.36.174 1 1 485 20201205050509
+34.83.255.50 3 3 6769 20201227161542
+178.62.52.168 3 3 6769 20201205112742
+216.24.186.235 3 3 6777 20201206201531
+221.2.155.200 3 3 13065 20201225091810
+34.75.99.27 0 1 55479 
+13.127.191.83 1 1 485 20201221123015
+34.250.21.226 3 3 6777 20201207022531
+81.71.147.165 1 1 4355 20201211151446
+173.13.118.57 8 25 265440 20201221175838
+45.89.206.6 3 3 6769 20201227074252
+37.187.28.22 1 1 4355 20201230121707
+198.71.55.250 1 1 4355 20201212025833
+68.184.20.138 7 42 327808 20201225204745
+147.78.64.200 2 2 8710 20201201120708
+31.132.2.59 1 1 485 20201205235627
+173.252.87.120 2 2 0 20201208075058
+144.168.218.13 5 5 7509 20201216035929
+35.198.137.137 3 3 6769 20201204205640
+134.209.94.30 6 6 13538 20201205162537
+134.209.87.245 9 9 20315 20201207115932
+74.208.31.129 1 1 4355 20201205105542
+54.145.27.210 3 3 6769 20201227134202
+182.74.243.42 2 2 5334 20201205145045
+175.44.42.202 1 1 4355 20201221173614
+37.247.52.15 3 3 6079 20201227164255
+54.152.72.57 3 3 6079 20201205194441
+139.99.196.183 3 3 6769 20201203071608
+185.8.10.230 3 3 6769 20201205234940
+186.202.161.30 3 3 6769 20201227124056
+82.193.104.168 6 6 7509 20201210223345
+116.203.188.228 1 1 485 20201221163131
+74.105.210.74 3 14 219560 20201223081539
+34.106.42.148 4 4 11912 20201228013845
+88.85.97.150 1 1 4355 20201210143741
+173.252.87.9 3 3 0 20201208075052
+145.131.25.238 3 3 6769 20201227051949
+66.249.83.79 0 3 2899 
+35.185.240.4 1 1 0 20201209020857
+91.121.86.61 3 3 6769 20201206035129
+161.35.13.253 3 3 6777 20201206165105
+203.150.107.77 3 3 6769 20201202213408
+52.35.34.126 1 1 4355 20201225131800
+68.183.206.76 1 1 4355 20201231174644
+76.217.31.195 1 1 4355 20201222130350
+162.214.103.199 2 2 7154 20201210083541
+158.69.228.209 1 1 4355 20201215221718
+20.37.50.97 3 3 6769 20201202115932
+193.8.138.22 1 1 4355 20201222201622
+54.241.5.13 4 4 12588 20201228073632
+101.32.187.152 3 3 6769 20201227201415
+173.252.87.12 2 2 0 20201208075054
+87.230.21.68 3 3 6769 20201227184701
+185.229.144.22 3 3 13065 20201226020841
+34.215.247.2 3 3 6769 20201202181351
+51.91.121.222 4 4 12588 20201228054554
+202.5.16.47 6 6 13538 20201205042934
+192.99.14.189 1 1 487 20201213223623
+45.148.10.46 1 1 4355 20201224163847
+94.23.222.84 3 3 6769 20201202121034
+34.207.104.187 3 3 4355 20201202135846
+119.82.135.104 3 3 6777 20201207064300
+206.189.88.99 1 1 485 20201205130202
+192.81.212.24 2 2 970 20201221200733
+72.74.149.180 1 1 4355 20201205215751
+35.205.83.157 11 11 24057 20201210113008
+91.204.46.106 3 3 6769 20201203010913
+134.209.232.100 6 6 12848 20201204173117
+80.211.139.155 3 3 6769 20201206004336
+173.252.87.3 1 1 0 20201208075051
+89.184.75.197 2 2 7154 20201226003948
+209.99.173.176 1 1 4355 20201201012008
+149.210.156.121 3 3 6769 20201226121105
+51.15.183.217 1 1 4355 20201219035253
+111.118.223.185 9 9 20315 20201227113723
+216.19.247.167 1 9 39462 20201229230734
+185.209.20.147 56 56 0 20201231150257
+93.189.30.194 6 6 13538 20201205172754
+139.59.80.157 3 3 6777 20201206214727
+35.195.51.61 11 11 24057 20201210113008
+178.128.224.50 3 3 6769 20201202164418
+207.180.206.148 3 3 6777 20201206151443
+118.163.58.117 1 1 4355 20201220105920
+192.36.52.37 1 1 4355 20201228125815
+168.91.36.127 1 1 4355 20201211071843
+192.241.174.114 1 1 485 20201203015307
+35.229.50.140 1 1 4355 20201222062139
+197.1.154.23 1 1 4355 20201218140412
+101.255.125.241 3 3 1455 20201221231120
+206.189.43.143 12 12 27076 20201206044646
+34.77.36.208 22 22 38746 20201206184111
+35.208.14.82 6 6 12848 20201205081659
+24.194.8.157 3 23 108325 20201227090927
+188.66.0.134 2 2 7154 20201231125334
+31.47.55.138 9 9 20307 20201227155059
+37.187.88.148 2 2 7154 20201206103847
+193.124.188.83 54 54 0 20201231143051
+98.1.101.25 1 1 4355 20201225183118
+185.5.249.185 55 55 0 20201231143053
+192.241.150.153 1 1 4355 20201201073147
+167.172.185.137 3 3 6769 20201205134929
+194.87.237.198 1 1 4355 20201216211405
+193.124.188.188 52 52 0 20201231143050
+167.71.114.223 3 3 6769 20201205190036
+173.252.87.23 1 1 0 20201208075050
+216.19.246.227 1 9 39462 20201223131753
+94.158.245.19 1 1 4355 20201231192827
+178.128.63.102 6 6 13538 20201205184120
+41.93.82.7 3 3 6769 20201206072327
+167.71.139.95 3 3 6777 20201207045905
+108.41.12.203 1 1 700 20201220223623
+108.26.154.60 3 3 6570 20201205215850
+217.61.130.111 3 3 6769 20201227040423
+198.23.62.106 3 3 6769 20201205231034
+89.76.56.217 1 1 4355 20201215174248
+149.202.93.136 9 9 20307 20201205084414
+158.69.254.105 6 6 12848 20201206084613
+14.225.5.247 2 2 970 20201205171415
+51.158.124.242 3 3 6769 20201201033512
+54.251.232.145 3 3 6769 20201202221937
+51.91.68.164 6 6 13538 20201204211322
+86.57.254.101 3 3 6769 20201228002524
+66.102.6.108 1 1 4355 20201218143529
+64.225.44.22 3 3 6769 20201203091139
+77.68.92.191 3 3 6769 20201203035244
+109.24.144.155 9 9 19617 20201203092226
+69.124.117.128 1 9 39462 20201208033838
+54.39.23.35 1 1 485 20201205195602
+34.86.138.106 1 1 485 20201205120845
+159.89.119.127 6 6 13538 20201206065247
+162.83.177.148 1 9 39462 20201223200207
+35.245.236.94 3 3 6769 20201203114634
+124.206.180.139 1 1 4355 20201216234602
+154.51.131.142 4 4 17420 20201227013215
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20201201 62 78 310638 51
+20201202 235 235 443906 105
+20201203 180 212 818334 89
+20201204 86 86 109086 60
+20201205 355 370 792587 173
+20201206 249 264 610894 105
+20201207 142 158 321020 83
+20201208 71 79 52527 57
+20201209 48 57 88251 46
+20201210 149 170 571960 55
+20201211 58 83 192369 55
+20201212 53 55 111328 53
+20201213 57 64 67505 48
+20201214 45 53 66292 45
+20201215 37 45 83712 35
+20201216 56 56 99706 36
+20201217 102 143 662823 51
+20201218 53 53 37994 49
+20201219 52 52 28358 52
+20201220 51 76 309644 48
+20201221 79 96 321091 67
+20201222 67 75 110594 55
+20201223 56 83 334563 52
+20201224 40 50 69435 39
+20201225 56 79 148209 54
+20201226 118 142 304379 67
+20201227 156 164 303541 84
+20201228 125 126 314414 69
+20201229 63 102 439000 49
+20201230 55 82 386471 48
+20201231 45 78 462515 32
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 5
+5mn-15mn 2
+15mn-30mn 1
+0s-30s 1893
+30s-2mn 12
+30mn-1h 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 19
+/ 1496 1249885 1440 1404
+/wp-login.php 769 2398217 373 21
+/xmlrpc.php 404 195946 63 401
+/info.htm 60 42000 17 13
+/history.htm 48 46992 6 7
+/MenuBar.html 41 79540 0 4
+/berrylinks.htm 37 26159 2 15
+/recipes.htm 37 28416 2 2
+/InfoFrame.html 26 102180 1 6
+/HistoryFrame.html 19 67488 0 5
+// 1 4355 0 1
+/RecipeText.html 13 34775 0 1
+//wp-admin/install.php 2 1546 2 1
+// 13 56615 0 13
+/Muffins.html 13 19357 1 1
+/contactus.html 2 3624 0 1
+/test/ 2 2506 1 2
+/BerryLinksFrame.html 16 47392 3 12
+/wp-admin/admin-ajax.php 2 4 1 2
+END_SIDER

@@ -1,0 +1,4028 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201703 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2553                
+POS_VISITOR 81547               
+POS_DAY 168806              
+POS_DOMAIN 3458                
+POS_LOGIN 3693                
+POS_ROBOT 3848                
+POS_WORMS 4808                
+POS_EMAILSENDER 4939                
+POS_EMAILRECEIVER 5082                
+POS_SESSION 169743              
+POS_SIDER 169954              
+POS_FILETYPES 5217                
+POS_OS 5367                
+POS_BROWSER 5593                
+POS_SCREENSIZE 6490                
+POS_UNKNOWNREFERER 6564                
+POS_UNKNOWNREFERERBROWSER 20765               
+POS_ORIGIN 21358               
+POS_SEREFERRALS 21509               
+POS_PAGEREFS 21701               
+POS_SEARCHWORDS 75150               
+POS_KEYWORDS 75328               
+POS_MISC 2217                
+POS_ERRORS 75413               
+POS_CLUSTER 3549                
+POS_SIDER_404 75580               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20170401000601 15373 2690065 33215300530
+FirstTime 20170301002758
+LastTime 20170331233649
+LastUpdate 20170401021123 15373 14964 408 0 0
+TotalVisits 4020                
+TotalUnique 2194                
+MonthHostsKnown 0                   
+MonthHostsUnknown 2325                
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 353 393 4383255 116 122 223493
+1 282 340 928885 75 79 221893
+2 290 306 655665 90 93 248361
+3 302 322 654818 121 124 184097
+4 373 394 3959784 67 75 229426
+5 383 399 4181925 163 191 363178
+6 2492 2510 8541016 56 59 97187
+7 372 398 1053468 86 89 157654
+8 393 440 1333029 601 605 842022
+9 422 467 2087235 113 128 236556
+10 418 462 1452266 379 381 257670
+11 485 545 1506251 121 124 178218
+12 403 420 1867790 62 65 175156
+13 432 494 2075301 89 90 181776
+14 433 512 1917249 72 74 150370
+15 414 472 1243118 87 95 170014
+16 444 486 1509955 105 111 208924
+17 353 448 1453118 127 131 266100
+18 304 366 1340317 56 58 115295
+19 354 379 801746 112 113 148984
+20 312 339 788620 63 67 165486
+21 281 301 642720 97 100 255180
+22 354 425 2276072 115 133 307090
+23 412 438 1838271 131 144 313248
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 11061 12056 48491874
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 24
+bot[+:,\.\;\/\\-] 459 1146862 20170331215851 0
+spider 417 693702 20170331235737 0
+java 241 442068 20170330142758 0
+googlebot 177 972069 20170331173709 0
+baiduspider 157 483765 20170331073919 0
+no_user_agent 73 298275 20170331210424 0
+wordpress 62 0 20170331161547 0
+robot 55 116760 20170330112543 0
+sogou 44 156263 20170331174739 0
+crawl 38 70776 20170331170948 0
+powermarks 7 30247 20170317133406 0
+exabot 9 24295 20170325113917 0
+phantom 28 122605 20170326234929 0
+slurp 20 42374 20170324220441 0
+python 8 34568 20170327133110 0
+surveybot 2 8642 20170321081631 0
+legs 1 4321 20170330025110 0
+psbot 2 5045 20170313005427 0
+mj12bot 13 31940 20170315040119 0
+linkbot 1 700 20170316143216 0
+yandex 16 84677 20170302232911 0
+msiecrawler 9 38889 20170317224635 0
+msnbot\-media 4 6505 20170331013256 0
+nutch 2 5028 20170328072904 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 5
+php 8234 35922475 0 0
+html 2620 5346039 0 0
+jpg 310 6317232 0 0
+htm 207 156200 0 0
+gif 685 749928 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 17
+winlong 233
+winxp 1269
+win2000 68
+winvista 151
+win95 11
+win2003 194
+unix 29
+winnt 458
+win98 8
+linuxubuntu 12
+linux 140
+win16 15
+macosx 851
+winme 12
+bsdfreebsd 2
+Unknown 887
+win2008 7716
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 62
+firefox28.0 34
+firefox14.0 2
+msie6.0 321
+webcapture 3
+firefox4.0.1 1
+firefox3.6 1
+chrome 855
+firefox26.0 1
+firefox3.0.1 53
+msie4.00 219
+firefox52.0 24
+firefox18.0 2238
+msie4.01 5
+lynx 1
+firefox49.0 1
+msie6.00 206
+firefox31.0 41
+netscape4.76 10
+msie8.0 11
+firefox6.0.2 21
+firefox43.0 1
+netscape3.0 2
+netscape0.91 2
+msie7.0 23
+firefox40.1 4744
+msie2.0 11
+msie5.0 20
+msie9.0 117
+Unknown 67
+netscape 18
+firefox50.0 58
+firefox32.0 691
+netscape4.61 10
+firefox48.0 82
+msie3.00 215
+opera 106
+firefox21.0 6
+firefox29.0 134
+msie5.5 24
+firefox46.0 1
+firefox12.0 1
+firefox45.0 7
+firefox47.0 2
+netscape4.79 10
+msie5.00 210
+msie2.00 226
+firefox33.0 54
+firefox25.0 1
+mozilla 161
+netscape5.0 1
+firefox14.0.1 2
+msie7.00 209
+msie10.0 6
+firefox3.6.28 1
+firefox51.0 2
+firefox3.6.3 1
+firebird 1
+firefox19.0 1
+firefox36.0 52
+safari 714
+firefox3.6.8 3
+firefox3.0.15 11
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 225
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2006) 20170328154231
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2009) 20170324113352
+HEADMasterSEO 20170301131041
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2002) 20170329131103
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2009) 20170330024651
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2009) 20170329134455
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2006) 20170301162855
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2006) 20170322231647
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2007) 20170302004609
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2006) 20170312202257
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2002) 20170308205336
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2007) 20170328233430
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2002) 20170321110629
+scrapy-redis_(_https://github.com/rolando/scrapy-redis) 20170315064035
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2006) 20170329034027
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2002) 20170330165635
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2004) 20170322012917
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2007) 20170328154213
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2009) 20170331170058
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2009) 20170329002434
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2007) 20170306194030
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2007) 20170315011220
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2002) 20170326155111
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2006) 20170329200244
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2004) 20170309023859
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2004) 20170326003341
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2009) 20170314050544
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2007) 20170329002434
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2004) 20170318003326
+panscient.com 20170321224305
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2007) 20170327151449
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2002) 20170330154051
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2006) 20170326121426
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2009) 20170327193647
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2007) 20170318211348
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2004) 20170309191906
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2004) 20170331171719
+SafeDNSBot_(https://www.safedns.com/searchbot) 20170325174640
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2002) 20170327115154
+M 20170318090354
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2006) 20170312163118
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2009) 20170310005402
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2007) 20170331140730
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2007) 20170327151449
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2006) 20170328155329
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2009) 20170310023944
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2004) 20170301213328
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2006) 20170327235105
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2004) 20170331203522
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2009) 20170311202211
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2004) 20170330154054
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2004) 20170331134809
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2006) 20170311085010
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2004) 20170311025628
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2006) 20170308203430
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2009) 20170330235702
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2009) 20170315032738
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2009) 20170312130323
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2004) 20170304131657
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2006) 20170330121426
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2009) 20170310145109
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2002) 20170326154253
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2004) 20170323224430
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2006) 20170327193104
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2002) 20170327230815
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2007) 20170304034743
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2004) 20170315053420
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2006) 20170329140647
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2002) 20170309142135
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2006) 20170329002433
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2004) 20170304100016
+Lynx/2.8.8dev.3_libwww-FM/2.14_SSL-MM/1.4.1 20170301084704
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2004) 20170330192529
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20170313201541
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2004) 20170328195647
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2002) 20170331134012
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2006) 20170312130353
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2006) 20170306161907
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2004) 20170312231112
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2009) 20170330194038
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2002) 20170326204850
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2007) 20170311232150
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2006) 20170325124418
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2002) 20170310172315
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2009) 20170315102000
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2002) 20170327193104
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2009) 20170331185923
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2007) 20170315212232
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2004) 20170330124052
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2007) 20170314041706
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2002) 20170314114347
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2009) 20170310211957
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2002) 20170329002434
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2002) 20170324114122
+Mozilla/5.0_zgrab/0.x 20170301162723
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2007) 20170331204715
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2009) 20170306041206
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2007) 20170329044239
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2006) 20170308234101
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2002) 20170325124418
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2009) 20170324152827
+Mozilla/6.0_(compatible;_MSIE4.00;_Windows_2002) 20170311052201
+BUbiNG_(_http://law.di.unimi.it/BUbiNG.html) 20170329003749
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2007) 20170330194133
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2002) 20170327235105
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2007) 20170329131543
+Mozilla/8.0_(compatible;_MSIE6.00;_Windows_2007) 20170310041655
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2004) 20170323224431
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2002) 20170322231321
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2004) 20170320212255
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2009) 20170330154548
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2006) 20170331004440
+Mozilla/8.0_(compatible;_MSIE3.00;_Windows_2007) 20170311033050
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2006) 20170327151514
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2007) 20170316011050
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2009) 20170326235659
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2006) 20170313024551
+Mozilla/5.0_(compatible;_MSIE6.00;_Windows_2004) 20170314205630
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2002) 20170330194041
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2006) 20170316011049
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2002) 20170327001047
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2007) 20170309035020
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2009) 20170309151747
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2009) 20170329162603
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2009) 20170327114651
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2002) 20170327005218
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2004) 20170331170610
+Mozilla/5.0_(compatible;_Gookey.co/1.0;__http://gookey.co/) 20170327014743
+Mozilla/3.0_(compatible;_MSIE7.00;_Windows_2002) 20170315151452
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2004) 20170331142355
+Mozilla/5.0_(compatible;_Dataprovider.com;) 20170326222310
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2009) 20170329233954
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2009) 20170328200201
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2004) 20170315034119
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2006) 20170326210346
+Mozilla/4.0_(compatible;_MSIE4.00;_Windows_2002) 20170323210846
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2009) 20170329031409
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2002) 20170331140815
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2004) 20170314203031
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2004) 20170314024340
+Go-http-client/1.1 20170329030134
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2004) 20170330121923
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2006) 20170319015546
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2007) 20170301230048
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2007) 20170309192712
+Mozilla/2.0_(compatible;_MSIE3.00;_Windows_2006) 20170311115026
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2002) 20170323224431
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2006) 20170327195408
+Ruby 20170315080354
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2002) 20170329132416
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2007) 20170327151523
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2006) 20170311143137
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2002) 20170315203452
+Mozilla/2.0_(compatible;_MSIE6.00;_Windows_2002) 20170329195110
+Mozilla/4.0_(compatible;_MSIE5.00;_Windows_2002) 20170322231321
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2006) 20170313022913
+mozilla 20170326234925
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2006) 20170321155300
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2007) 20170329233954
+Mozilla/2.0_(compatible;_MSIE5.00;_Windows_2007) 20170328154714
+Mozilla/5.0_(compatible;_ips-agent) 20170301204657
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2009) 20170323224430
+Mozilla/7.0_(compatible;_MSIE7.00;_Windows_2004) 20170327235106
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2007) 20170321135332
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2006) 20170329163640
+Mozilla/4.0_(compatible;_MSIE3.00;_Windows_2002) 20170330192629
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2007) 20170313003808
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2007) 20170330160248
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2002) 20170327120524
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2007) 20170331170752
+Mozilla/4.0_(compatible;_MSIE6.00;_Windows_2004) 20170316211216
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2006) 20170314003733
+Faraday_v0.9.1 20170315080353
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2004) 20170330125923
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2007) 20170309135839
+Mozilla/5.0_(compatible;_MSIE5.00;_Windows_2009) 20170324225659
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2007) 20170310012547
+Mozilla/3.0_(compatible;_MSIE4.00;_Windows_2007) 20170329013427
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2009) 20170330121840
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2009) 20170330014129
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2002) 20170330235435
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2006) 20170329131557
+Mozilla/6.0_(compatible;_MSIE7.00;_Windows_2009) 20170330235717
+Mozilla/3.0_(compatible;_MSIE6.00;_Windows_2004) 20170328155331
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2004) 20170328203155
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2004) 20170326122756
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2009) 20170310012828
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2006) 20170316211216
+Mozilla/6.0_(compatible;_MSIE2.00;_Windows_2006) 20170308162454
+Mozilla/3.0_(compatible;_MSIE5.00;_Windows_2009) 20170329195524
+Mozilla/5.0_(compatible;_MSIE7.00;_Windows_2006) 20170315000636
+Mozilla/3.0_(compatible;_WebCapture_2.0;_Auto;_Windows) 20170329010659
+Mozilla/6.0_(compatible;_MSIE5.00;_Windows_2009) 20170330235707
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2004) 20170304222126
+Mozilla/5.0_(compatible;_MSIE4.00;_Windows_2007) 20170328201208
+Mozilla/7.0_(compatible;_MSIE4.00;_Windows_2002) 20170325124418
+Mozilla/4.0_(compatible;_MSIE2.00;_Windows_2007) 20170311052713
+Mozilla/6.0_(compatible;_MSIE6.00;_Windows_2006) 20170311202124
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2004) 20170306143601
+Mozilla/7.0_(compatible;_MSIE2.00;_Windows_2007) 20170325213255
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2004) 20170330195343
+Mozilla/8.0_(compatible;_MSIE4.00;_Windows_2007) 20170309141846
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2007) 20170328001446
+Mozilla/8.0_(compatible;_MSIE7.00;_Windows_2007) 20170321204529
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2009) 20170331164622
+Mozilla/7.0_(compatible;_MSIE6.00;_Windows_2009) 20170330124920
+Mozilla/2.0_(compatible;_MSIE7.00;_Windows_2002) 20170329113649
+Mozilla/7.0_(compatible;_MSIE5.00;_Windows_2002) 20170327193648
+Mozilla/0.91_Beta_(Windows) 20170317170227
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2007) 20170316005917
+com.google.GoogleMobile/23.0.0_iPad/10.2.1_hw/iPad4_4 20170304182951
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2004) 20170318003431
+Mozilla/3.0_(compatible;_MSIE2.00;_Windows_2004) 20170331203522
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2006) 20170310083011
+Mozilla/2.0_(compatible;_MSIE4.00;_Windows_2004) 20170325203713
+Mozilla/8.0_(compatible;_MSIE2.00;_Windows_2006) 20170331181820
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2006) 20170331182155
+Mozilla/5.0_(compatible;_MSIE3.00;_Windows_2002) 20170309220324
+Mozilla/3.0_(compatible;_MSIE3.00;_Windows_2009) 20170327033711
+Mozilla/5.0_(compatible;_MSIE2.00;_Windows_2009) 20170321204853
+Mozilla/4.0_(compatible;_MSIE7.00;_Windows_2002) 20170324113033
+Mozilla/7.0_(compatible;_MSIE3.00;_Windows_2002) 20170312201137
+Mozilla/2.0_(compatible;_MSIE2.00;_Windows_2007) 20170325203718
+Mozilla/6.0_(compatible;_MSIE3.00;_Windows_2009) 20170329195524
+Mozilla/8.0_(compatible;_MSIE5.00;_Windows_2002) 20170329162219
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 11
+HEADMasterSEO 20170301131041
+Ruby 20170315080354
+scrapy-redis_(_https://github.com/rolando/scrapy-redis) 20170315064035
+Faraday_v0.9.1 20170315080353
+panscient.com 20170321224305
+BUbiNG_(_http://law.di.unimi.it/BUbiNG.html) 20170329003749
+SafeDNSBot_(https://www.safedns.com/searchbot) 20170325174640
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20170313201541
+com.google.GoogleMobile/23.0.0_iPad/10.2.1_hw/iPad4_4 20170304182951
+M 20170318090354
+Go-http-client/1.1 20170329030134
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 8615 8781
+From1 2 2
+From2 369 379
+From3 1768 1769
+From4 307 1125
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 4
+google 309 319
+baidu 3 3
+yandex 56 56
+yahoo 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 909
+http://autoua.top 39 39
+http://gamesua.top 37 37
+http://www.loftshop.com.ua/otdykh-i-turizm/butylki-dlya-vody-i-flyagi/butylki-dlya-vody.html 17 17
+http://running-line.ru 14 14
+http://advocat777.com.ua 13 13
+http://kashubadesign.ru 13 13
+http://www.xn--80ardojfh.kz 12 12
+http://vash-crim.ru/index.php 12 12
+http://xxxnatelefon.ru 12 12
+https://sitevizitka.kiev.ua 12 12
+http://passians.ru/populyarnye-pasyansy/pasyans-polumesyats.html 4 4
+http://deluxedance.ru/product/red-dress/ 3 3
+http://iqrok.ru/category/igri-dla-detei/ 1 1
+http://taxi-v-eisk.ru 6 6
+http://jetski-tenerife.com/de/destinations/ 2 2
+http://europacenter.org.ua/gruppy-dlya-sozavisimyh/ 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/15-master-klassy/51-raspisanie-detskikh-master-klassov-v-grk-tsarjovka-na-2015g.html 1 1
+http://dacha59.ru 5 5
+http://passians.ru/populyarnye-pasyansy/pasyans-pauk.html 1 1
+https://vosstanovim.by/vosstanovit-foto-na-planshete-samsung 1 1
+http://masternadom24.ru/uslugi-santehnika 1 1
+https://teman.com.ua/cars/renault/trafic 2 2
+http://deluxedance.ru/novye-gruppy-v-novom-godu/ 1 1
+http://gentea.ru/podarochnyy-nabor-elitnogo-chernogo-chaya-chaynyy-vostorg-5 1 1
+http://banket-restoran.su/products/kanape/product-ovoschnoe-kanape-iz-sladkoy-papriki-redisa-pomidorchika-cherri 1 1
+http://store-watch.ru/catalog/kopiya_iPhone_SE 2 2
+http://forex-method.ru 1 1
+http://alesana.info/tag/steevi-jaimz/ 1 1
+http://mp3minus.com/in/a/ashanti/focus.mp3.html 1 1
+https://teman.com.ua/cars/LEXUS 1 1
+https://mamsa.ru/planning/vliyanie-alkogolya-na-zachatie-yavlyaetsya-li-spirtnoe-ugrozoj-dlya-ploda 1 1
+https://evakuator-orle.ru/%d1%83%d1%82%d0%b8%d0%bb%d0%b8%d0%b7%d0%b0%d1%86%d0%b8%d1%8f-%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f.html 1 1
+http://banket-restoran.su/products/deserty-i-vypechka/deserty/product-klassicheskiy-desert-krema-katalana-kremanka 1 1
+http://krasnodar.nodup.ru 3 3
+http://www.xn--d1abaak8bi.xn--80asehdb/uslugi-dachny-pereezd 1 1
+http://extragfx.top/lightroom/ 1 1
+https://pamjatnik.com.ua/statji-o-pamjatnikah/89-chto-takoe-stela 1 1
+https://www.spokiy.com/poleznaya-informatsiya/78-krematsiya.html 1 1
+http://forum-family.ru/semeynyi-doktor/kak-vernut-muzha.html 1 1
+http://rupolitshow.ru/shuster-live-budni-07-12-2016.html 1 1
+http://moskva.nodup.ru 8 8
+https://carivka.com.ua/otzyvy.html 1 1
+http://www.mai-club.ru/spetsialistyi.html 2 2
+http://iron-spb.ru/services/konsaltingovye-uslugi/ 1 1
+https://www.websolution.com.ua/blog/172-razrabotka-sajta-s-chego-nachinat.html 1 1
+http://forex-method.ru/chto-delat-kogda-treyder-boitsya-vhodit-limitnym-orderom 1 1
+http://deluxedance.ru/project/klubnye-tancy/ 1 1
+http://reachable.ru/art/prichiny_i_usloviya_prestupnosti/ 2 2
+http://extragfx.top/after/2357-ultimate-production-reel-project-for-after-effects-videohive.html 1 1
+http://scrollex.ru 2 2
+http://masternadom24.ru/remont-i-zamena-elektroprovodki 1 1
+http://dacha59.ru/akcii/ 1 1
+https://freedom.co.ua/deco-bianca 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-ofisov-i-biznes-centrov/ 2 2
+http://chemodany.xyz/bag-21244.html 1 1
+http://gentea.ru/podarochnyy-nabor-dlya-chaepitiya-izyskannoe-chaepitie-3 1 1
+https://www.dna-sklad.ru 1 1
+http://binary-options24.ru/page_na-kakom-periode-luchshe-torgovat-binarnimi-optsionami.html 1 1
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/dekorativnye-elementy.html 1 1
+https://carivka.com.ua/corporative/korporativy-firm.html 2 2
+http://masternadom24.ru/trubi-rexau-2 1 1
+https://carivka.com.ua/news/86-8-marta-v-restorane-tsarivka-2017.html 2 2
+http://cosmetic.donna7753191.ru 10 10
+http://lotoflotto.ru/online-casino/rating/vulcan-deluxe.htm 1 1
+https://nashkomp.ru/kak-obnovit-telegram-besplatno-na-kompe-android-ayfone 1 1
+http://nl.zobra.info 2 2
+https://pamjatnik.com.ua/istoria-i-traditzii/140-2012-06-25-15-30-23 1 1
+https://www.spokiy.com/en/funeral-monuments.html 1 1
+http://deluxedance.ru/project/body-balet/ 1 1
+http://khirurgiyapecheni.ru/lechenie-rak-pechenie/dobrokachestvennye-opukholi-pecheni 2 2
+http://masternadom24.ru/remont-kvartir 1 1
+https://www.websolution.com.ua/services/sites-creation.html 1 1
+http://novaera.su/narkomaniya-i-alkogolizm-kak-sotsialnoe-yavlenie/ 1 1
+http://novaera.su/lechenie-alkogolizma/vyvod-iz-zapoya/ 1 1
+http://arnikamebel.ru/catalog/divany_ekonom/ 1 1
+http://jetski-tenerife.com/ru/two-hours-tour/ 1 1
+https://carivka.com.ua/articles/13-kak-vybrat-restoran-dlya-svadby.html 2 2
+http://masternadom24.ru/about 1 1
+http://x-true.info 4 4
+http://maxpixel.top/source/633-wall-mockup-sticker-mockup-vol-181-1117131.html 1 1
+http://krasnoyarsk.s-nk.ru/otdelka.html 1 1
+http://alesana.info/alternativa/albom-kruiz-po-mertvomu-moryu/ 1 1
+https://ptb.in.ua/bloki_pitaniya/ 1 1
+http://khirurgiyapecheni.ru/lechenie-rak-pechenie/metastazy-raka-obodochnoj-i-pryamoj-kishki-v-pechen 2 2
+http://reachable.ru/inf1/tecnics/tmo/ 1 1
+http://banket-restoran.ru/keytering-populyarnyy-vid-uslug.html 1 1
+http://novosibirsk.s-nk.ru/stroim-doma.html 1 1
+http://www.s-komf.ru/portfolio/remont-kvartir-reutov-oktyabrya-novostrojka 1 1
+http://extragfx.top/backgrounds/10122-watercolor-textures-vol-1-1227736.html 1 1
+http://scrollex.ru/01/tyuning-i-aerografiya-indijskix-taksi-ot-taxi-fabric-v-mumbai/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/uslugi/gravirovka-na-pamyatnikakh.html 2 2
+http://binary-options24.ru/page_vse-brokeri-binarnih-optsionov-s-minimalnim-depozitom.html 1 1
+http://sstroy44.ru 3 3
+http://alesana.info/luchshie-albomy-drevnosti/chetvertyj-albom-hysteria/ 1 1
+http://numizzmat.com/coins/katalog-monet/rossiya/2002/ 1 1
+http://www.rendstroy.ru/e-store/50/5703/ 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/71-strelba-iz-luka.html 1 1
+https://pamjatnik.com.ua/shjedjevry-mirovoj-arkhitjektury/167-piramidy-gizy 1 1
+https://www.dna-sklad.ru/Chto_lechim/sustavy.htm 1 1
+http://gentea.ru/nizhnyaya-kolba 1 1
+http://maxpixel.top/stock/1903-string-instruments-guitar-compilation-clip.html 1 1
+http://www.rendstroy.ru/e-store/47/4653/ 1 1
+http://masternadom24.ru/ustanovka-chugunnoy-vanny 1 1
+https://vosstanovim.by/vosstanovlenie-fleshki-posle-formatirovaniya 1 1
+http://www.craftburg.ru 5 5
+http://www.partybunny.ru 8 8
+http://kriminalisty.ru/stati/video/dokumentalnye/sledy-vystrela-sudebnaja-ballistika.html 1 1
+https://ecepu.ru/schetchiki-vody/ustanovka 1 1
+http://jetski-tenerife.com 2 2
+http://forex-method.ru/primer-vhodov-po-metodu-jarroo 1 1
+http://avtolombard-krasnodar.ru 9 9
+http://kriminalisty.ru/stati/yekspertiza/vzrivotehnicheskaya.html 1 1
+http://masternadom24.ru/remont-vannoi-komnaty 1 1
+http://lotoflotto.ru/totalizator-online/reyting-binarnyh-brokerov/iqoption.htm 2 2
+http://forex-method.ru/skachat/programmy-fayly 1 1
+http://banket-restoran.ru/wedding.html 1 1
+https://www.dna-sklad.ru/info/parazity.html 1 1
+http://masternadom24.ru/otoplenie-2 1 1
+http://zajm-zalog-krasnodar.ru 6 6
+http://masternadom24.ru/otoplenie 1 1
+https://teman.com.ua/select/batteries 1 1
+http://masternadom24.ru/ustanovka-sistem-otopleniya 1 1
+https://mamsa.ru/planning/ovulation/zachatie-malysha 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/73-batut.html 1 1
+http://reachable.ru/inf/blog/duhovnyj_vybor/ 2 2
+https://stop-zavisimost.com/lvov/ 1 1
+http://gentea.ru/tea-park 1 1
+http://www.mai-club.ru/allnews/8-novost-1.html 1 1
+https://www.vo5.org/36-gigantskyj-piton-prokovtnuv-dvoh-kiz-i-stav-zirkoyu-internetu 1 1
+http://mp3minus.com/in/s/salsa/cuba.mp3.html 1 1
+https://pamjatnik.com.ua/statji-o-stroitelstve/105-vhodnye-gruppy 1 1
+http://banket-restoran.ru/kakie-salaty-lyubyat-v-rossii.html 1 1
+http://forex-method.ru/skachat/literatura 1 1
+https://www.spokiy.com/poleznaya-informatsiya/89-krematsiya-osobennosti-i-nyuansy.html 1 1
+http://arnikamebel.ru/catalog/pufy_i_banketki/ 1 1
+https://www.spokiy.com/en/ 3 3
+https://freedom.co.ua/cotton-box 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/photo/wrbzvnb24fy/2-0-59 1 1
+http://pt.zobra.info/novosti-igry 1 1
+https://www.spokiy.com/poleznaya-informatsiya/95-vstrecha-gruza-200-v-aeroportu-borispol-kiev.html 1 1
+https://www.spokiy.com/kontakty.html 1 1
+https://www.websolution.com.ua/services/sites-support.html 1 1
+http://rupolitshow.ru/pravo-golosa-poslednij-vypusk-13-02-2017.html 1 1
+http://passians.ru/populyarnye-pasyansy/pasyans-alladin.html 2 2
+https://freedom.co.ua/u-s-polo-a-s-s-n 1 1
+https://www.pamyatniki-in-kiev.com.ua/uslugi.html 2 2
+https://nashkomp.ru/dobavit-gruppu-voyti-i-vyiyti-iz-gruppyi-v-telegram 1 1
+https://www.dna-sklad.ru/info/video_new_fabrica.html 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-detskih-sadov-i-doshkolnyh-uchrezhdeniy/ 1 1
+http://coolnstore.ru/holodilnie-kameri-dlya-myasa 11 11
+http://abakan.s-nk.ru 1 1
+http://alesana.info/luchshie-albomy-drevnosti/albom-look-what-the-cat-dragged-in/ 1 1
+https://www.spokiy.com/ritualnye-pamyatniki.html 1 1
+http://dk.zobra.info/genres/action 1 1
+http://fotosgirls.ru 9 9
+http://genezis.by/gomel/reabilitacziya/programma-reabilitaczii/ 1 1
+http://extragfx.top/source/12596-soap-bar-paper-sleeve-mock-up-19529641.html 1 1
+http://masternadom24.ru/ukhod-za-santekhnikoj 1 1
+http://oknazhuk.ru/otdelka-balkona 2 2
+https://carivka.com.ua/corporative/konferentsii.html 2 2
+https://vosstanovim.by/vosstanovlenie-dannyih-posle-zalitiya-vodoy-iphone-6 1 1
+https://bridestopsites.com/category/russian-mail-order-brides/ 2 2
+http://jetski-tenerife.com/de/two-hours-tour/ 2 2
+https://pamjatnik.com.ua/ritualnaja-productsia/kresty-iz-granita 2 2
+http://passians.ru/starinnye-pasyansy.html 2 2
+http://masternadom24.ru/montazh-trub-kanalizacii 1 1
+http://gentea.ru/osobennosti-i-sroki-khraneniya-puehra-i-listovogo-chaya 1 1
+http://banket-restoran.ru/zakaz-mashiny-na-svadbu.html 1 1
+http://stickers-market.ru 2 2
+https://ecepu.ru/potrebitelyu/press/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/uslugi/metallicheskie-konstruktsii.html 1 1
+http://genezis.by/gomel/lechenie/narkomaniya/ 2 2
+https://www.tattooreligion.ru 8 8
+http://mp3minus.com/in/p/paul_mccartney/bip-bop.mp3.html 1 1
+https://freedom.co.ua/nazenin 2 2
+http://forex-method.ru/pochemu-professionalnye-treydery-zarabatyvayut-dengi-vy-net 1 1
+http://nsk.club/poster/1985-beguschaja-ot-realnosti.html 1 1
+https://carivka.com.ua/foto-video.html 1 1
+https://teman.com.ua/cars/OPEL 1 1
+http://iron-spb.ru/services/ 1 1
+http://expertblog.info 5 5
+http://asupro.com 9 9
+https://pamjatnik.com.ua/uslugi-info/3d-modelirovanie-pamjatnikov 1 1
+https://www.spokiy.com/sarkofagi-eksklyuziv.html 1 1
+http://arnikamebel.ru/catalog/metallokarkasy/ 2 2
+http://zarabotat-na-sajte.ru 2 2
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B4%D0%BE%D1%81%D0%BA%D0%B0/ 2 2
+http://www.log-s.com 1 1
+http://alesana.info/alternativa/radiohead-ne-priedet-v-rossiyu/ 1 1
+https://www.websolution.com.ua/portfolio/188-appletree.html 1 1
+http://store-watch.ru/catalog/chasy-samurai 1 1
+https://zlathunter.ru/nozhi-shkurosemnie/nozh-ris-standart 1 1
+https://freedom.co.ua/mariposa 1 1
+http://gentea.ru/aromatizirovannyj-chaj/ 1 1
+http://lt.zobra.info/novosti-igry 1 1
+http://forex-method.ru/torgovye-strategii/stati-lansa-begsa 1 1
+https://carivka.com.ua/news/84-pasha.html 1 1
+https://en.altezza.travel 9 9
+http://deluxedance.ru/project/tancy-dlya-detei/ 1 1
+https://vosstanovim.by/vosstanovlenie-foto-i-video-s-tsifrovogo-fotoapparata 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-predpriyatij-obyektov-proizvodstvennyh-predpriyatij/ 1 1
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F-%D0%B4%D0%BE%D1%81%D0%BA%D0%B0/ 1 1
+http://gentea.ru/zhenshenevyy-ulun 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-vuza/ 1 1
+http://www.westcomp.ru/catalog/transivery_hp_sfp/ 1 1
+http://foto-galaxy.ru/fotoramki/2500-ramka-dlya-vlyublennyh-tvoy-valentin.html 1 1
+http://asupro.com/building/technology/structure-building-automation-system-bms.html 1 1
+https://www.spokiy.com/en/funeral-crosses.html 1 1
+http://reachable.ru/inf/blog/pomowniki/ 1 1
+https://www.dna-sklad.ru/info/100-tovarov.html 1 1
+http://foto-galaxy.ru/fotoramki/59792-pozdravitelnaya-ramka-dlya-fotografiy-k-8-marta-s-krasnymi-tyulpanami-i-narcissami.html 1 1
+http://banket-restoran.su/products/posuda/product-lozhka-chaynaya-plastikovaya-13-5-sm-metallik 1 1
+http://reachable.ru/inf1/tecnics/mehdi/ 1 1
+https://babyfashion96.ru/dlya-devochek/ 1 1
+http://meds-online24.com 2 2
+http://europacenter.org.ua/centers/belaya-tserkov/ 1 1
+http://lotoflotto.ru/totalizator-online/reyting-bukmekerov/william-hill.htm 1 1
+http://pk-pomosch.ru 3 3
+http://m.facebook.com 1 1
+http://www.westcomp.ru/catalog/servernye_komplektuyushchie_salazki_dlya_hdd_sun/sun_microsystems_3_5_fc_hard_drive_tray_caddy_for_sun_storagetek_2501_2510_2530_2540_540_7621/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/uslugi/montazh-demontazh-pamyatnikov.html 4 4
+http://sankt-peterburg.nodup.ru 3 3
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/3d-proekty-pamyatnikov.html 1 1
+https://zlathunter.ru/takticheskogo-naznacheniya/nozh-diversant-rukoyat-beresta-tekstolit 1 1
+http://deluxedance.ru/bodifleks-dlya-nachinayushhix/ 1 1
+http://www.westcomp.ru/news/14365/ 1 1
+http://banket-restoran.ru/staty3.html 1 1
+http://deluxedance.ru/promo_2016/ 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-imushchestva/ 1 1
+http://krasivoe-hd.net 2 2
+http://oknazhuk.ru/bronnici-plastikovie-okna-pvh 3 3
+http://alesana.info/tag/the-hold-steady/ 1 1
+http://gentea.ru/oplata 1 1
+https://teman.com.ua/zapchasti/rulevoe-upravlenie/nasos-gur 1 1
+http://forum-family.ru 2 2
+https://www.websolution.com.ua/portfolio/183-velta.html 1 1
+http://banket-restoran.su/products/ruletiki-rolly-i-tortili/product-ruletiki-iz-tsukini-s-myagkim-syrom 1 1
+http://novaera.su/rehab/reb-centr/ 1 1
+https://zlathunter.ru/rosoruzhie/nozh-spas-4-rukoyat-kozha-latun 1 1
+http://good-mummy.ru 5 5
+https://vosstanovim.by/vosstanovit-dannyie-na-planshete-posle-sbrosa-nastroek 1 1
+http://banket-restoran.su/products/kanape/product-sladkie-kumkvaty-s-pashtetom-iz-utinoy-pecheni 1 1
+http://www.bookmaker-bet.com 10 10
+https://creditmoney.com.ua 5 5
+https://www.spokiy.com/uk/pro-nas.html 1 1
+http://gilsonchiro.xyz 3 3
+https://evakuator-57.ru/evakuator_telefon 1 1
+https://freedom.co.ua/bele-dlya-podrostkov 2 2
+http://mobaster.ru 8 8
+https://www.pamyatniki-in-kiev.com.ua/uslugi/tsokolya-tsvetniki.html 2 2
+http://genezis.by/grodno/lechenie/spajs-zavisimost/ 2 2
+http://banket-restoran.ru/organizovat-furshet-na-rabote-zakazat-v-ofis-ot-300-rubley.html 1 1
+http://dacha59.ru/krysha/ 1 1
+https://www.spokiy.com/uslugi-morga.html 1 1
+https://mamsa.ru/pregnancy/vitamin-e-pri-beremennosti 1 1
+https://freedom.co.ua/storway 1 1
+https://www.websolution.com.ua/blog/177-sozdanie-web-sajtov.html 1 1
+https://mamsa.ru/category/planning 2 2
+https://evakuator-orle.ru/%d0%b8%d0%bd%d1%84%d0%be-%d0%b1%d0%bb%d0%be%d0%b3.html 1 1
+http://mega-polis.biz.ua 8 8
+https://vosstanovim.by/vosstanovlenie-dannyih-s-sd-kartyi-posle-formatirovaniya 1 1
+https://2dm.prohoster.info/domain-registration/domain-whois-lookup.php 3 3
+https://freedom.co.ua/odeyalo-ekopuh 1 1
+https://ecepu.ru/potrebitelyu/press/nuzhna-li-zamena-metal-trub 1 1
+http://advocat777.com.ua 2 2
+https://nashkomp.ru/pozdravlenie-s-novyim-godom-ot-kompyuternogo-portala-nash-kompyuter 1 1
+http://banket-restoran.ru/menyu-kofe-breyka-ot-500-rubley-na-personu.html 1 1
+http://rupolitshow.ru/teoriya-zagovora-zvezda-01-09-2016.html 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-bankov/ 1 1
+https://2dm.prohoster.info/domain-registration/index.php 3 3
+http://titan-luxe.ru/obslujivanie-condicionerov-zapravka-chistka 1 1
+http://cheftea.ru/products/22593086 1 1
+http://banket-restoran.su/products/tartaletki-i-volovany/product-tartaletka-s-parmoy-vyalenymi-tomatami-i-kozim-syrom 1 1
+https://mamsa.ru/newborn/kogda-poyavlyayutsya-pervye-zubki 1 1
+http://nsk.club/poster/1036-oderzhimost.html 1 1
+http://spb.s-nk.ru/otdelka.html 1 1
+http://arnikamebel.ru 2 2
+https://www.bing.com 2 3
+https://evakuator-57.ru/vopros_otvet 1 1
+http://masternadom24.ru/razvodka-kanalizatsii 1 1
+http://deluxedance.ru/shkola-tancev-diva-postigaem-svoe-telo/ 1 1
+http://s-nk.ru/aktualnost-yslyg-myg-na-4as-v-novokuznecke.html 1 1
+http://alesana.info/klipy/james-blunt-goodbye-my-lover-live/ 1 1
+http://rupolitshow.ru/dobrov-v-efire-19-06-2016.html 1 1
+http://mt.zobra.info/genres/action 1 1
+http://nsk.club/poster/1450-sudnaja-noch-3.html 1 1
+https://zlathunter.ru/katalog/nozh-razvedchik-rukoyat-kozha-alyuminiy-1 1 1
+http://iqrok.ru 3 3
+http://photolive.top/effects/250-christmas-tree-3628785-project-for-after-effects-videohive.html 1 1
+http://interior-stickers.ru 8 8
+https://ecepu.ru/schetchiki-vody/obsluzhivanie 2 2
+https://2dm.prohoster.info 3 3
+http://fable.in.ua 2 2
+https://ecepu.ru/potrebitelyu/press/poterya-pasporta-schetchika 1 1
+http://banket-restoran.su/products/napitki/product-voda-evian-v-stekle 1 1
+http://az.zobra.info 1 1
+http://coolnstore.ru/holodilnaya-kamera-dlya-piva 5 5
+https://www.vo5.org/2512-video-krusheniya-vertoleta-s-rossiyanami-v-stambule 1 1
+http://www.mai-club.ru/novosti.html 5 5
+https://pamjatnik.com.ua/statji-o-stroitelstve/149-2012-07-13-05-35-58 1 1
+http://lotoflotto.ru/online-lottery/nacionalnaya-lotereya/mega-millions.htm 2 2
+https://drugspowerstore.com 9 9
+https://www.vo5.org/2259-zemletryasenie-v-turtsii-2-marta-panika-i-ranenye 1 1
+http://evrotekhservis.ru 4 4
+http://banket-restoran.su/products/banketnye-blyuda-iz-ryby-myasa-i-garniry/banketnye-goryachie-blyuda-iz-ryby/product-rechnaya-forel-prigotovlennaya-na-grile-ili-na-paru 1 1
+http://rupolitshow.ru/vladimir-solovev-polnyj-kontakt-18-01-2017.html 1 1
+http://forum-family.ru/seks_i_otnoshenija_polov/raznye-temperamenty-v-posteli-kak-uzhitsya.html 1 1
+https://mamsa.ru/pregnancy/folievaya-kislota-beremennost 1 1
+http://ae.zobra.info/genres/mmorpg 1 1
+http://xn----7sbbahaq9bb5afgiqfliv4m.xn--p1ai 3 3
+https://ptb.in.ua/videonabludenie/videokamery/ip_videokamery/ 1 1
+http://maxpixel.top/psp/4321-project-for-proshow-producer-russian-style-3.html 1 1
+https://gorod-svobody.ru/motivation/ 1 1
+http://www.s-komf.ru/portfolio/remont-kvartir-jeleznodorojnii 2 2
+http://sovetogorod.ru 3 3
+http://tour-msk.pro/kak-zabronirovat-onlajn 2 2
+http://dacha59.ru/poleznaya-informaciya/ 1 1
+http://reachable.ru/inf/blog/smart/ 2 2
+https://freedom.co.ua/tac 1 1
+http://maxpixel.top/vector/398-floral-designs-6.html 1 1
+https://www.websolution.com.ua/portfolio/187-frankische.html 3 3
+http://deluxedance.ru/project/lady-style/ 1 1
+http://alesana.info/tag/prog-klassik/ 1 1
+http://kriminalisty.ru/stati/osnovnye-napravlenija-mezhdunarodnogo-so.html 1 1
+http://foto-galaxy.ru/kalendar/34959-kalendar-ramka-na-2015-god-etim-siyayuschim-zimnim-dnem.html 1 1
+http://gentea.ru/taivan-traditcii-kathestva 1 1
+http://extragfx.top/source/13004-psd-source-i-love-the-salute-of-lilac-and-tulips.html 1 1
+http://banket-restoran.su/products/furshetnye-salaty-v-portsionnyh-stakanchikah/product-ovoschnaya-zakuska-v-stakanchikah-s-orehovym-dip-sousom 1 1
+https://pamjatnik.com.ua/istoria-i-traditzii/119-2012-05-06-14-46-46 1 1
+https://carivka.com.ua/news/75-otkrytie-hamama.html 1 1
+https://freedom.co.ua/marieclaire 1 1
+https://pamjatnik.com.ua/2013-09-09-08-46-06/action-strojka 1 1
+http://chita.xxxrus.org 3 3
+http://www.s-komf.ru/portfolio/remont-kvartir-mitischi 5 5
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/pamyatniki-v-vide-serdtsa.html 2 2
+http://www.fodors.com/world/north-america/usa/massachusetts/the-berkshires/things-to-do/shopping/reviews/blueberry-hill-farm-605864 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-aeroportov-i-obektov-ajeroporta/ 1 1
+http://inetgoals.ru 3 3
+https://evakuator-57.ru/kak-perevozyat-avtomobili 1 1
+http://gentea.ru/podarochnyy-nabor-elitnogo-dorogogo-chaya-chaynyy-vostorg-4 1 1
+https://nashkomp.ru/kak-v-telegram-zvonit-besplatno-i-onlayn-na-kompe-telefone 1 1
+http://www.mywedding.com/bennettanya/custom5.html 2 2
+http://foto-galaxy.ru/clipart/38335-romanticheskiy-skrap-komplekt-hold-on-skachat-besplatno-s-foto-galaxy.html 1 1
+http://centerreklama.ru 11 11
+http://domashnee-kafe.ru/magazin-chaya-i-kofe/ovechiy-syir-evropeyskoe-kachestvo/ 1 1
+http://novaera.su/dt_testimonials/maksim-spasibo-novoj-ere/ 1 1
+http://fable.in.ua 8 8
+https://vosstanovim.by/vosstanovlenie-tablitsyi-razdelov-fleshki 1 1
+https://nashkomp.ru/user-name-telegram-vse-o-nastroyke-i-smene-imeni 1 1
+http://banket-restoran.su/products/nabory-i-blyuda-dlya-kofe-breyka/product-mini-pirozhki-s-gribami 1 1
+http://favoritpc.com.ua 3 3
+http://voloomoney.com 9 9
+http://maxpixel.top/after/2887-happy-valentines-day-badges-pack-project-for-after-effects-videohive.html 1 1
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/dvojnye-pamjatniki.html 1 1
+http://titan-luxe.ru/conditioners/fujitsu 1 1
+http://khirurgiyapecheni.ru 2 2
+http://tolyatti.s-nk.ru/yslygi.html 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/photo/vizitka/2-0-21 1 1
+http://www.rendstroy.ru/guarantee/ 1 1
+https://www.spokiy.com/uk/odyag-dlya-pomerlikh.html 2 2
+https://carivka.com.ua/restoran/gallery-restaurant.html 2 2
+http://burger-imperia.com 5 5
+https://urolog-na-domu.ru/bolshe-poloviny-britancev-cherez-10-let-bydyt-stradat-ojireniem-ychenye.html 1 1
+http://domashnee-kafe.ru/magazin-chaya-i-kofe/ekzoticheskie-fruktyi-zelenyiy/ 1 1
+http://intimshop-fantasy.ru 8 8
+http://oknazhuk.ru/laminirovannye_okna_zhukovsky 1 1
+http://banket-restoran.ru/zakaz-edy-iz-restorana-domoy-ili-v-ofis.html 2 2
+https://teman.com.ua/select/motor_oils 1 1
+https://www.spokiy.com/gruz-200.html 1 1
+http://rupolitshow.ru/akcenty-nedeli-27-03-2016.html 1 1
+http://www.xn--d1abaak8bi.xn--80asehdb/dachny-pereezd-s-gruzchikami 1 1
+http://store-watch.ru/catalog/kitaiskii_iPhone 1 1
+http://extragfx.top/backgrounds/8719-watercolor-textures-651096.html 1 1
+https://www.stomdibrova.com.ua/contacts.html 4 4
+http://photolive.top/scraps/3546-scrap-kit-baby-chou.html 1 1
+http://francevent.com/nasha-galereya/ 3 3
+https://freedom.co.ua/pled 1 1
+http://gentea.ru/kak-delayut-chaj-molochnyj-ulun-tekhnologiya-i-osobennosti-proizvodstva 1 1
+http://banket-restoran.su/products/fermerskie-produkty-s-dostavkoy-na-dom/myaso-i-polufabrikaty-iz-ohlazhdennogo-myasa/product-kolbaski-kupaty-dlya-zharki-iz-myasa-telyatiny 1 1
+https://pamjatnik.com.ua/kladbischa-kieva-i-oblasti/234-beloe-kladbische 1 1
+https://www.spokiy.com/organizatsiya-pokhoron.html 2 2
+https://carivka.com.ua/corporative/banket.html 1 1
+http://nalogovyy-kodeks.ru 3 3
+http://domashnee-kafe.ru/magazin-chaya-i-kofe/eksklyuzivchik-dlya-risa-evropeyskoe-kachestvo/ 1 1
+https://teman.com.ua/zapchasti/hodovaya-chast/sharovaya-opora 1 1
+https://babyfashion96.ru/shapki-dlya-devochek/ 1 1
+http://www.xn--d1abaak8bi.xn--80asehdb 1 1
+http://masternadom24.ru/remont-vannoy 1 1
+http://produkto.net 3 3
+https://pamjatnik.com.ua/catalog/category/4-decor 1 1
+https://rutv.site/davaj-pozhenimsya-major-v-setyax-lyubvi-01-02-2017.html 1 1
+http://iron-spb.ru/otzyvy/ 1 1
+https://teman.com.ua/cars/INFINITI 1 1
+https://mamsa.ru/planning/ovulation/bolit-poyasnitsa-posle-ovulyatsii-chto-s-etim-delat 1 1
+http://chemodany.xyz/bag-15773.html 1 1
+http://portomaltese.net/aviaradar/ 9 9
+https://vosstanovim.by/vosstanovlenie-dannyih-s-razbitogo-telefona 1 1
+http://mcar.in.ua 3 3
+https://www.spokiy.com/poleznaya-informatsiya/104-otpevanie-pokojnika.html 1 1
+https://www.spokiy.com/uk/sarkofagy-eksklyuziv.html 1 1
+https://ecepu.ru/schetchiki-vody/poverka 1 1
+https://www.stomdibrova.com.ua/services.html 3 3
+http://nodup.ru 3 3
+http://binary-options24.ru/page_kratkosrochnie-strategii-torgovli-na-binarnih-optsionah.html 1 1
+https://www.vo5.org/2492-uchenye-vpervye-snyali-na-video-kita-remnezuba-tru 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/news/skidka_10_na_uteplenie_fasada/2015-05-08-1 1 1
+http://rupolitshow.ru/vremya-pokazhet-poslednij-vypusk-19-12-2016.html 1 1
+http://www.s-komf.ru/kapitalnyj-remont-kvartir-v-moskve 3 3
+http://novaera.su/lechenie-zavisimosti/ 1 1
+https://evakuator-57.ru/evacuation_minibus 1 1
+https://www.websolution.com.ua/services.html 1 1
+http://titan-luxe.ru/conditioners/mitsubishi-electric 1 1
+http://titan-luxe.ru/conditioners/kentatsu 1 1
+https://teman.com.ua/zapchasti/sistema-ohlazhdeniya/termostat 1 1
+http://gentea.ru/ulun/ 1 1
+http://www.electro-n.ru 9 9
+http://forex-method.ru/raschet-razmera-pozicii-valyutnogo-rynka-foreks-c-pomoshchyu-indikatorov-mt4mm-indikator-calc 1 1
+http://asupro.com/building/technology/benefits-building-automation-sys-eib-knx.html 1 1
+http://photolive.top/actions/6778-low-poly-art-photoshop-action-19524549.html 1 1
+http://photolive.top/lightroom/1679-pro-lightroom-presets-bundle-1106533.html 1 1
+https://woweb.com.ua 8 8
+http://www.rendstroy.ru/e-store/55/5089/ 1 1
+https://stop-zavisimost.com/zakarpate/ 2 2
+https://www.websolution.com.ua/portfolio/68-avtomaster.html 2 2
+http://www.westcomp.ru/photogallery/14572/ 1 1
+https://zlathunter.ru/nozh-ohotnichiy-ns-1p-rukoyat-kozha-tekstolit-01 1 1
+http://banket-restoran.ru/povara-na-meropriyatie-dlya-prigotovleniya-i-servirovki-blyud.html 1 1
+http://mp3minus.com/in/l/lionel_richie_and_diana_ross/endless_love.mp3.html 1 1
+http://kadashihotel.com 2 2
+https://nashkomp.ru/poisk-muzyiki-v-telegramm-muzyikalnyie-botyi-nastroyki-zvukov 2 2
+http://nsk.club/poster/1409-tem-letom.html 1 1
+https://carivka.com.ua/hotels.html 1 1
+http://cheftea.ru/products/27864874 1 1
+http://www.mai-club.ru/zapis-na-zanyatiya.html 1 1
+http://banket-restoran.ru/prazdnovanie-svadby-samyy-torzhestvennyy-den.html 1 1
+https://pamjatnik.com.ua/o-granite/115-granite-lezniki 2 2
+http://stroyhelp-dv.ru 7 7
+http://forex-method.ru/torgovye-strategii/stati-niala-fullera 1 1
+http://reachable.ru 2 2
+http://forex-method.ru/skachat-kurs-po-price-action-avtor-lans-begs 1 1
+http://dacha59.ru/obyavleniya/ 2 2
+https://www.dna-sklad.ru/info/novosti.html 2 2
+https://www.pamyatniki-in-kiev.com.ua/nashe-proizvodstvo.html 2 2
+http://banket-restoran.su/products/banketnoe-menyu-zakuski-i-salaty/holodnye-banketnye-zakuski/product-yazyk-telyachiy-s-hrenom-i-gorchitsey 1 1
+http://lotoflotto.ru/online-casino/rating/eurogrand.htm 1 1
+https://carivka.com.ua/articles/12-kak-vybrat-banketnyj-zal.html 1 1
+http://hu.zobra.info/novosti-igry 1 1
+https://carivka.com.ua/hotels/gallery-hotel.html 1 1
+https://ecepu.ru 1 1
+http://vash-crim.ru 3 3
+http://coolnstore.ru 7 7
+https://gorod-svobody.ru/priznaki-narkomanii/ 1 1
+https://www.spokiy.com/osteregajtes-posrednikov.html 1 1
+http://matras-emm.com/besprujinnye-matrasy.html 2 2
+http://www.log-s.com/2017/01/08/trevozhnaya-sistema-obyazatelnyiy-atribut/ 1 1
+http://genezis.by/vitebsk/narkologiya/ 1 1
+https://www.spokiy.com/uk/vinki-ritualni.html 1 1
+http://www.s-komf.ru/obrazec-smety-na-remont-kvartiny 2 2
+http://kinohall.ru 6 6
+http://forex-method.ru/metod-ghous-torgovlya-lozhnogo-proboya 1 1
+http://lotoflotto.ru/online-lottery/nacionalnaya-lotereya/euromillions.htm 1 1
+https://freedom.co.ua/podushkipodushka-ekopuh 1 1
+http://www.farmerdirect2you.com/farms-MA.aspx 1 1
+http://gentea.ru/kak-opredelit-kachestvennyy-chay 1 1
+http://iron-spb.ru/services/dopolnitelnye-uslugi/organizatsiya-parking-service/ 1 1
+https://www.vo5.org/2232-anchousovyj-tornado-v-glubinah-okeana 1 1
+https://ptb.in.ua/kontrol_dostupa/dovodchiki/ 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/15-master-klassy/53-master-klass-den-smekha-ili-pelmeni-s-syurprizom.html 2 2
+http://arnikamebel.ru/catalog/evroknizhki/ 2 2
+http://alesana.info/zvezdnye-gruppy/reyunion-creed/ 1 1
+http://kriminalisty.ru/stati/technics/pribory/magnitoopticheskii-detektor-banknot-cenn.html 1 1
+http://passians.ru 1 1
+http://farm26.ru 2 2
+http://www.s-komf.ru 3 3
+http://banket-restoran.su/products/banketnye-blyuda-prigotovlennye-tselikom/product-baranya-nozhka-zapechennaya-s-chernoslivom-i-rozmarinom 1 1
+http://domashnee-kafe.ru/magazin-chaya-i-kofe/ozornoy-zelenyiy/ 1 1
+http://banket-restoran.ru/arenda-kofemashiny-v-moskve.html 1 1
+http://deluxedance.ru/detskie-abonementy/ 1 1
+http://khirurgiyapecheni.ru/lechenie-rak-pechenie/opukhol-klatskina 3 3
+http://argokch.ru 3 3
+http://cheftea.ru/products/22720514 1 1
+http://mp3minus.com/in/c/chris_isaak/ 1 1
+http://maxpixel.top/source/1384-wall-mockup-sticker-mockup-vol-165-1115348.html 1 1
+http://alesana.info/intervyu/james-blunt-interview-lorraine-1nov-2010/ 1 1
+http://genezis.by/grodno/lechenie/kodirovanie-ot-alkogolizma/ 1 1
+https://www.websolution.com.ua/portfolio/182-kotlyar.html 1 1
+http://cz.zobra.info/genres/action 2 2
+http://hotloans.ru 10 10
+http://forex-method.ru/tags/literatura-po-price-action-na-russkom 1 1
+http://www.log-s.com/2016/12/11/multimodalnyie-perevozki-iz-kazahstana-v-rossiyu/ 1 1
+https://www.dna-sklad.ru/info/istoria_sozdania.htm 1 1
+http://extragfx.top/png-images/12151-watercolor-brush-stroke-layering-set-1257446.html 1 1
+https://rusdirectory.ru 6 6
+http://deluxedance.ru/product/ballroom-dress/ 1 1
+http://tour-msk.pro/podbor-tura 1 1
+http://gentea.ru/shu-puer/ 1 1
+http://krasnodar-avtolombards.ru 3 3
+http://xn--d1abj0abs9d.in.ua 3 3
+https://vosstanovim.by/vosstanovlenie-skryityih-faylov-na-fleshke 1 1
+http://www.ic-tuebingen.de 4 4
+http://kazan.s-nk.ru/stroim-doma.html 1 1
+http://xn--80aagddcgkbcqbad7amllnejg6dya.xn--p1ai 6 6
+http://titan-luxe.ru/conditioners/timberk 2 2
+https://www.stomdibrova.com.ua/price.html 3 3
+http://masternadom24.ru/vodosnabzhenie-zagorodnogo-doma-2 1 1
+http://domashnee-kafe.ru/recepty-s-chaem-i-kofe/ivan-chay-tselebnyiy-napitok/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/produktsiya.html 3 3
+http://novaera.su/filialy/odessa/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat.html 1 1
+http://guod.me 6 6
+http://forex-method.ru/taktika-kvakera 1 1
+https://www.dna-sklad.ru/Katalog/vazomax.html 1 1
+http://rupolitshow.ru/vremya-pokazhet-poslednij-vypusk-27-12-2016.html 1 1
+http://xn------7cdbapdecfd4ak1bn0amjffj7afu3y.xn--p1ai 2 2
+http://photolive.top/effects/6986-electric-logo-19551097-project-for-after-effects-videohive.html 1 1
+https://ecepu.ru/potrebitelyu/ceny/ 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/master-klassy/51-raspisanie-detskikh-master-klassov-v-grk-tsarjovka-na-2015g.html 2 2
+http://kriminalisty.ru/stati/k-voprosu-o-preduprezhdenii-tjazhkoi-nas.html 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/15-master-klassy/68-master-klass-ice-cream.html 1 1
+https://www.websolution.com.ua/blog/179-web-dizajn-dlya-chego-on-nuzhen.html 1 1
+http://ed-shop01.ru 2 2
+http://foto-galaxy.ru/raznye-futajes/48902-futazh-krasnyy-barhat.html 1 1
+https://gamesua.top 4 4
+https://xn----7sbabm1ahc4b2aqff.su 1 1
+https://ecepu.ru/potrebitelyu/ceny/ustanovka-schetchikov-gaza 1 1
+https://www.spokiy.com/en/ritual-floristry.html 1 1
+http://hundejo.com 1 1
+https://www.spokiy.com/ritualnyj-shatjor.html 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/photo/uteplenie_na_ul_volgogradskoj/2-0-30 1 1
+http://reachable.ru/inf/blog/vizualizaciya_zhelanij/ 1 1
+http://banket-restoran.su/products/ruletiki-rolly-i-tortili/product-ruletiki-iz-baklazhanov-s-ostroy-nachinkoy 1 1
+https://babyfashion96.ru/obuv-dlya-malchikov/ 1 1
+http://banket-restoran.su/products/deserty-i-vypechka/pirogi-na-zakaz-s-dostavkoy/product-mini-pirozhki-s-vishney 1 1
+https://www.stomdibrova.com.ua/about.html 6 6
+http://foto-galaxy.ru/fotoramki/2255-fotoramka-lebedinnaya-vernost.html 1 1
+http://banket-restoran.ru/svadebnyy-tort-est-i-alternativa.html 1 1
+https://teman.com.ua/cars/BMW 1 1
+http://forex-method.ru/skachat/skripty 1 1
+http://wheelchairliftsarea.com 6 6
+https://www.dna-sklad.ru/Chto_lechim/glaza.htm 1 1
+https://www.spokiy.com/en/human-corpses-storage-services.html 1 1
+http://eng-el.ru 9 9
+http://www.mai-club.ru/programmyi/raspisanie.html 1 1
+http://xn--24-dlcmel1b.xn--p1ai 9 9
+http://masternadom24.ru/ustanovka-radiatora 1 1
+https://evakuator-orle.ru/%d1%88%d1%82%d1%80%d0%b0%d1%84%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%ba%d0%b0.html 1 1
+http://deluxedance.ru/podarochnye-sertifikaty/ 1 1
+http://iron-spb.ru 1 1
+http://deluxedance.ru/project/sportivnye-balnye-tancy/ 1 1
+http://iopeninghours.co.uk 4 4
+http://deluxedance.ru/product-category/pole/ 1 1
+http://cheftea.ru/products/22423052 1 1
+http://vorota-sura.ru/bollardy_dorozhnye_blokiratory/ 1 1
+http://banket-restoran.ru/raschet-zakusok-na-meropriyatie-v-grammah.html 1 1
+http://cheftea.ru/posts/2072833 1 1
+http://titan-luxe.ru/conditioners/general-climate 2 2
+https://bridestopsites.com/category/info-about-ukraine/ 1 1
+http://store-watch.ru/catalog/chasy_Megir 1 1
+https://rutv.site/perezagruzka-na-tnt-29-01-2017.html 1 1
+http://mp3minus.com/in/a/alice_cooper/hello_hooray.mp3.html 1 1
+https://www.websolution.com.ua/portfolio/199-vavilon.html 1 1
+https://www.websolution.com.ua/blog.html 1 1
+http://dacha59.ru 1 1
+http://gentea.ru/kakoj-chaj-poleznee-dlya-zdorovya-chjornyj-ili-zeljonyj 1 1
+http://masternadom24.ru/montazh-kondicionerov 1 1
+http://voronezh.s-nk.ru/stroim-doma.html 1 1
+http://vektorpress.ru 3 3
+https://gorod-svobody.ru/o-nas/ 1 1
+https://www.vo5.org/2247-zhenshhina-upala-v-bassejn-v-magazine 1 1
+http://life-instyle.com 1 1
+https://carivka.com.ua/articles/44-animation-services.html 1 1
+http://tour-msk.pro/goryashchie-tury 1 1
+http://nsk.club/poster/1315-neslabyi-pol.html 1 1
+https://urolog-na-domu.ru/ychenye-gormon-sjigaushii-jir-syshestvyet.html 1 1
+http://bpro1.top 4 4
+http://bg.zobra.info 1 1
+https://evakuator-orle.ru/%d1%82%d0%b8%d0%bf%d1%8b-%d1%8d%d0%b2%d0%b0%d0%ba%d1%83%d0%b0%d1%82%d0%be%d1%80%d0%be%d0%b2.html 1 1
+https://freedom.co.ua/pokryvalo 1 1
+https://www.spokiy.com/elitnye-groby.html 1 1
+https://pamjatnik.com.ua/kladbischa-kieva-i-oblasti/218-severnoe-kladbische 1 1
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0/ 1 1
+https://zlathunter.ru/takticheskogo-naznacheniya/nozh-razvedchik-2-rukoyat-rezina-nerzhaveyuschaya-stal 1 1
+http://maxpixel.top/source/2785-office-interior-branding-mockups-v3-14008658.html 1 1
+http://asupro.com/alternative/heat-pump/main-advantages-geothermal-heat-pumps.html 1 1
+http://deluxedance.ru/product/dance-jacket/ 1 1
+https://www.spokiy.com/vyzov-ritualnogo-agenta.html 1 1
+https://ecepu.ru/potrebitelyu/ceny/servisnoe-obsluzhivanie 2 2
+https://pamjatnik.com.ua/statji-o-stroitelstve/148-2012-07-13-05-23-56 1 1
+http://xn----7sbbagbq7bd5aheftfllo4m.xn--p1ai 3 3
+http://reachable.ru/com/piramida_maslou/ 2 2
+http://www.log-s.com/2017/02/11/spiski-tovaryi-pod-veterinarnyim-kontrolem-podlezhashhih-vyipusku-na-tamozhne/ 1 1
+https://freedom.co.ua/otel 1 1
+http://genezis.by/vitebsk/kontaktyi/ 1 1
+http://masternadom24.ru/zamena-sistem-otopleniya 1 1
+http://maxpixel.top/vector/4816-abstract-light-bokeh-blurred-effect-background.html 1 1
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%B5%D0%B2%D1%80%D0%BE%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0/ 1 1
+https://www.vo5.org/2240-tantsuyushhij-vinni-puh 1 1
+http://avon-ukraine.com 1 1
+https://viarehab.ru/blog/ 1 1
+http://khirurgiyapecheni.ru/lechenie-rak-pechenie/ekhinokokkoz 4 4
+https://ptb.in.ua/videonabludenie/komplekty_videonabludeniya/ 1 1
+http://lotoflotto.ru/online-casino.htm 1 1
+http://titan-luxe.ru/conditioners/lg 1 1
+http://nsk.club/articles/23-zhena-naprokat.html 1 1
+https://teman.com.ua/zapchasti/hodovaya-chast/saylentblok-ryichaga 1 1
+https://mamsa.ru/pregnancy/alkogol-i-beremennost 1 1
+http://klinfinstroy.ru 8 8
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/eksklyuzivnye-kompleksy.html 2 2
+https://nashkomp.ru/klient-telegram-dlya-vindovs-xp-7-8-10-chto-zachem-i-kak 1 1
+https://www.dna-sklad.ru/Katalog/divirin.htm 1 1
+https://www.websolution.com.ua/blog/180-kak-raskruchivat-sajty.html 2 2
+http://passians.ru/populyarnye-pasyansy/pasyans-kosynka.html 1 1
+http://cheftea.ru/products/25490677 1 1
+https://carivka.com.ua/restoran/leto.html 1 1
+https://groupmoney.ru 2 2
+http://europacenter.org.ua/reabilitatsiya/ 1 1
+https://mamsa.ru/planning/kak-zaberemenet-dvojnej-metody-traditsionnoj-meditsiny-i-prostye-sovety 1 1
+https://ecepu.ru/company/ 2 2
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat/kontakty.html 2 2
+https://pamjatnik.com.ua/o-granite/96-granite-boguslavsky 1 1
+http://foto-galaxy.ru/clipart/40244-letniy-skrap-komplekt-letniy-roman-skachat-besplatno-s-foto-galaxy.html 1 1
+http://www.bing.com 2 2
+https://vosstanovim.by/vosstanovlenie-dannyih-s-fleshki-sandisk 1 1
+http://whiteelephantwellington.com 3 3
+http://numizzmat.com/coins/katalog-monet/rossiya/1997-rossiya/ 1 1
+https://www.websolution.com.ua 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-massovyh-meropriyatii/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/uslugi/oformlenie-dokumentov.html 1 1
+http://binary-options24.ru/page_luchshij-indikator-dlya-binarnih-optsionov-skachat-besplatno.html 1 1
+http://banket-restoran.ru/corporate-clients.html 1 1
+http://www.westcomp.ru/news/3258/ 1 1
+https://freedom.co.ua/lp-kids 1 1
+https://pamjatnik.com.ua/building-production/borders 1 1
+https://babyfashion96.ru/verhnyaya-odezhda-dlya-malchikov/ 1 1
+https://freedom.co.ua/halaty 1 1
+http://www.s-komf.ru/portfolio/remont-kvartir-lyuberci 1 1
+http://photolive.top/sources/2644-deluxe-v-neck-t-shirt-mock-up-1040494.html 1 1
+http://forum-family.ru/admin-ff/motivatory-pro-semyu.html 1 1
+http://dacha59.ru/kommunikacii/ 2 2
+http://xdoza.com 3 3
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/standartnye-pamyatniki.html 2 2
+http://rupolitshow.ru/vecher-s-vladimirom-solovevym-17-10-2016.html 1 1
+https://ecepu.ru/contacts 4 4
+http://foto-galaxy.ru/book/20108-urok-photoshop-otrisovka-glaz.html 1 1
+https://vosstanovim.by/vosstanovlenie-dannyih-na-androide-posle-sbrosa-nastroek 1 1
+http://deluxedance.ru/argentinskoe_tango/ 1 1
+http://www.log-s.com/category/articles/ 1 1
+http://iqrok.ru/category/igrat-onlain/ 3 3
+http://kriminalisty.ru/stati/video/dokumentalnye/gabitoskopija-sudebno-portretnaja-identi.html 1 1
+https://ecepu.ru/schetchiki-gaza/ustanovka 1 1
+http://jetski-tenerife.com/es/vip/ 1 1
+http://tashtagol.s-nk.ru/otdelka.html 1 1
+http://intervsem.ru 3 3
+https://www.vo5.org/30-na-sontsi-pomichenyj-protuberanets-i-velyka-koronalna-dira 1 1
+http://domashnee-kafe.ru/category/vse-o-chae/ 1 1
+http://genezis.by/minsk/ 1 1
+http://iqs.biz.ua 3 3
+http://extragfx.top/brushes/4705-gif-animated-sparkler-photoshop-action-18984546.html 1 1
+http://ee.zobra.info/genres/action 1 1
+https://www.vo5.org/2503-v-ssha-poezd-vrezalsya-v-avtobus-s-passazhirami 1 1
+http://asupro.com/alternative/heat-pump/geothermal-energy-resource-heat-pumps.html 1 1
+http://videonasvadbu.ru 3 3
+http://numizzmat.com/coins/katalog-monet/rossiya/2007/ 1 1
+http://www.s-komf.ru/portfolio/remont-kvartir-balashiha 2 2
+https://pamjatnik.com.ua/catalog/category/12-pamjatniki-derevja 1 1
+http://sexreliz.com 11 11
+http://ro.zobra.info/genres/action 1 1
+http://asupro.com/gps-gsm/system/applied-rfid-system-high-availability.html 1 1
+http://dacha59.ru/zim.html 2 2
+http://photolive.top/sources/4472-laptop-on-desk-1105809.html 1 1
+http://idc.com.ua 2 2
+https://freedom.co.ua/karaca-home 1 1
+https://carivka.com.ua/articles/46-finskaya-sauna.html 1 1
+http://asupro.com/building/building-management-systems-bacnet.html 1 1
+http://titan-luxe.ru/conditioners/daikin 1 1
+https://www.websolution.com.ua/portfolio/191-shevkyivlib.html 1 1
+http://iron-spb.ru/services/ohrana-obyektov/kruglosutochnaya-okhrana/ 1 1
+http://deluxedance.ru/pole-dance/ 1 1
+https://freedom.co.ua/odeyalo 2 2
+http://arnikamebel.ru/catalog/kukhonnye_divany/ 2 2
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat/garantiya.html 1 1
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat/oformlenie-zakaza.html 1 1
+https://viarehab.ru/dt_testimonials/vladimir-voronin-g-kislovodsk/ 1 1
+http://domashnee-kafe.ru/magazin-chaya-i-kofe/arabika-s-koritsey/ 1 1
+http://iqrok.ru/category/brauzernui-igri/ 1 1
+https://stop-zavisimost.com/kodirovanie-kak-odin-iz-sposobov-lecheniya-narkomanii/ 1 1
+https://www.vo5.org/2217-neskolko-tornado-obrushilis-na-ssha-est-zhertvy 1 1
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/odinarnye-pamjatniki.html 3 3
+http://fatmaelgarny.com 3 3
+http://banket-restoran.su/products/banketnye-blyuda-prigotovlennye-tselikom/product-svinye-rebryshki-barbekyu 1 1
+http://iron-spb.ru/services/ohrana-vip-person-i-soprovozhdenie/ 1 1
+http://domashnee-kafe.ru/vse-o-chae/rodina-chaya/ 1 1
+https://viarehab.ru/branch/stavropolskij-kraj/pyatigorsk/ 1 1
+http://store-watch.ru/products/Breitling_Navitimer_kopiya 1 1
+http://time-japan.ru 2 2
+http://znaniyapolza.ru 3 3
+http://banket-restoran.ru/nuzhno-li-ukrashat-vozdushnymi-sharami-vyezdnoy-kofe-breyk.html 1 1
+https://carivka.com.ua/corporative/birthday.html 1 1
+http://inzn.ru 6 6
+http://videonasvadbu.ru 9 9
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat/optovym-zakazchikam.html 1 1
+https://carivka.com.ua/articles.html 1 1
+https://carivka.com.ua/otdykh-i-razvlecheniya/15-master-klassy.html 1 1
+http://kinogolos.ru 6 6
+http://www.mai-club.ru/galereya.html 2 2
+http://deluxedance.ru/product/dress-diva-dance/ 1 1
+https://vosstanovim.by/stuchit-golovka-zhestkogo-diska-vosstanvolenie-informatsii 1 1
+http://w3data.co/profile.php 4 4
+https://freedom.co.ua/aran-classy 1 1
+https://pamjatnik.com.ua/istoria-i-traditzii/138--200- 1 1
+http://nsk.club/articles/286-bolshoi-fortepiannyi-vecher-dzhaz-dlja-detei-horovoi-teatr-i-narodnoe-pesennoe-iskusstvo.html 1 1
+https://www.pamyatniki-in-kiev.com.ua/produktsiya/ritualnaya-skulptura.html 1 1
+http://kriminalisty.ru/stati/ispolzovanie-informacii-iz-kompyuternyh-.html 1 1
+http://numizzmat.com/coins/katalog-banknot/ 1 1
+http://iron-spb.ru/services/ohrana-obyektov/ohrana-medicinskih-uchrezhdenij/ 1 1
+http://cz.zobra.info 1 1
+https://carivka.com.ua/restoran/kukhnya-i-menu-restorana/evropejskaya-kukhnya.html 1 1
+http://masternadom24.ru/remont-mebeli-2 1 1
+http://banket-restoran.ru/catering.html 1 1
+http://asupro.com/norm-docs/gost54/gost-r-54001-2010.html 1 1
+http://lotoflotto.ru/online-poker/rating/redkings-poker.htm 1 1
+http://mp3minus.com/in/k/kanye_west/family_business.mp3.html 1 1
+http://deluxedance.ru/shkola-tancev-delyuks-v-kupchino/ 1 1
+http://vektorpress.ru 3 3
+https://freedom.co.ua/pierre-cardin 1 1
+http://krasnodar.dengi-pod-zalog-nedvizhimosti.ru 4 4
+https://bridestopsites.com 2 2
+http://kredit-pod-zalog-krasnodar.ru 10 10
+http://banket-restoran.su/products/banketnoe-menyu-zakuski-i-salaty/holodnye-banketnye-zakuski/product-ruletiki-iz-syra-s-kuragoy-i-mindalnym-orehom 1 1
+https://viarehab.ru/lechenie-igromanii/ 1 1
+https://mamsa.ru/childbirth/skolko-idut-vydeleniya-posle-rodov-ih-harakter-i-intensivnost 1 1
+http://dacha59.ru/photo/ 3 3
+http://www.finans-expert.ru/news/2/ 1 1
+https://www.vo5.org/2256-video-posadki-na-pluton-stantsii-new-horizons 2 2
+https://evakuator-orle.ru/%d0%bf%d0%bb%d0%b0%d1%82%d1%84%d0%be%d1%80%d0%bc%d0%b0-%d1%8d%d0%b2%d0%b0%d0%ba%d1%83%d0%b0%d1%82%d0%be%d1%80%d0%b0.html 1 1
+https://www.websolution.com.ua/portfolio/71-carivka.html 2 2
+https://nashkomp.ru/rabota-telegram-v-linuks-mint-fedora-archlinux-problemyi 3 3
+http://repetitorbest.ru/Englishrepetitorbest.php 1 1
+http://www.s-komf.ru/portfolio/remont-kvartir-dzerjinskii 3 3
+https://www.dna-sklad.ru/dienai.htm 1 1
+https://teman.com.ua/zapchasti/hodovaya-chast/saylentblok-balki-mosta 1 1
+http://kriminalisty.ru/stati/video/uchebnye/lekcija-po-kriminalistiki-professor-tischenko-v-v.html 1 1
+http://titan-luxe.ru 2 2
+http://novaera.su/filialy/melitopol/ 1 1
+https://www.websolution.com.ua/blog/171-obsluzhivanie-i-administrirovanie-sajta.html 1 1
+https://urolog-na-domu.ru/joga-pomogaet-pri-gipertonii-utverzhdayut-issledovateli.html 1 1
+http://lotoflotto.ru 1 1
+http://vorota-sura.ru/kak_vybrat_avtomatiku_dlya_raspashnyh_vorot/ 1 1
+https://orlovsky-evakuator.ru 4 4
+http://banket-restoran.su/products/kanape/product-kanape-kurinyy-rulet-s-ananasom-i-zelenyu 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/news/2016-03-14 1 1
+http://banket-restoran.ru/kak-ne-poyti-v-restoran-i-vkusno-poest.html 1 1
+http://asupro.com/building/technology/functionality-modern-knx-bms-systems.html 1 1
+http://life-instyle.com 9 9
+http://is.zobra.info/novosti-igry 1 1
+http://xn-----7kcabaipgeakzcss7bjdqdwpfnhv.xn--p1ai 2 2
+http://passians.ru/populyarnye-pasyansy/blog.html 2 2
+https://pamjatnik.com.ua/o-granite/87-korninskij-granit 1 1
+https://vosstanovim.by/vosstanovlenie-informatsii-s-neispravnogo-zhestkogo-diska 1 1
+http://store-watch.ru/catalog/chasy_Curren_8139 1 1
+http://francevent.com/detskie-prazdniki/ 2 2
+http://advokat-krasnogorsk.ru 5 5
+https://pamjatnik.com.ua/istoria-i-traditzii/125-2012-06-03-14-27-14 1 1
+http://forum-family.ru/beremennost-i-rody/figura.html 1 1
+http://mp3minus.com/in/r/roxette/it_must_have_been_love.mp3.html 1 1
+https://teman.com.ua/cars/MAZDA 1 1
+http://remontbiz.ru 6 6
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%B8%D0%BC%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D1%80%D1%83%D1%81%D0%B0/ 2 2
+https://vosstanovim.by/vosstanovit-dannyie-s-zhestkogo-diska-noutbuka 1 1
+http://svarnoy72.ru 8 8
+https://freedom.co.ua/polotenca 3 3
+http://forum-family.ru/seks_i_otnoshenija_polov/horoshiy-seks-zalog-horoshih-otnosheniy.html 1 1
+http://elektrotabak.ru 2 2
+http://nsk.club/poster/1939-jaroslav-sumishevskii.html 1 1
+http://electricwheelchairsarea.com 3 3
+http://mp3minus.com/in/a/aerosmith/i_dont_want_to_miss_a_thing.mp3.html 1 1
+http://hr.zobra.info 1 1
+https://b-styles.xyz 3 3
+https://vosstanovim.by/vosstanovlenie-dannyih-s-nerabochego-noutbuka 1 1
+http://zarabotat-na-sajte.ru 2 2
+http://mp3minus.com/in/n/nu_jerzey_devil/gun_specialist.mp3.html 1 1
+http://rybalka-opt.ru 9 9
+https://www.websolution.com.ua/portfolio/197-rema-stroy.html 1 1
+http://masternadom24.ru/ustanovka-i-remont-kuhonnoy-mebeli 1 1
+http://kinoplen.ru 2 2
+https://ecepu.ru/company/otzyvy/ 1 1
+http://jjbabskoe.ru 2 2
+http://oknazhuk.ru/chto-takoe-holodnoe-osteklenie-balkonov 2 2
+https://teman.com.ua/zapchasti/transmissiya 2 2
+http://kredit-pod-zalog-krasnodar.ru 3 3
+http://varikoz24.com 3 3
+http://fashion-stickers.ru 6 6
+https://www.websolution.com.ua/blog/175-kak-mozhno-zarabotat-v-internete.html 2 2
+https://www.websolution.com.ua/portfolio/198-crystal.html 3 3
+http://banket-restoran.su/products/banketnoe-menyu-zakuski-i-salaty/holodnye-banketnye-zakuski/product-humus-s-olivkovym-maslom-kedrovymi-oreshkami-i-zelenyu 1 1
+http://zona-aqua.ru 3 3
+http://yur-p.ru 11 11
+https://greendream.com.ua 2 2
+http://xn--80aodinpgi.xn--p1ai 9 9
+https://www.stomdibrova.com.ua 3 3
+http://balashikha.xxxrus.org 2 2
+http://oknazhuk.ru/calculator 1 1
+http://s-nk.ru/vnutrennja-otdelka-v-novokuznecke.html 1 1
+http://matras-emm.com/extra-latex.html 3 3
+http://www.love-baby.cz 8 8
+https://ptb.in.ua/videonabludenie/videokamery/ 1 1
+http://nsk.club/poster/2192-ogon-voda-i-mednye-truby.html 1 1
+http://banket-restoran.ru/dostavka-i-zakaz-edy-na-dom-i-ofis-bystro-vkusno-kachestvenno.html 2 2
+https://carivka.com.ua/articles/77-russkaya-banya-2.html 1 1
+http://photolive.top/vectors/2247-valentines-day-58.html 1 1
+https://gorod-svobody.ru/snyatie-lomki/ 1 1
+http://www.timer4web.com/domain/www.austinfarm.com 1 1
+http://binary-options24.ru/page_nezavisimie-grafiki-binarnih-optsionov.html 1 1
+http://ulyanovsk.s-nk.ru/stroitelstvo.html 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/news/2015-08-17 1 1
+http://nsk.club/poster/2163-shou-russkie-vitjazi.html 1 1
+https://www.dna-sklad.ru/Chto_lechim/troficheskaya-yazva.htm 1 1
+https://www.vo5.org/2229-oranzhevyj-nlo-priblizilsya-k-mks-3-fevralya-2017 1 1
+http://masternadom24.ru/ustanovka-avtomatov-i-uzo-3 1 1
+https://www.vo5.org/2250-nlo-nad-tegeranom-iran-17-yanvarya-2017-goda 1 1
+http://pepperstyle.ru 2 2
+http://gentea.ru/kak-zavarit-chernyj-chaj-chtoby-sokhranit-magiyu-vkusa 1 1
+http://dengi-pod-zalog-pts-avto.ru 2 2
+http://www.westcomp.ru/catalog/servernye_komplektuyushchie_pamyat_ddr3_pc3_10600/hp_16gb_1kh16gb_2rx4_pc3l_10600r_ddr3_1333_ecc_cl9_647901_b21_647653_081_/ 1 1
+https://freedom.co.ua/first-choice 2 2
+http://forum-family.ru/Nadechka/moy-muzh-sovsem-soshel-s-uma-teper-my-postoyanno-rugaemsya.html 1 1
+http://matras-emm.com/harkov.html 2 2
+http://tour-msk.pro/kontakty 1 1
+https://pamjatnik.com.ua/istoria-i-traditzii/146-2012-07-13-03-27-28 1 1
+http://tradeactive.ru 9 9
+https://babyfashion96.ru/huppa/ 1 1
+http://oil-td.ru 7 7
+http://extragfx.top/stock/12298-interior-mockup-14-jpg-files-1254085.html 1 1
+http://gentea.ru/prigotovlenie-chernogo-rubinovogo-chaya-klassicheskim-sposobom 1 1
+http://masternadom24.ru/otdelka-kvartir 1 1
+https://xn----7sbabm1ahc4b2aqff.su/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BD%D0%BE%D0%B9-%D0%B1%D1%80%D1%83%D1%81/ 2 2
+https://carivka.com.ua/otdykh-i-razvlecheniya/15-master-klassy/55-master-klass-astronomicheskie-koktejli.html 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/photo/uteplenie_na_ul_volgogradskoj/2-0-26 1 1
+http://jetski-tenerife.com/es/about/ 1 1
+http://novaera.su/dt_testimonials/strizhova-nadezhda-ya-blagodarna-novoj-ere/ 1 1
+https://www.pamyatniki-in-kiev.com.ua/kak-zakazat/dostavka-i-oplata.html 1 1
+http://khirurgiyapecheni.ru/lechenie-rak-pechenie/pervichnyj-rak-pecheni 1 1
+https://www.websolution.com.ua/portfolio/196-stomdibrova.html 1 1
+http://genezis.by/brest/kontaktyi/ 1 1
+http://jetski-tenerife.com/es/ 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/news/2015-00 1 1
+http://asupro.com/automation/decisions/multi-structuring-system-task-automation.html 1 1
+http://reachable.ru/inf/blog/karta_zhelanij/ 1 1
+https://carivka.com.ua/corporative/kalendarnye-prazdniki/den-svyatogo-valentina.html 1 1
+http://dpdr.ru 5 5
+http://store-watch.ru/catalog/udaroprochnye_telefony 1 1
+http://maxpixel.top/source/4950-clipart-easter-composition-5.html 1 1
+https://atleticpharm.org 6 6
+https://gorod-svobody.ru/filialy/krym/shhelkino/ 1 1
+https://pamjatnik.com.ua/o-granite/68-vidy-obrobky-granity 1 1
+http://pizza-tycoon.com 2 2
+https://freedom.co.ua/arya-textile 1 1
+https://rutv.site/segodnya-vecherom-s-andreem-malaxovym-04-02-2017.html 1 1
+https://www.dna-sklad.ru/Katalog/omolozhenie-organizma.htm 1 1
+https://www.spokiy.com/en/grave-care.html 1 1
+https://www.dna-sklad.ru/Chto_lechim/saharny_diabet.html 1 1
+https://www.websolution.com.ua/blog/181-nebolshie-veb-studii-ili-giganty-seo.html 1 1
+https://www.websolution.com.ua/portfolio/194-profort.html 1 1
+http://arnikamebel.ru/catalog/divany_akkordeon/ 1 1
+http://novaera.su/rehab/ 1 1
+http://asupro.com/alternative/warm-floor/interesting-features-infrared-warm-floor.html 1 1
+https://carivka.com.ua/articles/45-russkaya-banya.html 1 1
+http://genezis.by/vitebsk/lechenie/kopiya-narkomaniya/ 1 1
+https://freedom.co.ua/altinbasak 1 1
+http://kriminalisty.ru/stati/istorija-kriminalistiki/sudebno-yekspertnye-uchrezhdenija-carsko.html 1 1
+http://gentea.ru/klassifikaciya-chaya 1 1
+http://nsk.club/articles/17-ilja-kazarnovskii.html 1 1
+https://nashkomp.ru 2 2
+http://banket-restoran.su/products/nabory-i-blyuda-dlya-kofe-breyka/product-mini-pirozhki-s-myasom 1 1
+https://evakuator-57.ru/evakuators 1 1
+http://www.westcomp.ru/catalog/servernye_komplektuyushchie_protsessory_xeon_7xxx_series/intel_xeon_quad_core_l7345_1867mhz_s604_l2_8192kb_1066mhz/ 1 1
+http://masternadom24.ru/sitemap 1 1
+http://xn----8sbfkaauepfxvwbqmd.kiev.ua/blog/2016-3 1 1
+https://www.spokiy.com/uk/tsini.html 2 2
+https://carivka.com.ua/news/78-andreevskie-vechernitzy.html 1 1
+https://ptb.in.ua/ohrannaya_signalizaciya/datchiki/datchik_dvizheniya/ 2 2
+http://rupolitshow.ru/vremya-pokazhet-poslednij-vypusk-13-01-2017.html 1 1
+http://domashnee-kafe.ru/chaj-i-kofe/ivan-chaj/ 1 1
+http://pdamods.ru 1 1
+http://gentea.ru/podarochnyy-nabor-elitnogo-celnolistovogo-chaya-chaynaya-kollekciya-4 1 1
+http://s-nk.ru/kosmeti4eskii-remont-kvartir-ofisov-v-novokuznecke.html 1 1
+http://banket-restoran.su/products/banketnoe-menyu-zakuski-i-salaty/banketnye-salaty/product-korolevskiy-salat-iz-krabov 1 1
+http://foto-galaxy.ru/project-proshow-producer/52919-luxury-event-slideshow-proekt-proshow-slideshow.html 1 1
+http://mosrif.ru 3 3
+http://banket-restoran.su/products/profitroli/product-profitroli-s-krabovym-mussom-i-krevetkoy 1 1
+https://mamsa.ru/planning/kogda-delat-test-na-beremennost-posle-zachatiya-uznaem-tochnyj-rezultat 1 1
+https://pamjatnik.com.ua/ritualnaja-productsia/pamyatnik-iz-gabbro 1 1
+http://konturkrasoty.ru 2 2
+http://foto-galaxy.ru/clipart/30373-klipart-png-cvetochnye-bordyury-dlya-ramok-2.html 1 1
+http://deluxedance.ru/project/pole-dance/ 1 1
+http://forex-method.ru/torgovye-strategii/patterny 1 1
+http://chemodany.xyz/bag-34073.html 1 1
+http://chemodany.xyz/bag-2960.html 1 1
+http://lotoflotto.ru/online-poker/rating/888poker.htm 1 1
+http://jetski-tenerife.com/es/destinations/ 1 1
+http://www.avtolombard-krasnodar.com 1 1
+http://banket-restoran.ru/organizaciya-meropriyatiya-v-formate-furshet.html 1 1
+http://buypuppies.ca 5 5
+http://masternadom24.ru/zamena-batarey-otopleniya 1 1
+https://www.spokiy.com/venki-iz-zhivykh-tsvetov.html 1 1
+https://vosstanovim.by/vosstanovlenie-dannyih-na-android-bez-root-prav 1 1
+http://numizzmat.com/coin/rossiya-1-rubl-2004-god-amurskij-lesnoj-kot/ 1 1
+http://masternadom24.ru/pravilnoe-otoplenie-v-dome 1 1
+http://cheftea.ru/products/25155146 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 2
+blueberryhillfarm 2
+www 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 2
+blueberryhillfarm 2
+www 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 7
+401 123 49323
+403 35 7586
+206 41 88986
+406 292 76620
+407 12 4980
+301 37 9062
+404 866 640445
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 164
+/struts-2.3.20/login.action 1 -
+/catalog/ 2 -
+/career/elfinder.html 1 -
+/wordpress/ 2 -
+/javascript/editors/fckeditor/editor/ 1 -
+/admin.php 4 -
+/board/ 2 -
+/forums/ 2 -
+/support/editor/editor/ 1 -
+/wp-content/plugins/wp-symposium/server/php/index.php 1 -
+/.well-known/apple-app-site-association 16 -
+/news/elfinder.html 1 -
+/joomla/robots.txt 1 -
+/%22%20%2B%20gaJsHost%20%2B%20%22google-analytics.com/ga.js 1 http://austinfarm.com
+//wp-content/plugins/ubh/up.php 2 -
+/admin/agent/default.action 1 -
+/user/registrationPage.action 1 -
+/lib/elfinder/build/elfinder.html 1 -
+/administrator/components/com_jvframework/libraries/elfinder-2.0-rc1/elfinder.html 1 -
+/sysadmin/fckeditor/editor/ 1 -
+/js/editor/editor/ 1 -
+/struts-2.3.20.1/login.action 1 -
+/wp-content/plugins/wp-mobile-detector/cache/db.php 1 -
+/javascript/fckeditor/editor/ 1 -
+/struts/login.action 1 -
+/th1s_1s_a_4o4.html 31 http://www.google.com/url
+/wp-content/plugins/webapp-builder/server/admin_nta/css/admin.css 1 -
+/js/fckeditor/editor/ 1 -
+/tat/tiki-calendar.php 1 -
+//assets/global/plugins/jquery-file-upload/server/php/ 1 -
+/wp-content/plugins/chat-room/chat-room.js 1 -
+/modules/tadtools/ckeditor/elFinder/elfinder.html 1 -
+/web/Index.action 1 -
+/_core/utils/elfinder/elfinder.html 1 -
+/wp-content/plugins/mobile-app-builder-by-wappress/server/admin_nta/css/admin.css 1 -
+/administrator/ 1 -
+/cpanel 1 -
+/editorold/editor/ 1 -
+/joomla/administrator/index.php 1 -
+/home/login.action 1 -
+/browse/browse.action 1 -
+/include/editors/editor/ 1 -
+//wp-content/themes/gaukingo/db.php 4 -
+/store/ 2 -
+/counter 3 http://austinfarm.com/
+/article/article.action 1 -
+/2257.php 1 http://austinfarm.com/2257.php
+/login.action 1 -
+/vmskdl44rededd 1 -
+/language/en-GB/en-GB.xml 2 -
+/shop/ 2 -
+/struts2/showcase.action 1 -
+/sites/austinfarm.com/settings 1 -
+/blog/xmlrpc.php 3 -
+//phpmyadmin 12 http://qwww.austinfarm.com//phpmyadmin
+/REM_EDX/tiki-calendar.php 1 -
+/cart/ 2 -
+/blog//wp-login.php 1 -
+/javascript/editors/editor/ 1 -
+/includes/fckeditor/editor/ 1 -
+/blog/administrator/index.php 1 -
+/wp-content/plugins/candidate-application-form/downloadpdffile.php 1 -
+/struts-2.3.20.3/login.action 1 -
+/struts-2.5.10/login.action 1 -
+/portal/client/cms/viewcmspage.action 1 -
+/Struts2XMLHelloWorld/User/home.action 1 -
+/struts-2.3.24.1/login.action 1 -
+/scripts/FCKeditor/editor/ 1 -
+/administrator/index.php 1 -
+/struts-2.5.2/login.action 1 -
+/N0WaY/N0WaY1bb2/N0WaY123.php 1 -
+/wp-content/plugins/membership-simplified-for-oap-members-only/css/confirm.css 1 -
+/product.php 1 -
+/frame/first.action 1 -
+/backoffice/js/texteditor/elfinder/elfinder.html 1 -
+/component/users/ 3 -
+/plugins/membership-simplified-for-oap-members-only/trunk/css/style.css 1 -
+/wp-json/wp/v2/users/ 5 -
+/outils/editor/editor/ 1 -
+/library/editor/editor/ 1 -
+/struts2_2.3.15.1-showcase/showcase.action 1 -
+/manage/editor/editor/ 1 -
+/plugins/editor/editor/ 1 -
+/sitemap.xml 1 -
+/robots.txt 553 -
+/ipb/ 2 -
+/user 3 -
+/market/elfinder.html 1 -
+/forum/ 2 -
+/wp-content/plugins/wp-mobile-detector/resize.php 1 -
+/logo_img.php.suspected 1 http://www.austinfarm.com/logo_img.php.suspected
+//uploads.php 2 -
+/struts-2.3.28/login.action 1 -
+//modules/mod_simplefileuploadv1.3/elements/udd.php 1 -
+/user/login 1 -
+/struts-2.5-BETA1/login.action 1 -
+/js/editor/fckeditor/editor/ 1 -
+/wp-content/plugins/wp-symposium/server/php/qMATmowFQuFDyN.php 1 -
+/community/ 2 -
+/struts-2.5-BETA3/login.action 1 -
+/sites/default/settings 1 -
+/wp-content/plugins/wp-ecommerce-shop-styling/includes/download.php 1 -
+/boards/ 2 -
+/scripts/fckeditor/editor/ 1 -
+/outils/fckeditor/editor/ 1 -
+/N0Wccvvd333.php 1 -
+/wp-content/plugins/simple-ads-manager/js/slider/tmpl.js 2 -
+/wp//wp-login.php 1 -
+/elfinder1/elfinder.html 1 -
+/wp-content/themes/mTheme-Unus/css/css.php 1 -
+/erpfilemanager/elfinder.html 1 -
+/common/js/elfinder_2.0/elfinder.html 1 -
+/wp-content/plugins/./simple-image-manipulator/controller/download.php 1 -
+/include/fckeditor/editor/ 1 -
+/vportal/web/gateway/home.action 1 -
+/administrator 1 -
+/library/fckeditor/editor/ 1 -
+/showcase.action 1 -
+/assets/elfinder1/elfinder.html 1 -
+/struts/showcase.action 1 -
+/wp-content/plugins/recent-backups/download-file.php 1 -
+/vbulletin/ 2 -
+/wp-content/plugins/wp2android-turn-wp-site-into-android-app/css/style.css 1 -
+/text/javascript 1 -
+/apple-touch-icon.png 3 -
+/tw/tiki-calendar.php 1 -
+/sysadmin/editor/editor/ 1 -
+/struts2-showcase/login.action 1 -
+/.well-known/assetlinks.json 16 -
+/wp-content/plugins/invite-anyone/by-email/by-email-css.css 1 -
+/inc/fckeditor/editor/ 1 -
+/struts2-showcase/showcase.action 1 -
+/struts2/login.action 1 -
+/lib/editor/editor/ 1 -
+/f/ 2 -
+/notFound.action 1 -
+/blog/ 2 -
+/wp-content/plugins/wp-vertical-gallery/css/default.css 1 -
+/backup/elfinder/elfinder.html 1 -
+/~daycare/assets/elfinder/elfinder.html 1 -
+/include/editors/fckeditor/editor/ 1 -
+/\"%20+%20gaJsHost%20+%20\"google-analytics.com/ga.js 14 -
+/blogs/ 2 -
+/util/login.aspx 1 -
+/struts-2.5.10.1-src/login.action 1 -
+/apple-touch-icon-precomposed.png 6 -
+/scripts/editor/editor/ 2 -
+/allivestr 1 http://ya.ru/
+/blog/robots.txt 1 -
+/lib/fckeditor/editor/ 1 -
+/place1/elfinder/elfinder.html 1 -
+/manage/fckeditor/editor/ 1 -
+/wp-content/plugins/wptf-image-gallery/lib-mbox/ajax_load.php 1 -
+/struts2-core-2.3.8/login.action 1 -
+/struts-2.3.24/login.action 1 -
+/packages/ahmadazimi/laravel-media-manager/elfinder.html 1 -
+/admin 2 -
+/v-web/counter.class 4 http://austinfarm.com/
+/editor1/editor/ 1 -
+/wordpress//wp-login.php 1 -
+/templates/fckeditor/editor/ 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/upload.php 2 -
+/struts-2.3.24.3/login.action 1 -
+/apple-app-site-association 17 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 2325
+199.15.233.140 2185 2185 7689778 20170317065628
+185.5.236.116 140 140 442062 20170326214648
+193.124.131.168 125 125 0 20170331204306
+194.87.234.246 112 112 0 20170331204459
+195.133.48.150 112 112 0 20170331203522
+178.159.43.212 109 109 0 20170331204715
+195.133.48.121 107 107 0 20170331203846
+194.87.238.17 106 106 0 20170331203552
+195.133.145.199 104 104 0 20170331203522
+194.87.239.5 100 100 0 20170331185923
+196.206.204.158 3 3 6809 20170325225139
+38.95.108.232 3 3 6809 20170330153638
+24.137.88.238 3 3 6809 20170330153713
+131.253.25.158 0 9 35634 
+210.163.39.74 1 1 4321 20170330191439
+108.214.119.83 3 3 6809 20170309002331
+139.193.104.72 3 3 6809 20170324223510
+175.194.214.226 1 1 487 20170301063316
+54.196.229.198 3 3 8642 20170315080354
+39.41.85.117 3 3 6809 20170329042502
+78.15.23.155 3 3 6809 20170328123244
+120.29.65.5 3 3 6809 20170318232328
+5.146.195.235 3 3 6809 20170325185125
+156.205.91.248 1 1 487 20170316170756
+73.252.78.136 3 3 6809 20170321023517
+200.78.241.251 1 1 3507 20170319005025
+5.2.144.19 3 3 6809 20170318200418
+202.9.41.185 3 3 6809 20170308015734
+37.186.253.230 1 1 3507 20170308133430
+194.230.208.96 3 3 6809 20170323042752
+103.215.226.70 3 3 6809 20170320135550
+78.96.76.254 3 3 6809 20170316053522
+79.115.12.19 3 3 6809 20170309042738
+105.155.154.235 3 3 6809 20170327215128
+119.204.3.124 3 3 6809 20170315023453
+93.172.159.166 3 3 6809 20170326210236
+186.77.135.0 3 3 6809 20170309183010
+47.9.0.126 3 3 6809 20170321034318
+182.30.96.231 3 3 6809 20170308115832
+185.38.164.219 1 1 3507 20170324191323
+202.46.51.30 1 1 4321 20170312102714
+202.46.51.88 1 1 4321 20170329133321
+131.253.25.178 0 1 0 
+156.223.187.93 3 3 6809 20170305094728
+131.100.39.98 3 3 6809 20170322063110
+54.71.227.131 2 2 6288 20170320051031
+85.97.202.27 3 3 6809 20170310154148
+105.229.133.171 3 3 6793 20170301132516
+197.89.233.47 3 3 6809 20170324054157
+83.6.135.173 3 3 6809 20170328123308
+183.171.92.156 3 3 6809 20170327003559
+176.14.37.74 1 1 4321 20170321101554
+103.67.198.118 3 3 6809 20170326080503
+190.96.59.171 3 3 6809 20170325214658
+157.55.2.173 0 8 35107 
+66.102.6.214 0 1 0 
+165.255.146.57 3 3 6809 20170319222224
+107.77.76.32 1 1 4321 20170301131402
+176.107.21.251 3 3 6809 20170314172101
+86.59.219.195 3 3 6809 20170330094730
+70.168.109.66 3 3 6809 20170322103206
+178.149.125.193 3 3 6809 20170327155358
+138.117.190.18 3 3 6809 20170323193852
+31.184.224.135 1 1 4321 20170305194013
+31.49.96.22 3 3 6809 20170313055457
+78.163.152.30 3 3 6809 20170304080009
+202.188.72.239 3 3 6809 20170330045207
+131.253.27.155 0 1 0 
+202.46.52.107 1 1 4321 20170305062320
+177.230.243.5 3 3 6809 20170311013429
+170.0.185.137 3 3 6809 20170319084857
+104.198.7.244 1 1 4321 20170329144547
+2.50.81.82 3 3 6809 20170327145631
+202.46.58.134 1 1 4321 20170318141411
+103.26.225.238 3 3 6809 20170331110058
+12.150.181.20 1 9 4321 20170317144219
+87.6.145.149 6 6 13618 20170310025206
+2.38.200.22 3 3 6809 20170305125841
+177.83.131.147 3 3 6809 20170329002939
+120.85.181.207 3 3 6809 20170313224716
+194.219.11.153 3 3 6809 20170315040341
+62.77.231.162 3 3 6793 20170331121341
+187.188.33.118 1 1 3523 20170328164835
+39.40.162.240 3 3 6809 20170313042407
+41.230.241.43 3 3 6809 20170328162106
+192.163.236.188 2 2 7014 20170325093929
+90.63.118.90 3 3 6809 20170329134746
+54.242.90.205 4 4 11886 20170320232840
+96.43.179.4 3 3 6809 20170323172448
+141.255.50.95 3 3 6809 20170313204040
+54.152.14.40 2 2 6288 20170317203542
+131.253.27.114 0 8 1176 
+34.205.156.206 4 4 12644 20170315210614
+109.64.9.114 3 3 6809 20170327002637
+105.105.206.124 3 3 6809 20170311151032
+70.97.216.185 3 3 6809 20170328045215
+49.146.178.196 3 3 6809 20170328033602
+109.121.40.166 3 3 6809 20170307140035
+37.142.1.50 3 3 6809 20170307092120
+117.200.45.161 3 3 6809 20170321061907
+192.253.0.134 3 3 6809 20170308030150
+125.17.83.3 3 3 6793 20170302003243
+71.47.142.21 3 3 6809 20170330184433
+104.36.80.234 1 1 4321 20170325080200
+190.24.58.134 3 3 6793 20170302193040
+80.89.75.28 1 1 487 20170317090517
+193.169.52.208 1 1 979 20170302215252
+130.105.229.237 3 3 6793 20170301051926
+67.80.8.36 5 5 21605 20170330082825
+180.253.218.123 3 3 6809 20170316192734
+182.68.137.28 3 3 6809 20170306071524
+174.136.12.172 52 52 164178 20170327092854
+31.30.45.114 3 3 6809 20170315150747
+170.84.11.228 3 3 6809 20170329223005
+175.142.211.20 3 3 6809 20170314114619
+180.191.118.60 3 3 6809 20170320023649
+39.50.21.81 3 3 6793 20170302091829
+184.75.213.36 3 3 6809 20170305072143
+68.237.139.33 2 2 8642 20170310225320
+182.50.130.197 8 8 25252 20170323165908
+52.205.250.152 2 2 6322 20170315123036
+192.169.58.104 1 1 3507 20170304025844
+86.217.82.15 3 3 6809 20170313190533
+94.96.153.251 3 3 6809 20170306094132
+131.253.25.184 0 1 2188 
+107.131.101.109 3 3 6809 20170328193144
+187.189.156.150 3 3 6809 20170327064211
+175.136.7.118 3 3 6809 20170330164457
+188.247.20.167 1 1 487 20170310074149
+109.252.85.179 3 3 6809 20170325154935
+108.165.21.205 1 1 3507 20170307115859
+36.74.209.119 3 3 6809 20170311065620
+119.42.84.4 3 3 6809 20170321102857
+198.57.182.14 44 44 138958 20170321060821
+186.216.191.107 3 3 6809 20170322150021
+46.19.230.3 6 6 13618 20170327142754
+188.129.87.193 3 3 6809 20170331094034
+182.65.44.194 3 3 6809 20170327022340
+174.114.115.152 3 3 6809 20170321124430
+176.8.251.60 53 53 229013 20170331233649
+177.104.123.198 3 3 6809 20170304165347
+70.122.7.223 0 2 30132 
+109.81.209.105 3 3 6809 20170308155308
+94.101.82.3 1 1 3507 20170304085611
+94.65.11.44 3 3 6809 20170307164245
+121.121.104.2 3 3 6809 20170317111417
+189.14.214.60 3 3 6809 20170328011122
+179.199.81.51 3 3 6809 20170316212332
+178.223.84.136 3 3 6809 20170322151804
+104.245.156.120 3 3 6809 20170310035055
+39.37.152.212 3 3 6809 20170322090535
+24.194.0.253 1 9 39428 20170320175157
+197.232.59.232 6 6 13618 20170315150913
+60.230.15.171 3 3 6809 20170312044542
+49.148.88.136 3 3 6809 20170324094854
+83.24.70.253 3 3 6809 20170320115026
+93.143.22.186 3 3 6809 20170317175329
+156.34.45.241 3 3 6809 20170321160834
+89.237.191.214 3 3 6809 20170315102227
+50.63.197.120 6 6 18951 20170321060804
+98.17.151.214 3 3 6809 20170318105245
+131.253.25.189 0 1 58111 
+66.214.77.8 3 3 6809 20170317074957
+87.116.180.175 3 3 6809 20170326033713
+43.250.138.6 3 3 6809 20170311105928
+39.50.174.84 3 3 6809 20170330165943
+211.30.212.226 3 3 6809 20170308095019
+95.107.251.72 3 3 6809 20170309155654
+209.239.182.78 4 18 138103 20170327153743
+157.49.6.235 3 3 6809 20170314094940
+131.253.25.230 0 1 549 
+5.35.251.124 1 1 3507 20170313070034
+119.148.142.70 3 3 6809 20170320083914
+69.194.230.99 1 1 3507 20170302085246
+41.224.244.34 3 3 6809 20170325050202
+41.63.165.62 6 6 13618 20170323085631
+122.108.116.53 3 3 6809 20170311024855
+60.50.113.66 3 3 6809 20170306161240
+95.218.215.67 3 3 6809 20170329224111
+36.68.78.10 3 3 6809 20170306143756
+173.172.191.40 3 3 6809 20170309112902
+117.198.116.190 1 1 3523 20170322055129
+212.3.193.43 3 3 6809 20170317132035
+115.248.249.97 3 3 6809 20170308145702
+112.198.103.227 3 3 6793 20170331193423
+200.111.198.50 3 3 6809 20170315093240
+202.46.54.33 1 1 4321 20170325084800
+46.242.26.23 1 1 4321 20170306135219
+101.50.81.203 3 3 6809 20170314192938
+185.140.47.101 1 1 3507 20170309073645
+79.106.110.118 3 3 6809 20170307102345
+186.109.240.245 3 3 6809 20170307230326
+105.226.76.173 3 3 6809 20170320172710
+54.172.184.100 2 2 6322 20170315055557
+50.189.125.187 4 17 117167 20170312222835
+78.120.141.166 3 3 6809 20170310142644
+107.178.194.116 1 1 707 20170310075342
+195.154.209.76 25 25 2914322 20170311040631
+5.102.253.150 3 3 6809 20170322020656
+31.40.99.226 3 3 6809 20170308205325
+202.46.48.206 2 2 8642 20170330061513
+58.161.152.180 3 3 6793 20170301071713
+118.174.70.145 3 3 6809 20170312063634
+95.12.20.208 3 3 6793 20170302073409
+69.70.0.74 3 3 6809 20170330151425
+190.77.108.229 3 3 6809 20170309035813
+216.196.154.59 1 1 3507 20170315085814
+96.233.100.232 1 9 39428 20170305203030
+202.142.115.194 3 3 6809 20170319164716
+186.59.164.77 3 3 6809 20170322162434
+37.16.0.73 8 8 25268 20170316095332
+111.88.242.177 3 3 6809 20170328150310
+54.146.142.221 4 4 12628 20170324015255
+88.14.217.61 3 3 6809 20170308211027
+1.22.97.212 1 1 487 20170319040746
+193.81.44.17 3 3 6809 20170326162256
+157.49.5.227 3 3 6809 20170320184704
+180.216.149.83 3 3 6809 20170310101953
+151.67.234.36 3 3 6809 20170318021513
+31.13.102.104 0 1 0 
+59.89.253.242 3 3 6809 20170313053812
+211.0.154.123 1 1 4321 20170328220644
+46.170.174.33 3 3 6793 20170301144647
+98.198.104.97 3 3 6809 20170320221152
+113.240.250.156 1 1 4321 20170327134037
+131.253.27.22 0 3 3249 
+103.49.206.15 3 3 6809 20170319064133
+108.202.191.29 1 3 4321 20170322153551
+112.80.215.57 1 1 4321 20170324012752
+210.163.39.79 1 1 4321 20170302171302
+5.43.169.228 3 3 6809 20170309162226
+121.101.132.20 3 3 6809 20170320004801
+49.228.106.163 3 3 6809 20170317051815
+52.179.18.174 5 5 7475 20170316110957
+2.224.173.87 3 3 6809 20170305062943
+122.171.104.35 3 3 6809 20170317133609
+72.174.70.77 3 12 101412 20170309010524
+101.180.131.97 3 3 6809 20170328053553
+156.212.192.11 3 3 6809 20170307153049
+166.137.252.79 1 1 4321 20170311093010
+202.46.48.197 1 1 4321 20170315043455
+103.213.127.221 3 3 6809 20170325043337
+188.165.199.156 2 2 6301 20170315115502
+24.35.92.74 3 3 6809 20170323223307
+173.30.12.40 0 1 0 
+83.92.158.36 0 1 55479 
+105.98.181.179 3 3 6809 20170331145121
+92.84.133.218 3 3 6809 20170304124005
+202.46.54.169 1 1 4321 20170322031304
+200.72.158.113 3 3 6809 20170330135357
+73.47.92.129 3 3 6793 20170301124733
+88.153.7.7 3 3 6809 20170322140514
+156.212.122.67 3 3 6809 20170314000057
+93.50.123.10 3 3 6809 20170330134127
+89.115.170.46 3 3 6809 20170328171704
+77.126.9.90 3 3 6809 20170318190130
+87.116.180.80 3 3 6809 20170312233223
+188.173.197.4 3 3 6793 20170302093443
+54.227.5.52 1 1 4321 20170323072524
+110.93.83.238 3 3 6809 20170310115716
+94.59.174.183 3 3 6809 20170328025314
+104.155.11.142 2 2 8642 20170324134404
+83.4.41.171 3 3 6809 20170317195301
+41.254.8.136 3 3 6809 20170308062256
+5.228.250.169 3 3 6809 20170308141550
+109.99.147.146 3 3 6809 20170313075405
+72.219.13.173 6 6 13618 20170326225513
+85.105.16.24 3 3 6793 20170301033105
+46.109.228.110 3 3 6809 20170311052600
+109.67.117.42 3 3 6809 20170315131916
+63.143.203.178 3 3 6809 20170308102044
+108.176.65.34 6 28 148955 20170304230229
+54.70.101.10 2 2 6322 20170315094107
+94.23.47.171 2 2 7014 20170329150708
+109.199.179.211 1 1 3507 20170321030705
+47.31.1.33 3 3 6809 20170312062500
+105.98.79.6 3 3 6809 20170314004623
+119.10.175.167 3 3 6809 20170326055310
+178.165.128.95 3 3 6809 20170308172830
+112.198.79.11 3 3 6809 20170330044340
+65.55.210.52 0 3 8894 
+109.238.155.88 3 3 6809 20170306010208
+185.58.196.130 1 1 3507 20170307181954
+189.34.198.225 3 3 6809 20170323232034
+200.62.17.250 5 5 13131 20170304071037
+37.139.23.83 2 2 5045 20170325174640
+162.214.30.190 2 2 7014 20170312173642
+211.6.121.143 1 1 4321 20170316001126
+72.174.48.62 3 3 6809 20170324044552
+59.157.6.65 1 1 3507 20170308005107
+156.212.212.223 3 3 6809 20170324060943
+80.90.88.78 3 3 6809 20170315040932
+117.199.47.160 3 3 6809 20170328145617
+66.190.149.232 3 3 6809 20170308135617
+108.202.121.71 3 3 6809 20170328234704
+187.104.2.15 3 3 6809 20170311120135
+190.162.221.232 3 3 6809 20170320085617
+178.184.159.78 3 3 6793 20170301063536
+72.79.54.220 22 22 38545 20170321224305
+5.200.52.225 55 55 0 20170311041321
+66.102.6.66 0 2 0 
+74.92.21.113 1 1 4321 20170310133057
+204.79.180.221 1 1 2401 20170302061521
+190.138.66.44 3 3 6809 20170317220047
+131.253.27.138 1 1 1940 20170306001918
+97.127.85.236 3 3 6809 20170324223335
+49.151.136.244 3 3 6809 20170320013237
+103.53.24.12 3 3 6793 20170331091345
+216.126.229.214 1 1 4321 20170325080159
+31.184.224.140 1 1 4321 20170305193541
+174.199.18.255 1 1 4321 20170301215747
+31.13.102.122 0 1 0 
+144.217.80.113 8 8 34568 20170331204922
+43.248.14.63 3 3 6809 20170319015446
+199.30.25.180 0 2 1697 
+179.179.60.223 3 3 6809 20170318220141
+217.196.17.242 3 3 6809 20170327150235
+37.215.156.142 3 3 6809 20170312085202
+188.247.20.168 2 2 6322 20170310074152
+66.220.152.170 0 1 0 
+202.46.58.119 1 1 4321 20170316114821
+88.99.141.3 1 1 4321 20170327133805
+116.75.0.113 3 3 6809 20170327073139
+202.46.55.131 1 1 4321 20170305221151
+23.242.90.149 3 3 6809 20170306061242
+211.6.122.126 1 1 4321 20170315070730
+197.211.63.44 1 1 487 20170308163029
+186.202.161.96 74 74 233665 20170327084831
+110.4.242.213 3 3 6809 20170310205348
+5.196.246.249 1 1 3507 20170331232244
+1.186.36.14 3 3 6809 20170314124709
+184.97.71.168 3 3 6809 20170321174424
+41.231.3.108 3 3 6809 20170308043605
+131.253.25.143 1 1 1940 20170319091534
+1.186.37.4 3 3 6809 20170307095607
+31.184.224.138 1 1 4321 20170305194414
+175.140.180.13 3 3 6809 20170311062734
+47.54.218.210 3 3 6809 20170319041859
+162.194.26.37 3 3 6809 20170308045845
+131.253.27.17 0 1 1019 
+197.237.241.155 3 3 6809 20170317061417
+59.98.126.228 3 3 6809 20170315053649
+43.231.59.203 3 3 6809 20170309134439
+104.156.230.231 1 1 4321 20170304214817
+146.243.9.192 4 18 82039 20170309145911
+107.170.96.6 1 1 4321 20170318070306
+73.239.152.141 3 3 6809 20170318013611
+105.225.14.213 3 3 6809 20170310033750
+107.77.70.98 9 27 253971 20170310124353
+185.136.112.11 53 53 227491 20170306112623
+103.25.120.250 3 3 6809 20170313032112
+181.46.178.210 3 3 6809 20170322175323
+52.36.105.17 2 2 6322 20170315151537
+91.197.188.16 3 3 6809 20170314072459
+84.108.52.176 3 3 6809 20170309120752
+121.45.48.174 3 3 6809 20170324054126
+109.173.33.72 1 1 4321 20170314181300
+202.46.55.170 1 1 4321 20170306182531
+197.200.20.190 3 3 6809 20170315171258
+197.27.32.24 1 1 487 20170307182110
+59.153.98.36 3 3 6809 20170314081412
+41.224.155.241 2 2 6322 20170315175635
+116.72.14.99 3 3 6809 20170321083551
+150.129.89.141 3 3 6809 20170321125553
+182.69.218.52 3 3 6809 20170331132747
+79.54.208.217 3 3 6809 20170304141332
+106.51.131.246 3 3 6809 20170327071923
+66.220.146.22 0 1 0 
+82.61.145.221 3 3 6809 20170327211821
+117.248.207.71 3 3 6809 20170310042453
+59.93.179.9 3 3 6809 20170307055024
+174.70.101.80 3 3 6809 20170313081012
+217.79.191.110 2 2 8642 20170305193812
+78.0.13.96 3 3 6809 20170311145136
+197.249.193.163 3 3 6809 20170325175004
+190.6.154.52 3 3 6809 20170326203922
+103.210.36.6 3 3 6809 20170323101326
+137.97.7.149 3 3 6809 20170322051736
+176.104.104.81 3 3 6809 20170316005122
+41.100.111.136 3 3 6809 20170309071644
+95.16.179.90 3 3 6809 20170322142809
+81.0.199.226 28 28 51507 20170311103059
+121.54.54.42 3 3 6809 20170327155107
+131.253.25.175 0 1 527 
+104.59.230.141 3 3 6809 20170330151711
+52.207.27.58 4 4 12612 20170317144340
+89.201.189.156 3 3 6809 20170330121234
+110.234.70.22 3 3 6809 20170306060419
+131.253.25.193 0 1 530 
+202.71.3.175 3 3 6809 20170306083607
+71.217.211.228 3 3 6809 20170330005227
+121.222.146.58 3 3 6809 20170316055142
+41.13.194.114 1 1 487 20170312054156
+151.242.201.243 3 3 6809 20170312011205
+51.39.143.223 3 3 6793 20170302025810
+168.187.219.143 3 3 6809 20170306080408
+202.123.27.136 1 1 3507 20170302102745
+193.169.52.112 1 1 707 20170302215528
+125.168.56.69 3 3 6809 20170327044716
+81.16.8.105 3 3 6809 20170303113415
+5.89.185.254 3 3 6809 20170326132133
+65.55.210.39 1 2 2665 20170323184148
+79.172.214.158 2 2 7014 20170318000105
+72.27.209.17 3 3 6793 20170301033005
+210.232.15.30 1 1 4321 20170302211416
+112.133.236.170 3 3 6809 20170330012445
+79.101.205.37 3 3 6809 20170321075638
+103.54.16.253 3 3 6809 20170317021626
+95.249.114.127 3 3 6809 20170317231049
+117.196.33.177 3 3 6793 20170302071145
+189.176.214.241 3 3 6809 20170322173310
+187.10.30.6 3 3 6809 20170310004914
+42.106.108.127 3 3 6809 20170318061817
+93.222.32.163 3 3 6809 20170327100125
+122.54.251.27 3 3 6809 20170317033845
+14.192.209.102 3 3 6809 20170305055346
+39.48.17.64 3 3 6809 20170308101640
+186.88.4.253 3 3 6793 20170331074604
+52.202.140.56 2 2 6322 20170323103738
+188.51.61.178 3 3 6809 20170321113655
+5.36.172.56 3 3 6809 20170315011123
+186.241.13.236 3 3 6793 20170301063133
+131.253.27.64 0 2 3264 
+85.241.199.171 3 3 6809 20170304114331
+78.159.216.53 3 3 6809 20170330020419
+84.24.77.159 3 3 6793 20170302074759
+2.50.22.219 3 3 6809 20170305051547
+122.162.138.175 3 3 6809 20170315094318
+211.123.208.19 1 1 4321 20170324052804
+77.139.197.228 3 3 6809 20170317005417
+184.185.113.66 0 1 0 
+119.82.107.197 3 3 6793 20170331213105
+54.201.225.163 2 2 6288 20170322133331
+69.160.122.179 3 3 6809 20170317234618
+195.174.169.21 3 3 6809 20170312143245
+105.111.99.151 3 3 6793 20170302130457
+109.245.187.21 3 3 6809 20170307110010
+184.154.36.172 1 1 4321 20170313084701
+131.253.27.50 0 1 0 
+78.171.139.89 3 3 6809 20170303134814
+47.150.13.249 3 3 6793 20170331142406
+131.253.25.209 1 1 3552 20170310070430
+129.56.0.173 3 3 6809 20170310134526
+66.102.6.158 1 3 3552 20170304182954
+108.28.2.63 3 3 6809 20170309050027
+84.22.38.142 3 3 6809 20170325071729
+173.177.131.165 3 3 6809 20170328053426
+189.61.79.149 3 3 6809 20170328122356
+79.169.18.2 3 3 6809 20170314044028
+182.50.130.215 6 6 18951 20170320143659
+137.74.197.119 1 1 3507 20170325232445
+160.20.0.71 1 1 487 20170321111219
+70.209.139.36 4 11 103996 20170305150755
+24.90.138.147 3 3 12963 20170316184356
+174.199.10.247 1 1 4321 20170303134959
+50.164.242.14 4 18 14398 20170309112545
+106.51.134.151 3 3 6809 20170327101809
+186.155.141.154 3 3 6809 20170304210655
+46.99.114.45 3 3 6809 20170312045226
+202.46.53.13 1 1 4321 20170324061752
+77.237.98.231 3 3 6809 20170303073345
+203.221.79.201 3 3 6809 20170306232114
+84.244.60.221 3 3 6809 20170325032608
+46.2.143.45 3 3 6793 20170302143006
+92.241.45.42 3 3 6809 20170310123729
+91.146.105.112 1 1 3507 20170302165015
+162.144.109.170 1 1 3507 20170303191952
+204.79.180.36 1 1 700 20170302061519
+212.47.246.21 1 1 4321 20170322163536
+109.66.140.198 3 3 6809 20170327014843
+45.222.194.37 3 3 6809 20170314131709
+52.24.19.53 2 2 6306 20170317021607
+115.98.133.8 3 3 6793 20170301102647
+41.105.118.241 3 3 6809 20170316204229
+176.63.176.207 3 3 6793 20170301225214
+187.15.140.66 3 3 6809 20170323002934
+91.187.174.215 3 3 6809 20170326084903
+196.200.173.73 3 3 6809 20170329180547
+77.141.53.244 3 3 6809 20170322221332
+119.82.99.74 3 3 6809 20170330043441
+217.79.191.108 1 1 4321 20170305194404
+175.144.127.149 3 3 6809 20170319021648
+176.126.15.206 3 3 6809 20170327134939
+202.46.48.17 1 1 4321 20170301115127
+195.182.158.50 3 3 6809 20170306060701
+123.125.67.165 1 1 4321 20170329102700
+121.157.152.144 1 1 487 20170312043342
+109.205.215.82 3 3 6793 20170302095328
+122.54.107.119 3 3 6809 20170310022113
+177.204.104.96 3 3 6793 20170331073330
+149.202.195.214 1 1 3507 20170301150236
+131.253.25.252 0 1 2280 
+103.69.12.83 3 3 6809 20170319032300
+39.33.17.117 3 3 6809 20170327160854
+106.51.143.85 3 3 6809 20170310040147
+80.38.211.150 6 6 13602 20170310110334
+197.3.220.51 3 3 6809 20170321050627
+213.149.146.131 3 3 6809 20170326194406
+216.159.168.103 1 9 27245 20170331164915
+105.225.139.84 3 3 6809 20170327031356
+41.104.155.9 3 3 6809 20170311201001
+180.191.118.183 3 3 6809 20170329113819
+89.201.252.190 3 3 6809 20170318154852
+14.192.213.18 3 3 6809 20170329094118
+24.135.179.56 3 3 6809 20170313195742
+118.201.214.186 3 3 6809 20170316035357
+82.5.35.226 6 6 13618 20170315141250
+68.64.160.14 1 1 4321 20170323023642
+70.208.67.62 2 11 8642 20170330151951
+41.227.106.223 3 3 6809 20170330140403
+105.107.111.223 3 3 6809 20170315050748
+113.53.56.35 3 3 6809 20170311022208
+64.134.178.233 1 9 38901 20170323095438
+79.24.25.92 3 3 6809 20170330021709
+46.193.0.20 3 3 6809 20170319130754
+111.94.99.234 3 3 6809 20170313032550
+27.114.166.208 3 3 6809 20170322102112
+24.60.26.34 1 9 14874 20170315222202
+172.124.250.146 3 3 6809 20170308114347
+31.184.224.131 1 1 4321 20170305194023
+202.72.211.210 3 3 6809 20170308041507
+41.222.209.140 4 4 12618 20170315093319
+180.183.85.246 3 3 6809 20170317152322
+94.60.252.14 3 3 6809 20170306124656
+41.102.152.39 3 3 6809 20170325230404
+50.63.197.123 6 6 18951 20170320010027
+202.39.224.34 1 1 2799 20170311235007
+65.48.203.247 3 3 6809 20170306202023
+183.83.232.117 3 3 6793 20170301155712
+82.80.249.214 1 1 4321 20170315171922
+199.30.24.204 0 8 35107 
+188.2.108.71 3 3 6809 20170329165242
+93.141.107.162 3 3 6809 20170310075455
+173.208.175.130 4 4 6775 20170328102354
+192.3.34.83 9 9 890562 20170327235426
+202.46.51.200 1 1 4321 20170301102127
+47.55.210.130 3 3 6809 20170309124958
+179.222.8.253 3 3 6793 20170302125237
+109.236.120.234 3 3 6809 20170321035616
+175.136.56.231 3 3 6809 20170322140257
+5.22.134.167 3 3 6809 20170329054906
+122.161.108.248 3 3 6809 20170320055055
+92.162.32.187 3 3 6809 20170308113733
+190.131.22.13 3 3 6793 20170301110930
+105.104.234.29 3 3 6809 20170313073752
+188.121.6.115 3 3 6809 20170305011718
+184.154.36.176 12 12 33617 20170331084606
+213.143.48.91 3 3 6809 20170314163903
+201.105.174.236 3 3 6809 20170310152748
+105.104.159.80 3 3 6809 20170306055548
+187.131.143.155 3 3 6793 20170331163956
+218.161.65.163 3 3 10521 20170325011423
+128.0.61.125 6 6 13618 20170331041834
+49.146.168.242 1 1 3523 20170311005331
+94.129.190.86 3 3 6809 20170310053220
+36.80.93.101 3 3 6793 20170301165539
+89.71.74.147 3 3 6809 20170312163519
+197.0.102.180 3 3 6809 20170317220130
+41.72.104.66 3 3 6809 20170329104506
+36.79.159.175 6 6 13618 20170305224503
+117.207.93.35 3 3 6809 20170315164754
+173.252.74.96 0 1 0 
+201.103.51.111 3 3 6793 20170302013039
+178.137.166.86 9 9 38889 20170326120020
+169.0.47.117 3 3 6809 20170313130615
+202.46.58.120 1 1 4321 20170324072350
+117.203.225.40 3 3 6809 20170305072507
+217.17.243.71 3 3 6809 20170325085018
+82.240.67.146 3 3 6809 20170320183403
+181.47.211.78 3 3 6809 20170327151648
+117.241.1.229 3 3 6809 20170303132058
+91.180.201.154 3 3 6809 20170317000241
+78.84.241.1 3 3 6809 20170319105016
+31.184.224.150 1 1 4321 20170305193652
+95.211.230.94 1 1 4321 20170307021809
+122.177.229.132 3 3 6809 20170310095910
+139.5.48.104 3 3 6809 20170320154543
+191.222.140.43 3 3 6809 20170314230346
+197.41.155.246 3 3 6809 20170315082051
+131.253.25.237 0 1 527 
+40.71.188.151 5 5 7475 20170323112208
+85.30.125.180 1 1 487 20170329172312
+91.141.0.16 3 3 6809 20170308090319
+112.153.201.39 3 3 6809 20170319111121
+188.71.219.26 3 3 6809 20170322062301
+109.66.148.49 3 3 6809 20170323163802
+86.219.131.5 3 3 6809 20170326150321
+191.241.32.12 3 3 6809 20170324175645
+39.47.44.160 3 3 6793 20170301135404
+79.167.66.51 3 3 6793 20170331165912
+180.254.168.60 3 3 6809 20170309141000
+72.27.139.134 3 3 6793 20170302033358
+105.186.102.126 3 3 6809 20170310070005
+79.7.61.229 3 3 6809 20170329103201
+41.208.149.108 3 3 6809 20170316060447
+78.0.204.197 3 3 6809 20170310155303
+49.147.187.173 3 3 6809 20170309092402
+186.153.72.7 3 3 6809 20170321123900
+110.55.5.18 3 3 6793 20170302112345
+175.142.236.63 3 3 6809 20170323032301
+77.29.198.125 3 3 6809 20170314135929
+202.46.54.132 1 1 4321 20170327022629
+201.108.95.18 3 3 6809 20170326231945
+138.68.163.154 1 1 0 20170320041926
+31.10.153.11 3 3 6809 20170305154352
+112.134.2.11 3 3 6809 20170326095028
+202.46.57.19 1 1 4321 20170327075203
+73.72.135.71 3 3 6809 20170311160734
+46.59.85.151 3 3 6809 20170315175019
+176.240.123.59 3 3 6809 20170323021114
+197.226.199.11 3 3 6809 20170312051328
+197.200.22.254 3 3 6793 20170301012023
+211.123.208.21 1 1 4321 20170317011005
+131.253.27.7 1 2 979 20170306001917
+107.77.76.124 1 9 38898 20170310210432
+188.26.203.255 3 3 6793 20170301185425
+156.194.193.22 3 3 6809 20170320090607
+112.203.112.3 3 3 6809 20170327131259
+131.253.27.115 0 1 573 
+175.138.129.157 3 3 6809 20170322071906
+105.155.177.99 3 3 6809 20170319142444
+103.81.207.2 3 3 6809 20170323141820
+202.115.12.94 6 6 13618 20170320134520
+124.104.225.200 3 3 6809 20170303091701
+180.179.27.84 2 2 7014 20170324082344
+109.103.32.60 3 3 6793 20170301104817
+77.103.180.181 6 6 13602 20170304024120
+61.0.138.87 3 3 6809 20170324061438
+93.45.77.104 3 3 6809 20170329155837
+194.213.53.1 3 3 6809 20170314123404
+105.104.5.132 3 3 6809 20170308120333
+103.76.211.218 1 1 4321 20170301214237
+124.148.246.209 3 3 6809 20170313091006
+65.55.210.129 0 4 0 
+193.92.113.114 3 3 6809 20170307060006
+212.68.45.61 3 3 10521 20170323113153
+88.150.206.162 3 3 6809 20170309174458
+176.126.252.11 1 1 4321 20170303095326
+163.172.214.144 32 32 101056 20170319023630
+202.46.56.66 1 1 4321 20170305170203
+39.47.1.48 3 3 6809 20170320103626
+185.7.213.99 1 1 4321 20170301205359
+111.119.180.238 3 3 6809 20170319143257
+107.77.70.122 4 17 46634 20170304095333
+74.76.233.173 3 11 48070 20170316182734
+199.30.24.158 1 9 7430 20170305063506
+202.179.29.234 3 3 6809 20170316054316
+63.143.51.249 2 2 7014 20170310093645
+79.143.172.35 3 3 6809 20170317010631
+131.253.25.173 0 1 530 
+103.5.112.199 3 3 6809 20170309013724
+96.55.29.215 0 1 0 
+79.112.49.39 1 1 487 20170309081033
+59.189.47.140 3 3 6809 20170303232350
+178.255.87.3 1 1 4321 20170330205650
+137.97.3.145 3 3 6809 20170321133919
+217.165.147.75 3 3 6809 20170309072139
+41.97.28.121 3 3 6809 20170316085956
+109.162.114.125 3 3 6793 20170302152408
+142.4.218.236 7 7 16117 20170326222311
+109.100.108.97 3 3 6809 20170326222527
+99.95.104.130 3 3 6793 20170331210138
+185.48.180.202 1 1 3507 20170315101107
+199.30.25.129 1 1 1940 20170313172945
+131.253.25.183 2 4 7617 20170313133137
+185.185.172.2 3 3 6809 20170325084604
+73.0.64.47 0 1 55479 
+188.246.67.165 3 3 6809 20170312102120
+221.151.151.86 3 3 6793 20170302072257
+200.0.43.166 3 3 6809 20170327221916
+122.174.60.223 3 3 6809 20170316081310
+54.165.165.126 4 4 12594 20170320004823
+131.253.25.142 1 1 1489 20170308031157
+1.186.186.42 3 3 6809 20170312064222
+88.68.71.120 3 3 6809 20170329103946
+188.248.24.70 3 3 6809 20170306065146
+131.253.25.140 1 1 707 20170309065214
+52.42.15.166 2 2 6322 20170314134058
+103.66.79.173 3 3 6809 20170330055529
+61.0.80.244 3 3 6809 20170329151743
+77.255.69.242 3 3 6809 20170328173600
+199.30.24.69 0 1 33786 
+58.97.138.173 3 3 6809 20170315043316
+109.166.130.115 3 3 6809 20170326023642
+199.30.25.165 0 1 1176 
+46.118.122.226 57 57 246297 20170331142413
+180.241.180.26 5 5 13131 20170327092546
+191.32.37.177 3 3 6809 20170319132437
+91.191.207.164 3 3 6809 20170322113910
+109.65.81.209 3 3 6793 20170302004212
+54.200.140.22 2 2 6322 20170316000441
+37.220.136.8 3 3 6809 20170324105828
+52.43.114.233 6 6 18882 20170321175906
+217.79.191.114 1 1 4321 20170305194354
+162.251.123.251 1 1 3507 20170304010806
+88.198.22.8 1 1 4321 20170304090027
+43.225.248.184 3 3 6809 20170316001157
+200.68.46.5 1 1 3507 20170313204931
+65.55.210.206 1 10 6408 20170311014001
+89.123.12.93 6 6 13618 20170308073406
+195.14.180.194 3 3 6809 20170315140904
+49.207.48.10 3 3 6809 20170317124304
+105.156.119.17 3 3 6809 20170304183723
+210.1.64.242 3 3 6809 20170306041915
+186.6.197.249 3 3 6809 20170314002225
+183.88.139.49 3 3 6793 20170302033020
+85.76.35.129 3 3 6809 20170325234240
+160.178.100.187 3 3 6793 20170301082751
+121.143.125.206 3 3 6809 20170305022835
+52.36.125.174 6 6 11796 20170310034417
+78.1.21.194 3 3 6809 20170303160130
+187.32.167.117 1 1 3507 20170315032854
+82.76.216.135 3 3 6809 20170310182328
+37.119.153.118 3 3 6809 20170306045905
+36.79.19.88 3 3 6809 20170315083644
+110.67.33.146 3 3 6809 20170329071538
+216.22.25.218 1 1 3507 20170309095619
+94.15.3.157 3 3 6793 20170301174615
+123.211.26.247 3 3 6793 20170301234035
+62.170.82.15 3 3 6809 20170313145052
+101.182.227.185 3 3 6793 20170301004431
+123.231.126.183 6 6 13602 20170321021431
+42.115.19.144 3 3 6809 20170313070300
+72.252.207.238 3 3 6809 20170309020454
+111.220.131.46 3 3 6809 20170316235452
+189.27.5.71 3 3 6809 20170328135428
+199.30.25.255 0 8 35107 
+14.187.133.109 3 3 6809 20170321052639
+174.192.31.86 1 1 4321 20170325122809
+1.162.124.188 3 3 6809 20170320165330
+197.89.193.199 3 3 6809 20170310100831
+187.95.127.53 3 3 6809 20170328110552
+49.192.9.57 3 3 6809 20170326024827
+213.135.171.39 3 3 6809 20170319101403
+2.49.231.12 3 3 6809 20170322145916
+73.143.138.181 0 1 58111 
+67.140.176.113 3 3 6809 20170330213926
+103.198.138.241 3 3 6809 20170330153055
+178.62.228.234 1 1 3507 20170321020111
+145.132.187.85 3 3 6809 20170309194959
+94.200.154.126 1 9 34453 20170318070306
+90.193.11.229 3 3 6793 20170302151850
+175.208.105.52 3 3 6809 20170330083842
+122.99.128.180 1 1 4321 20170313131857
+177.17.109.30 3 3 6809 20170307125740
+73.106.78.212 3 3 6809 20170316095954
+88.241.36.209 3 3 6809 20170322211143
+202.3.77.237 3 3 6809 20170310112136
+199.30.24.238 0 1 0 
+89.137.107.39 3 3 6809 20170308142620
+103.3.20.254 3 3 6809 20170321115913
+217.70.180.226 1 1 3507 20170305073543
+115.66.45.145 3 3 6809 20170321092050
+81.184.83.76 3 3 6793 20170302144551
+65.95.3.22 3 3 6809 20170307113426
+91.135.83.253 3 3 6809 20170317005643
+179.159.102.118 3 3 6809 20170324173910
+37.0.210.9 3 3 6809 20170314064900
+83.38.205.68 3 3 6809 20170307230029
+85.100.110.69 3 3 6809 20170319090632
+52.87.164.190 2 2 6322 20170314113932
+5.15.55.52 3 3 6809 20170323162730
+81.156.0.175 3 3 6809 20170305084521
+144.48.131.117 3 3 6809 20170322153126
+202.46.58.71 1 1 4321 20170314144809
+190.138.14.200 3 3 6809 20170324212652
+188.24.231.245 3 3 6793 20170301084220
+54.86.210.154 1 1 4321 20170320013208
+131.253.27.25 1 2 36187 20170317171725
+185.21.93.50 6 6 13618 20170319181450
+137.97.14.134 3 3 6809 20170321211433
+103.69.245.214 3 3 6809 20170312091229
+182.50.130.55 12 12 37886 20170326201821
+199.30.25.179 0 1 0 
+122.58.69.65 6 6 13602 20170305184819
+197.148.107.94 3 3 6809 20170306020549
+45.55.155.171 3 3 12963 20170331040153
+59.94.14.181 3 3 6809 20170303130057
+37.115.191.193 62 62 267902 20170317170227
+8.27.216.33 9 9 20411 20170303170949
+182.190.39.9 3 3 6809 20170311032906
+221.150.159.206 6 6 13618 20170311060856
+52.36.219.83 2 2 6306 20170316232844
+188.252.146.178 3 3 6809 20170317183150
+197.9.194.113 3 3 6809 20170327074450
+211.0.154.122 1 1 4321 20170309010634
+184.71.152.170 95 95 299693 20170331055558
+81.247.238.231 3 3 6809 20170309153224
+91.204.150.137 3 3 6809 20170329175612
+190.88.156.45 3 3 6809 20170312014357
+124.158.5.152 1 1 3507 20170307161734
+105.190.60.149 1 9 39428 20170316155844
+131.253.25.162 0 1 573 
+201.176.3.16 3 3 6809 20170319174902
+88.207.100.115 3 3 6809 20170319135240
+176.31.245.7 1 1 3507 20170317224949
+24.86.152.100 3 3 6809 20170325155731
+204.79.180.94 1 1 4321 20170313074038
+197.167.6.103 3 3 6809 20170303101546
+131.253.27.169 0 1 0 
+149.3.71.165 3 3 6809 20170322045732
+80.172.241.20 1 1 3507 20170312204725
+101.24.131.116 1 1 4321 20170324061300
+172.56.39.145 0 1 22924 
+109.201.137.167 3 3 6809 20170310224732
+124.47.122.88 3 3 6793 20170302121828
+37.76.195.217 3 3 6809 20170328035627
+184.97.96.82 3 3 6793 20170331185644
+67.183.143.23 10 30 298217 20170331045101
+37.59.48.227 1 1 3507 20170317144310
+37.115.186.195 16 16 69136 20170331051338
+198.154.224.223 1 1 3507 20170321155028
+103.242.154.156 6 6 13618 20170306101526
+60.54.54.247 3 3 6809 20170325184901
+91.141.1.167 3 3 6809 20170304031922
+188.51.159.29 3 3 6809 20170314043817
+131.253.25.186 0 1 0 
+52.88.109.119 1 1 4321 20170314104340
+69.58.178.57 10 10 18767 20170301204657
+103.206.5.108 3 3 6793 20170331145550
+105.184.43.200 3 3 6809 20170304042934
+192.222.240.8 3 3 6809 20170314194757
+178.165.129.40 3 3 6809 20170307123330
+202.46.58.95 1 1 4321 20170328052202
+41.210.243.230 3 3 6809 20170310173401
+201.252.14.119 3 3 6809 20170327225628
+184.72.119.194 2 2 6322 20170315005846
+149.202.175.151 6 6 11796 20170301063823
+103.8.49.100 1 1 3507 20170310212524
+131.253.27.77 0 4 36861 
+77.174.8.139 3 3 6809 20170330120647
+202.46.49.206 1 1 4321 20170314045546
+117.247.24.159 3 3 6809 20170313040231
+199.30.24.187 1 1 3552 20170314021117
+202.46.52.140 1 1 4321 20170307023153
+54.89.226.66 4 4 12628 20170317160502
+223.229.177.191 3 3 6809 20170315120904
+124.43.16.192 3 3 6809 20170307074614
+197.232.29.94 3 3 6809 20170310070244
+49.147.30.106 3 3 6809 20170313041031
+105.106.19.201 3 3 6809 20170315085818
+149.56.76.81 1 1 3507 20170306092321
+178.58.181.96 3 3 6809 20170327145903
+149.202.34.100 1 1 3507 20170321031851
+88.8.243.38 3 3 6809 20170327060512
+54.190.9.253 4 4 12628 20170316143712
+51.254.44.183 2 2 7120 20170304042122
+80.89.72.254 1 1 487 20170310034924
+35.185.55.76 1 1 4321 20170301084704
+24.232.13.111 3 3 6809 20170325123456
+86.124.226.150 3 3 6809 20170328115725
+182.48.234.2 3 3 6809 20170328200913
+201.7.216.234 3 3 6809 20170318003710
+52.88.7.102 2 2 6322 20170314171521
+68.224.224.138 3 3 6809 20170307030451
+211.0.154.126 1 1 4321 20170319200540
+83.217.27.244 1 1 4321 20170317040723
+31.184.224.141 2 2 8642 20170305194435
+101.24.121.234 1 1 4321 20170323232956
+73.149.60.213 3 14 219560 20170324222457
+125.164.35.247 3 3 6809 20170326222654
+131.253.25.197 0 1 0 
+89.216.167.220 3 3 6809 20170329020812
+173.252.88.89 0 1 0 
+94.69.204.193 3 3 6809 20170310014329
+95.128.188.206 3 3 6809 20170317151902
+46.1.12.199 3 3 6809 20170311142916
+131.253.25.229 0 1 0 
+175.141.85.187 3 3 6793 20170301010719
+166.137.252.115 1 1 4321 20170307173326
+82.165.73.205 1 1 4321 20170304002650
+39.50.223.227 3 3 6793 20170302024845
+80.172.241.42 1 1 3507 20170305100720
+177.16.252.75 3 3 6793 20170302173429
+180.191.111.168 3 3 6809 20170302201620
+207.134.153.232 3 3 6809 20170320155150
+81.33.92.172 6 6 13618 20170328162043
+37.16.0.74 2 2 6317 20170318063547
+58.65.211.236 3 3 6809 20170317174505
+87.9.146.185 3 3 6809 20170309232743
+188.82.157.55 3 3 6809 20170325203357
+2.50.129.61 3 3 6809 20170316003012
+1.22.138.149 3 3 6809 20170328205511
+1.54.7.24 3 3 6809 20170326230718
+175.32.218.149 3 3 6809 20170325125514
+131.253.25.223 1 3 2470 20170304034247
+58.124.235.115 3 3 6809 20170326040224
+54.245.154.232 4 4 12628 20170317033756
+131.253.27.72 0 1 1156 
+65.55.210.196 0 9 38254 
+112.202.108.244 1 1 487 20170308210112
+131.253.27.162 0 1 55479 
+131.253.25.168 2 2 3880 20170328161824
+182.64.16.163 3 3 6809 20170304125816
+131.253.27.152 0 1 527 
+81.114.157.81 3 3 6793 20170302064504
+94.3.79.247 3 3 6809 20170327122226
+212.139.251.80 3 3 6793 20170302140758
+187.178.173.118 3 3 6809 20170328163348
+156.197.78.10 3 3 6809 20170331125808
+83.20.31.183 3 3 6809 20170317054738
+151.24.78.51 3 3 6809 20170319025446
+210.245.86.59 4 4 12634 20170321110243
+178.62.154.251 1 1 3507 20170331221417
+41.221.154.235 3 3 6809 20170330110239
+83.27.68.183 3 3 6809 20170310101427
+124.123.83.11 3 3 6809 20170303131521
+202.53.169.177 3 3 6809 20170326150833
+103.70.80.8 3 3 6809 20170311085458
+51.254.34.200 1 1 3507 20170331221452
+179.157.242.75 6 6 13618 20170308004917
+207.253.74.159 3 3 6809 20170315213048
+131.253.25.129 0 1 1156 
+182.182.20.115 3 3 6809 20170312101339
+1.249.129.65 3 3 6809 20170316084916
+121.8.107.106 2 2 7014 20170331000347
+49.145.217.161 3 3 6809 20170320220628
+83.56.20.156 3 3 6809 20170320193121
+14.167.136.73 3 3 6809 20170312232455
+92.42.118.247 3 3 6809 20170311024054
+193.169.52.111 1 1 768 20170302215509
+54.201.78.149 4 4 12612 20170317062422
+213.233.84.43 6 6 13618 20170313141806
+90.113.211.182 3 3 6809 20170303125500
+124.104.208.222 3 3 6809 20170305012902
+203.133.168.153 2 2 8642 20170303054029
+162.229.45.95 3 3 6809 20170306091519
+195.1.124.29 3 3 6809 20170313135048
+154.118.29.130 3 3 6809 20170317221434
+176.156.250.223 3 3 6809 20170326062652
+173.209.48.19 3 3 6809 20170305210308
+5.9.145.132 1 1 4321 20170301201531
+131.253.27.12 0 1 1170 
+59.177.192.143 3 3 6809 20170323133230
+2.81.96.92 3 3 6809 20170322200946
+121.54.47.7 3 3 6809 20170313043926
+186.134.17.150 3 3 6809 20170310090006
+83.42.37.138 3 3 6809 20170315024010
+177.70.210.17 3 3 6809 20170313014048
+178.233.133.117 3 3 6809 20170315163247
+177.54.57.210 3 3 6809 20170321074412
+181.14.155.65 3 3 6809 20170327122409
+41.89.129.106 3 3 6809 20170324062716
+93.38.186.42 3 3 6809 20170327090803
+31.210.178.230 3 3 6809 20170306103230
+139.59.9.184 1 1 3507 20170305192524
+103.55.63.141 3 3 6809 20170327132725
+101.190.252.16 3 3 6809 20170303221953
+198.50.230.106 1 1 4321 20170330055248
+82.227.228.11 3 3 6809 20170308054748
+69.84.207.246 6 6 11796 20170310074746
+222.154.55.90 3 3 6809 20170322224408
+190.235.6.115 3 3 6809 20170305023204
+200.100.192.27 3 3 6809 20170306043305
+182.188.66.142 3 3 6809 20170305040823
+1.9.107.242 3 3 6809 20170312201704
+195.154.199.116 2 2 8642 20170311003824
+103.4.237.242 3 3 6809 20170302212328
+31.184.224.147 1 1 4321 20170305194033
+183.177.124.2 3 3 6809 20170308041912
+182.185.90.200 3 3 6809 20170303121241
+179.184.151.108 3 3 6809 20170306073723
+212.96.236.218 3 3 6809 20170307181410
+194.150.65.220 3 3 6809 20170312113547
+180.191.118.96 3 3 6809 20170314021754
+105.226.148.231 3 3 6809 20170322115231
+85.85.90.212 3 3 6793 20170331163624
+101.93.21.48 3 3 6809 20170308201402
+41.42.110.73 3 3 6809 20170326093525
+201.63.179.170 1 1 487 20170331231056
+31.211.159.5 3 3 6793 20170301090111
+49.206.149.54 3 3 6809 20170313015600
+154.243.55.214 3 3 6809 20170326112020
+109.127.77.125 3 3 6809 20170316171339
+122.173.4.63 3 3 6793 20170301045208
+46.99.23.233 3 3 6809 20170309221232
+188.26.252.148 3 3 6809 20170305180619
+218.248.33.6 3 3 6809 20170326145351
+119.159.59.254 3 3 6809 20170311075422
+89.78.195.3 3 3 6809 20170317043158
+131.253.27.145 0 1 55904 
+194.42.145.62 3 3 6809 20170315054155
+188.238.173.191 3 3 6809 20170310141311
+190.95.110.234 3 3 6809 20170311175650
+202.46.55.124 1 1 4321 20170301221119
+177.104.82.107 3 3 6809 20170323005015
+166.137.252.86 2 2 8642 20170308075626
+210.186.216.133 3 3 6809 20170306084758
+187.190.245.207 3 3 6809 20170311202205
+211.0.145.107 2 2 8642 20170328230728
+181.1.154.210 3 3 6809 20170316215838
+60.53.44.214 3 3 6809 20170308172018
+34.207.134.66 2 2 6322 20170315181053
+199.30.24.208 0 1 2280 
+177.17.80.52 3 3 6809 20170324102832
+66.102.6.159 1 3 57844 20170304182954
+54.198.138.214 2 2 6288 20170320094332
+180.215.121.253 3 3 6809 20170322153757
+131.253.25.254 1 1 1940 20170306155435
+154.68.48.165 3 3 6809 20170328091846
+223.30.101.219 3 3 6809 20170330200714
+210.232.15.31 1 1 4321 20170309161300
+65.55.210.106 0 3 0 
+54.69.198.113 2 2 6306 20170316064653
+46.164.52.179 3 3 6809 20170328195050
+34.207.170.145 2 2 6288 20170319201555
+39.48.55.17 3 3 6793 20170302044158
+117.203.194.114 3 3 6809 20170322012342
+199.30.25.39 0 2 34962 
+82.211.165.212 3 3 6809 20170329114939
+125.165.52.94 3 3 6809 20170323120313
+46.193.64.159 6 6 13618 20170317100916
+131.253.27.39 1 1 979 20170317133645
+203.87.133.167 3 3 6809 20170325184500
+178.220.218.98 3 3 6809 20170321171311
+60.128.181.209 3 3 6793 20170331050011
+180.191.61.13 2 2 3286 20170304222140
+217.182.91.103 1 1 4321 20170329030134
+51.255.138.174 8 8 25268 20170315093350
+182.64.75.236 3 3 6809 20170326063815
+111.93.85.173 1 1 4321 20170317224239
+178.148.203.36 3 3 6809 20170330045429
+2.49.59.92 3 3 6809 20170304050455
+131.253.27.16 0 1 0 
+109.134.53.87 3 3 6809 20170319151624
+101.165.33.174 3 3 6809 20170305041916
+207.248.112.225 3 3 6809 20170312141641
+24.179.182.176 3 3 6809 20170306225620
+37.58.166.123 1 1 3507 20170305165949
+69.143.215.183 4 18 106003 20170319112627
+175.158.225.10 1 1 487 20170320020037
+95.218.111.239 3 3 6809 20170313001510
+107.77.106.63 1 1 4321 20170312154347
+46.118.115.43 55 55 237655 20170331134735
+121.175.242.19 3 3 6809 20170325043915
+211.243.173.12 3 3 6809 20170310213950
+93.174.124.235 1 1 3507 20170310223530
+79.40.236.154 3 3 6809 20170326205138
+49.150.255.41 3 3 6809 20170317201309
+175.137.112.167 3 3 6809 20170321195904
+99.236.34.5 3 3 6793 20170301221101
+203.192.225.169 3 3 6809 20170305075818
+46.161.123.25 3 3 6809 20170305195909
+94.69.128.52 3 3 6809 20170313085238
+174.129.112.50 4 4 12628 20170316095029
+94.59.108.199 3 3 6793 20170301105922
+111.68.111.101 3 3 6809 20170313015223
+97.113.123.202 0 1 0 
+95.76.18.237 3 3 6809 20170304112609
+41.186.56.237 3 3 6809 20170323102655
+188.127.141.119 3 3 6809 20170307105634
+93.138.24.234 3 3 6809 20170312103706
+151.45.81.5 3 3 6809 20170323102556
+182.72.64.90 3 3 6809 20170328200806
+189.15.33.139 3 3 6809 20170316163224
+112.198.103.115 3 3 6809 20170326163853
+91.238.58.2 16 16 50520 20170316171703
+183.81.10.70 3 3 6809 20170303183219
+180.109.227.208 1 1 4321 20170320153136
+72.168.129.71 1 9 39428 20170306194533
+105.108.242.152 1 1 487 20170321083053
+24.194.17.203 1 9 4321 20170314132416
+139.194.22.172 3 3 6809 20170308062602
+122.174.59.130 3 3 6809 20170324144214
+195.214.190.173 3 3 6809 20170313120225
+180.183.66.52 3 3 6809 20170322092801
+204.79.180.58 1 1 1940 20170302061521
+202.46.52.11 1 1 4321 20170306230035
+92.85.165.52 3 3 6793 20170301223409
+54.70.130.106 1 1 4321 20170315194944
+153.209.162.183 3 3 6809 20170304163414
+62.48.68.248 1 1 3507 20170302180129
+50.204.162.4 1 1 4321 20170306210552
+173.252.88.94 0 1 22924 
+177.205.249.234 3 3 6809 20170312180304
+138.38.6.30 3 3 6809 20170317082912
+103.238.108.117 3 3 6793 20170331171812
+216.220.98.52 1 6 37798 20170322141517
+52.42.180.71 2 2 6322 20170314162021
+88.219.174.124 3 3 6809 20170306131106
+171.79.4.67 3 3 6809 20170325021422
+109.228.70.23 3 3 6809 20170328073336
+103.229.123.65 3 3 6809 20170304080433
+131.253.27.54 0 1 0 
+131.253.25.234 0 2 0 
+187.190.101.210 3 3 6809 20170331052210
+124.13.192.225 3 3 6809 20170327061030
+182.57.251.128 3 3 6793 20170331131600
+34.252.212.8 1 1 4321 20170317101410
+177.185.194.164 1 1 3507 20170302135834
+101.60.224.128 1 8 16504 20170327085105
+189.61.1.89 3 3 6809 20170308135000
+27.4.197.219 3 3 6809 20170304121339
+183.60.120.167 18 18 56821 20170322043448
+86.24.190.151 3 3 6793 20170330194559
+78.2.199.254 3 3 6809 20170312092148
+112.198.69.193 3 3 6809 20170312065641
+196.206.2.96 3 3 6809 20170314233554
+62.210.75.243 1 1 4321 20170312002348
+202.46.48.140 1 1 4321 20170321010814
+178.164.249.168 3 3 6809 20170330092524
+181.208.205.144 3 3 6809 20170311105009
+181.52.152.161 3 3 6809 20170317190529
+82.31.181.74 3 3 6809 20170327141459
+131.253.27.62 1 2 979 20170312002239
+202.46.49.94 1 1 4321 20170320033645
+78.100.196.72 1 1 487 20170301083459
+86.217.24.64 3 3 6809 20170325113147
+110.136.135.189 3 3 6809 20170328070125
+83.39.90.179 3 3 6793 20170302142532
+117.213.81.37 3 3 6809 20170318000147
+54.71.25.92 4 4 12576 20170322232638
+2.32.66.226 3 3 6809 20170330090525
+80.107.171.57 3 3 6809 20170307195435
+131.253.25.208 0 2 878 
+153.125.225.124 3 3 10521 20170324084036
+105.110.90.177 3 3 6809 20170306172247
+74.74.92.166 3 3 6809 20170312012529
+45.116.233.45 3 3 6809 20170330090200
+121.121.58.215 3 3 6809 20170326070936
+112.198.77.78 3 3 6809 20170328073135
+188.53.108.86 3 3 6809 20170319131214
+27.106.58.30 3 3 6809 20170325183352
+189.162.180.241 3 3 6809 20170315021732
+118.6.201.62 6 6 13618 20170314000322
+186.6.171.123 3 3 6809 20170317163336
+83.22.164.235 3 3 6793 20170301045349
+60.1.130.24 1 1 4321 20170324064950
+93.138.57.193 3 3 6809 20170303061557
+78.190.10.187 3 3 6809 20170327160351
+115.66.137.41 3 3 6809 20170330190448
+93.51.231.204 3 3 6809 20170330105123
+77.206.252.135 3 3 6809 20170310152050
+104.200.151.72 3 3 6809 20170314184425
+95.71.197.45 1 1 4321 20170302050648
+82.28.112.206 3 3 6809 20170331032532
+32.215.146.173 0 2 113590 
+80.4.173.232 3 3 6809 20170314160251
+101.180.248.228 3 3 6809 20170327094528
+105.100.63.192 3 3 6809 20170320051608
+88.207.55.205 3 3 6809 20170309153056
+80.217.51.146 3 3 6809 20170305120537
+186.124.43.233 3 3 6809 20170319061651
+112.134.87.166 3 3 6809 20170328091704
+191.32.42.81 3 3 6809 20170318202738
+52.37.159.45 2 2 7120 20170312155307
+176.47.112.6 3 3 6809 20170306232219
+163.158.147.52 3 3 6809 20170317235551
+196.178.242.55 3 3 6793 20170301113203
+178.137.164.87 13 13 56173 20170321090830
+59.8.197.183 3 3 6809 20170325221950
+191.183.101.80 3 3 6809 20170310103712
+105.106.19.244 3 3 6809 20170317163639
+106.51.233.98 2 2 7120 20170321111351
+90.76.12.133 3 3 6809 20170307060004
+173.33.104.112 3 3 6809 20170327031114
+139.59.149.99 2 2 5028 20170331015914
+46.105.3.130 1 1 3507 20170304124904
+72.89.242.184 5 19 110626 20170308171637
+84.29.53.208 3 3 6809 20170303122720
+68.15.50.22 1 9 39428 20170303195228
+131.253.25.182 0 2 58111 
+1.53.222.166 1 1 487 20170326105617
+186.207.93.173 3 3 6809 20170305071030
+37.142.187.83 3 3 6809 20170315071239
+112.209.69.63 9 9 20411 20170331203901
+59.88.181.195 3 3 6809 20170312030049
+104.62.98.57 3 3 6809 20170327102048
+124.122.45.185 3 3 6809 20170305060453
+109.134.121.69 3 3 6809 20170327123904
+178.126.169.150 1 1 4321 20170302050647
+223.204.6.163 3 3 6793 20170331211400
+124.111.113.174 6 6 13618 20170313181434
+202.46.52.175 1 1 4321 20170317112950
+89.97.8.11 3 3 6809 20170323121522
+196.142.44.54 3 3 6809 20170307014730
+125.212.224.48 22 22 69471 20170327084146
+37.16.0.34 2 2 6317 20170316095207
+65.55.213.25 0 1 749 
+138.99.68.6 3 3 6809 20170314192819
+211.30.18.173 3 3 6809 20170329040938
+95.107.162.53 3 3 6793 20170301181537
+79.67.7.130 3 3 6793 20170302180545
+154.70.87.53 3 3 6793 20170331063249
+197.237.108.60 3 3 6809 20170311054201
+81.101.136.126 3 3 6809 20170326100049
+202.46.50.187 1 1 4321 20170303201849
+73.9.181.188 3 3 6809 20170315232926
+78.176.138.100 3 3 6809 20170326083401
+37.59.161.226 1 1 3507 20170319113550
+202.46.49.202 1 1 4321 20170331232615
+211.0.154.120 1 1 4321 20170328021243
+45.118.159.183 3 3 6809 20170311080234
+131.253.27.46 0 2 549 
+163.172.160.182 2 2 8642 20170321015550
+107.21.140.126 2 2 6306 20170317131953
+80.10.71.229 3 3 6809 20170327001422
+183.69.225.56 3 3 6809 20170322001111
+207.182.140.210 13 13 23993 20170318090354
+73.112.80.199 3 3 6809 20170319191131
+49.34.2.159 3 3 6809 20170330114003
+131.253.25.218 0 2 0 
+156.202.138.162 1 1 487 20170311031349
+78.14.156.192 3 3 6809 20170322115916
+197.3.221.91 3 3 6809 20170311152423
+78.95.20.12 3 3 6793 20170302031909
+78.13.20.38 3 3 6809 20170307102921
+176.15.114.33 1 1 0 20170301131041
+177.183.163.54 2 2 7120 20170307125401
+41.131.31.109 3 3 6809 20170321153048
+182.50.130.199 6 6 18951 20170320010017
+125.254.38.30 3 3 6809 20170317203502
+188.165.206.188 1 1 4321 20170312181211
+185.136.148.144 1 1 3507 20170301170427
+106.158.184.242 3 3 6809 20170320095347
+54.83.190.38 2 2 6306 20170316170204
+202.46.56.117 1 1 4321 20170325052029
+106.159.29.107 3 3 6809 20170330073523
+37.221.248.224 3 3 6809 20170327071828
+176.96.149.49 3 3 6809 20170329091254
+24.12.211.143 6 6 13618 20170307105655
+191.114.185.176 3 3 6809 20170325152758
+67.242.140.230 3 3 6809 20170314111000
+172.56.31.27 3 3 6809 20170321070046
+187.52.167.127 3 3 6793 20170302093033
+41.101.254.107 3 3 6809 20170323155812
+54.201.1.179 2 2 6288 20170319023447
+46.107.156.192 1 1 487 20170303030514
+178.220.213.54 3 3 6809 20170318085406
+193.231.40.43 3 3 6793 20170301124143
+52.168.166.202 5 5 7475 20170330132738
+182.186.148.178 1 1 487 20170308055047
+200.29.147.60 1 1 3507 20170301235039
+78.140.13.140 10 10 31569 20170315170228
+184.154.36.175 8 8 28729 20170329084723
+121.121.20.180 3 3 6809 20170325155809
+78.211.96.216 3 3 6809 20170316052224
+68.203.61.13 3 3 6809 20170312015333
+109.66.66.143 3 3 6809 20170314122721
+109.236.86.17 4 4 14240 20170311075201
+59.120.186.245 2 2 7014 20170328040125
+177.92.42.84 3 3 6793 20170302063450
+24.44.86.223 3 14 182407 20170329183501
+59.189.196.24 3 3 6809 20170328104845
+59.97.44.90 3 3 6809 20170329130428
+197.2.148.249 3 3 6793 20170301100434
+199.30.24.56 0 1 22924 
+4.15.150.133 1 1 4321 20170317151946
+24.49.30.10 1 1 487 20170329030729
+54.243.24.35 1 9 4321 20170323090656
+119.95.205.7 3 3 6809 20170320231254
+186.124.44.11 3 3 6809 20170304235701
+209.95.187.123 1 1 4321 20170319120755
+200.93.1.39 3 3 6809 20170314144110
+92.81.177.247 3 3 6809 20170315075541
+103.218.237.152 3 3 6809 20170327165743
+150.70.173.21 12 12 13341 20170330015939
+190.183.118.108 3 3 6809 20170308032706
+223.182.2.47 3 3 6809 20170313075728
+91.120.37.66 1 1 3507 20170307125811
+109.115.105.68 3 3 6809 20170331122627
+178.221.49.178 3 3 6809 20170307163216
+1.20.250.102 3 3 6809 20170325035052
+178.164.161.222 3 3 6809 20170311142849
+202.133.94.107 3 3 6809 20170330111827
+75.64.39.195 3 3 6809 20170318233423
+186.211.16.130 3 3 6809 20170328065910
+203.215.116.84 3 3 6809 20170327094517
+212.200.65.87 3 3 6809 20170324144542
+37.6.1.251 3 3 6793 20170331150454
+103.9.115.210 3 3 6793 20170331220548
+5.148.101.202 3 3 6809 20170315080424
+109.97.91.33 3 3 6809 20170318145906
+116.88.154.225 3 3 6809 20170321052907
+200.43.251.235 3 3 6809 20170303072326
+71.63.123.125 4 18 105733 20170307130027
+1.233.137.145 3 3 6809 20170309074447
+131.253.25.239 0 2 2737 
+111.118.136.199 4 4 9608 20170327003209
+46.105.31.30 6 6 25926 20170329000537
+31.179.16.45 3 3 6793 20170302030306
+79.101.164.28 1 1 487 20170303192427
+200.107.237.171 1 1 3507 20170312222118
+197.113.27.25 3 3 6809 20170305034032
+54.165.18.55 4 4 12612 20170316112419
+103.50.83.136 3 3 6809 20170323151438
+101.24.116.249 1 1 4321 20170324175241
+180.251.166.73 3 3 6809 20170316025654
+177.132.88.157 3 3 6809 20170316080753
+98.101.92.214 1 9 38898 20170331142220
+76.69.15.33 3 3 6809 20170308195444
+126.8.75.119 3 3 6809 20170305111613
+69.197.154.2 4 4 14948 20170316221607
+46.102.55.208 3 3 6809 20170328154821
+185.18.60.231 3 3 6809 20170319141707
+31.203.250.17 3 3 6809 20170305023959
+188.220.108.24 1 1 487 20170325203408
+180.234.43.5 3 3 6809 20170310110123
+131.253.25.203 0 1 0 
+211.123.208.17 1 1 4321 20170312191310
+86.63.183.48 3 3 6809 20170312153458
+204.79.180.204 1 1 700 20170302043751
+2.38.70.221 3 3 6809 20170313155009
+131.253.25.241 0 1 58111 
+172.56.26.169 3 3 6809 20170305135654
+43.245.86.243 3 3 6809 20170330105508
+131.253.27.88 0 2 34359 
+193.201.225.109 1 1 4321 20170321040252
+182.181.134.189 3 3 6793 20170301110601
+123.231.111.104 3 3 6809 20170329131651
+194.228.59.109 3 3 6809 20170313144707
+211.6.121.141 1 1 4321 20170322051208
+78.87.252.0 3 3 6809 20170304093703
+200.27.202.116 2 2 7014 20170318020342
+223.141.128.23 3 3 6809 20170309061258
+188.255.229.254 3 3 6809 20170303172225
+64.134.240.123 3 3 6809 20170330215002
+82.79.165.166 3 3 6809 20170309100319
+177.23.202.7 3 3 6809 20170302164805
+45.245.15.88 3 3 6809 20170313045644
+173.252.74.113 0 1 0 
+189.27.163.2 3 3 6809 20170328224108
+46.228.134.135 1 1 4321 20170320174941
+49.150.69.152 3 3 6809 20170328125330
+45.58.41.60 5 5 7475 20170324214239
+116.202.208.47 3 3 6793 20170301100805
+70.72.48.6 3 3 6809 20170317210237
+50.51.193.249 3 3 6809 20170328104740
+97.91.183.25 3 3 6809 20170316132824
+109.184.210.39 10 10 888527 20170325220033
+124.104.227.54 3 3 6809 20170324031153
+184.154.139.26 15 15 47463 20170326084836
+95.76.0.100 3 3 6809 20170307102030
+78.181.54.80 3 3 6809 20170313115551
+202.129.210.172 3 3 6809 20170325144511
+94.50.1.226 1 1 4321 20170302050648
+200.118.254.127 3 3 6809 20170328121336
+117.218.6.90 3 3 6809 20170317065312
+165.169.136.96 3 3 6809 20170307124625
+185.25.12.61 3 3 6809 20170319074408
+166.137.252.53 1 1 4321 20170302123341
+188.112.54.21 3 3 6809 20170314155608
+103.70.114.229 3 3 6809 20170313053756
+131.253.25.156 1 4 33556 20170322111858
+73.241.94.98 3 3 6809 20170311183440
+222.124.119.81 3 3 6809 20170315114557
+131.253.27.124 0 1 573 
+86.17.111.123 3 3 6809 20170325162304
+190.224.236.46 3 3 6809 20170308083616
+98.113.168.192 4 18 104435 20170318222126
+131.253.25.176 0 1 573 
+179.213.24.81 3 3 6809 20170316175646
+77.125.27.152 3 3 6809 20170310175631
+41.221.66.4 3 3 6809 20170317083140
+79.138.136.61 3 3 6809 20170326165726
+198.57.188.9 1 1 3507 20170305183913
+202.46.51.105 1 1 4321 20170310054143
+98.206.157.155 3 3 6809 20170329215251
+1.233.65.246 6 6 13618 20170316015215
+87.218.146.184 3 3 6809 20170310055624
+82.100.0.142 3 3 6809 20170319171542
+112.134.97.122 3 3 6809 20170309192353
+197.237.28.38 3 3 6809 20170312054948
+150.107.253.115 3 3 6809 20170321093333
+27.131.15.243 6 6 13618 20170318092233
+39.51.205.240 3 3 6809 20170310201951
+196.215.28.122 3 3 6809 20170324170539
+182.182.121.247 3 3 6809 20170311145745
+41.182.173.143 3 3 6809 20170327143038
+66.36.248.129 5 5 7475 20170307051305
+94.250.154.199 3 3 6793 20170301174432
+52.207.212.144 2 2 6322 20170314143216
+79.59.243.21 3 3 6793 20170331040247
+196.75.208.78 3 3 6809 20170319020142
+79.114.72.60 3 3 6809 20170330051259
+90.149.188.193 3 3 6793 20170331161549
+131.253.27.137 0 1 1019 
+203.40.25.80 3 3 6809 20170319040254
+52.168.0.52 5 5 7475 20170309074059
+190.231.49.196 3 3 6809 20170327163216
+99.26.73.249 1 9 39428 20170324170224
+88.99.144.66 1 1 4321 20170307210219
+199.30.24.25 0 4 0 
+131.253.27.140 0 8 35107 
+122.53.235.12 3 3 6809 20170309012357
+171.250.31.45 3 3 6809 20170328050208
+193.225.246.20 3 3 6809 20170314100031
+111.93.247.162 3 3 6809 20170302170454
+188.227.17.175 58 58 12963 20170314111634
+46.198.221.52 3 3 6809 20170305014322
+14.0.17.206 70 70 220999 20170321222053
+95.137.193.196 3 3 6809 20170330130358
+66.249.93.154 1 9 45329 20170302050648
+41.83.61.39 3 3 6809 20170305182800
+35.187.3.219 16 16 29147 20170324033037
+54.84.202.181 6 6 18864 20170321083238
+175.141.87.89 3 3 6809 20170325052415
+160.176.15.115 3 3 6809 20170328140216
+167.56.6.93 3 3 6809 20170325171753
+5.148.165.13 1 1 4321 20170324002904
+180.253.113.217 3 3 6809 20170309233253
+50.64.182.147 3 3 6809 20170313234217
+93.170.168.90 2 2 8642 20170311023718
+24.39.196.50 0 1 58111 
+185.117.74.51 1 1 4321 20170324151519
+67.240.67.64 9 24 256093 20170325144852
+196.27.92.106 3 3 6809 20170306014455
+149.202.126.161 2 2 7014 20170328134308
+72.27.33.198 3 3 6809 20170317190616
+37.115.184.221 10 10 43210 20170303054526
+39.50.171.215 3 3 6809 20170320121656
+41.216.166.210 3 3 6793 20170302093954
+52.201.247.200 2 2 6322 20170315021256
+88.99.68.199 1 1 4321 20170328205633
+183.83.232.208 3 3 6809 20170323120318
+117.78.13.56 1 1 707 20170311070318
+197.237.247.36 3 3 6809 20170329111405
+97.33.67.130 1 8 38898 20170329222405
+197.114.39.121 3 3 6809 20170310134743
+124.83.121.29 3 3 6809 20170322002710
+80.48.211.131 3 3 6809 20170310152944
+117.196.192.122 3 3 6809 20170326141640
+36.82.48.62 3 3 6809 20170327045205
+94.240.43.194 1 1 4321 20170304060213
+46.118.122.69 47 47 203087 20170317133404
+202.67.46.38 3 3 6809 20170307042650
+188.208.10.128 1 1 700 20170328083226
+185.62.128.113 3 3 6809 20170330140622
+95.211.138.129 2 2 8642 20170326082055
+122.164.23.255 3 3 6809 20170311111747
+178.148.94.122 3 3 6809 20170330131246
+180.191.115.130 3 3 6809 20170325085536
+119.156.105.151 3 3 6809 20170308064432
+201.141.16.57 3 3 6809 20170327135136
+181.14.132.37 3 3 6793 20170305231753
+41.220.30.132 3 3 6809 20170317033030
+82.48.225.154 3 3 6793 20170301135313
+65.55.210.68 1 5 6408 20170323082438
+212.63.111.112 1 1 3507 20170307225809
+92.236.157.78 6 6 13618 20170323161823
+54.244.207.169 2 2 6322 20170315164740
+67.82.30.133 3 3 6809 20170325131717
+202.46.49.112 2 2 8642 20170308081052
+49.195.180.117 3 3 6809 20170309043512
+74.15.230.151 3 3 6809 20170323142236
+92.63.91.84 24 24 1906884 20170318131541
+176.31.64.186 4 4 7248 20170328103447
+131.253.27.82 0 1 530 
+179.157.8.130 3 3 6793 20170302114307
+131.253.27.40 0 1 2188 
+71.83.49.202 2 2 8642 20170310115655
+202.46.50.92 1 1 4321 20170321231439
+41.207.197.84 3 3 6809 20170313095656
+106.73.200.96 3 3 6809 20170328115857
+104.236.166.152 1 1 3507 20170315185754
+161.9.30.33 3 3 6809 20170321084342
+162.144.195.166 1 1 3507 20170322140814
+131.253.25.225 0 1 22924 
+177.232.129.136 3 3 6809 20170312221022
+122.178.70.29 3 3 6809 20170306041511
+41.217.187.75 3 3 6809 20170316054354
+124.106.132.136 3 3 6809 20170312222931
+108.160.158.108 46 46 145259 20170320193201
+124.124.197.72 11 11 46009 20170305104415
+62.29.78.89 3 3 6809 20170303105231
+181.163.73.117 3 3 6809 20170328071936
+77.69.159.7 3 3 6809 20170323132942
+186.247.178.74 3 3 6809 20170324215720
+201.236.12.126 1 1 487 20170331070145
+107.220.144.188 3 3 6809 20170317115051
+178.148.66.30 3 3 6809 20170324070004
+41.96.139.81 3 3 6809 20170313060351
+78.109.23.1 1 1 4321 20170320152347
+41.42.139.111 3 3 6809 20170317060726
+2.51.44.41 3 3 6809 20170321144823
+180.191.61.5 1 1 3523 20170304222141
+202.46.53.154 1 1 4321 20170313013225
+199.30.25.191 0 1 439 
+202.21.106.166 3 3 6809 20170305024437
+181.231.203.41 3 3 6809 20170322193045
+95.77.121.228 3 3 6809 20170317064841
+88.111.155.199 3 3 6809 20170326152109
+131.221.238.2 3 3 6809 20170306213650
+103.217.104.230 3 3 6809 20170325162921
+202.46.57.151 1 1 4321 20170328080759
+90.224.203.92 9 9 20427 20170324024211
+73.247.176.15 3 14 69182 20170312183302
+87.106.146.197 2 2 7014 20170327213740
+131.253.27.106 0 2 2591 
+112.206.124.201 3 3 6809 20170311122124
+41.147.107.5 3 3 6809 20170306194516
+193.50.79.252 3 3 6809 20170325031847
+83.166.243.150 1 1 4321 20170308104000
+189.61.131.166 3 3 6809 20170308005115
+202.51.93.24 3 3 6809 20170329060448
+210.187.150.222 3 3 6809 20170321033747
+27.4.156.223 3 3 6809 20170309033818
+66.203.170.95 3 3 6809 20170328103701
+117.198.196.244 3 3 6793 20170301173831
+203.133.168.105 2 2 8642 20170307132257
+54.236.23.43 1 1 4321 20170315214539
+65.55.210.83 0 3 1298 
+156.194.201.160 3 3 6809 20170323122956
+23.254.166.221 68 68 7238957 20170307090348
+139.167.7.71 3 3 6809 20170330014427
+81.131.118.213 3 3 6793 20170301053140
+14.140.201.226 3 3 6793 20170302022257
+126.235.229.219 3 3 6809 20170318131204
+177.104.116.10 3 3 6809 20170311220447
+203.45.85.175 3 3 6809 20170311040649
+124.148.211.72 3 3 6809 20170305180916
+131.253.27.119 0 1 7208 
+118.107.128.6 3 3 6809 20170323043149
+179.254.135.34 3 3 6809 20170312144007
+103.233.116.70 3 3 6809 20170317190124
+81.83.178.72 3 3 6809 20170330123415
+24.75.24.248 1 1 3507 20170313044804
+203.87.133.153 3 3 6809 20170319233447
+91.182.126.240 3 3 6809 20170310083920
+80.220.115.191 3 3 6809 20170310143430
+43.240.102.18 3 3 6809 20170305132833
+169.149.210.61 3 3 6809 20170326061447
+68.68.96.12 3 3 6809 20170311125525
+154.73.12.90 3 3 6809 20170308075342
+67.246.24.48 4 20 81466 20170331183701
+195.66.180.138 3 3 6793 20170301122026
+88.17.88.134 3 3 6809 20170324175426
+186.105.124.231 3 3 6809 20170308163627
+199.15.233.172 73 73 256322 20170328231013
+86.34.205.110 3 3 6809 20170312101113
+83.166.240.35 2 2 7120 20170312015043
+31.184.224.148 1 1 4321 20170305194425
+24.253.11.234 2 2 1400 20170317163237
+88.172.220.88 3 3 6809 20170307160351
+105.98.241.16 3 3 6809 20170322043908
+210.145.124.206 3 3 6809 20170329165014
+131.253.27.79 0 1 33786 
+182.185.223.185 3 3 6809 20170312134331
+54.244.217.106 2 2 6322 20170316013503
+46.118.159.223 61 61 263581 20170317094649
+197.88.115.43 3 3 6809 20170315203103
+27.34.80.217 3 3 6809 20170329104037
+46.229.170.197 2 2 8642 20170327211408
+131.253.27.53 0 1 527 
+50.233.185.138 4 4 9362 20170310135415
+105.101.55.75 3 3 6809 20170319143700
+120.63.25.49 3 3 6809 20170328130516
+41.250.105.99 3 3 6809 20170317093508
+131.253.27.144 1 3 1940 20170310015402
+14.192.210.181 3 3 6809 20170305113559
+187.187.200.222 3 3 6809 20170327142704
+204.79.180.99 1 1 4321 20170308014418
+105.228.248.212 3 3 6809 20170328151941
+141.105.82.91 3 3 6809 20170326204148
+54.68.7.154 2 2 6322 20170314181249
+63.251.232.181 1 1 4321 20170301162723
+193.25.7.64 3 3 6809 20170330182649
+60.227.12.245 1 9 34453 20170308025209
+105.156.10.137 3 3 6809 20170322034137
+115.78.123.129 3 3 6809 20170304200623
+124.168.121.118 6 6 13618 20170322203957
+94.98.22.149 3 3 6809 20170325213048
+59.96.82.178 3 3 6809 20170313051735
+199.30.24.28 0 1 7208 
+46.105.15.63 1 1 3507 20170310034525
+79.17.229.131 3 3 6809 20170305082708
+39.46.184.124 3 3 6809 20170313085716
+41.35.176.122 3 3 6809 20170307171747
+122.175.200.28 3 3 6809 20170311031308
+199.30.24.224 0 3 24516 
+82.202.117.225 3 3 6809 20170317152406
+80.251.168.26 1 1 3507 20170311062308
+92.85.230.160 1 1 487 20170308102604
+188.226.129.55 1 1 4321 20170305110300
+60.78.243.23 3 3 6809 20170330013745
+93.86.243.247 1 1 487 20170312124431
+68.47.60.30 6 6 13618 20170327163057
+59.124.153.199 1 1 3507 20170306022929
+41.250.84.83 3 3 6809 20170308185015
+31.184.224.153 2 2 8642 20170305194124
+69.63.188.201 0 1 22924 
+158.69.197.177 1 1 3507 20170323052217
+182.183.215.165 3 3 6809 20170318132611
+202.173.165.151 3 3 6809 20170303031734
+201.220.156.149 2 2 7014 20170331175217
+131.253.27.150 0 1 1176 
+175.144.10.80 3 3 6809 20170315054703
+88.198.56.196 1 1 4321 20170331100849
+175.143.235.206 3 3 6809 20170322111133
+50.63.197.121 8 8 25268 20170325080414
+185.115.43.60 2 2 974 20170301095852
+39.50.26.153 3 3 6809 20170318173936
+41.69.95.41 3 3 6809 20170316220629
+37.47.68.73 3 3 6809 20170325123755
+217.129.122.179 3 3 6809 20170308194044
+199.30.24.168 1 10 100402 20170328121305
+83.24.209.9 2 2 707 20170311080515
+85.120.66.221 3 3 6809 20170317033728
+178.41.150.187 3 3 6809 20170326124443
+116.100.147.193 3 3 6809 20170311115047
+201.95.122.45 3 3 6809 20170329180713
+162.144.74.154 1 1 3507 20170309072014
+131.253.27.5 1 3 5832 20170312002241
+120.147.99.110 3 3 6809 20170326205500
+197.88.63.22 1 1 487 20170330235906
+176.40.65.81 3 3 6809 20170320004335
+85.248.227.164 2 2 8642 20170326191057
+24.182.54.120 6 6 13618 20170322202449
+51.255.80.223 2 2 7014 20170324051255
+41.251.216.237 3 3 6809 20170305152855
+47.150.129.197 6 6 11796 20170326143634
+36.68.127.180 3 3 6809 20170306230152
+78.57.210.177 3 3 6809 20170306171058
+198.1.119.95 1 1 3507 20170304144139
+66.102.6.70 1 6 4321 20170323141523
+73.218.36.186 1 1 4321 20170306191745
+82.43.182.234 3 3 6809 20170328152648
+178.149.124.93 3 3 6809 20170328221445
+92.80.105.181 3 3 6809 20170312083744
+139.192.9.28 3 3 6793 20170302085345
+5.135.187.160 1 1 3507 20170316122730
+61.6.235.78 3 3 6809 20170314011658
+200.186.49.128 3 3 6793 20170301122907
+195.66.166.4 3 3 6809 20170307044528
+180.253.141.26 3 3 6809 20170318140655
+103.70.140.22 3 3 6809 20170318112801
+131.253.27.29 1 3 37631 20170312113021
+84.117.250.9 3 3 6809 20170331141720
+76.70.63.243 3 3 6809 20170326010940
+50.195.47.81 5 21 218672 20170310084326
+112.205.124.151 1 1 487 20170325043615
+134.119.213.82 3 3 7945 20170331125520
+222.127.147.235 3 3 6809 20170313035439
+103.66.79.236 3 3 6809 20170311045914
+194.72.163.210 2 10 43749 20170309083906
+176.28.55.4 1 1 3507 20170309090907
+182.65.109.98 3 3 6809 20170330050831
+189.68.222.28 3 3 6809 20170322170643
+58.182.209.107 3 3 6809 20170304023304
+198.240.87.183 1 1 4321 20170312204239
+5.147.42.34 3 3 6809 20170313123540
+116.74.176.255 3 3 6809 20170314134234
+162.144.77.40 12 12 37902 20170315142803
+177.134.156.101 3 3 6809 20170322170332
+186.211.34.112 3 3 6809 20170319071500
+131.253.27.183 0 1 749 
+24.148.119.155 2 8 8642 20170306181419
+131.253.25.161 0 2 1592 
+199.30.24.82 0 1 2188 
+92.86.39.107 3 3 6809 20170325112625
+2.49.96.203 3 3 6809 20170320190836
+88.170.223.172 3 3 6809 20170323134417
+115.132.142.247 3 3 6793 20170301091439
+122.170.135.234 3 3 6809 20170322181858
+130.105.192.200 3 3 6809 20170320214814
+79.119.17.166 3 3 6809 20170310052849
+202.46.58.89 1 1 4321 20170330214924
+66.249.93.155 1 6 30628 20170302050648
+91.126.41.86 3 3 6809 20170314101022
+107.22.25.99 1 1 4321 20170323054149
+78.84.69.79 3 3 6809 20170307062041
+78.225.142.82 3 3 6809 20170323070419
+39.49.247.248 3 3 6793 20170302054852
+202.72.244.198 3 3 6809 20170325185705
+105.101.228.108 3 3 6793 20170301170140
+209.15.236.40 1 1 3507 20170330214714
+202.46.49.116 1 1 4321 20170310220141
+120.76.156.204 1 1 4321 20170327152833
+120.25.241.106 10 10 31585 20170326164820
+69.80.13.227 3 3 6809 20170315191222
+81.110.0.102 3 3 6793 20170331035855
+183.90.85.247 3 3 6809 20170329201601
+115.132.242.110 3 3 6809 20170309033236
+5.156.177.143 3 3 6809 20170312103053
+41.251.42.235 3 3 6793 20170331064047
+190.58.249.12 3 3 6809 20170302214740
+43.250.122.129 3 3 6809 20170303010703
+122.8.128.49 3 3 6809 20170325122503
+35.163.165.205 2 2 6306 20170316132322
+1.152.97.3 3 3 6809 20170306000150
+107.135.194.166 3 3 6809 20170309045624
+186.108.110.195 3 3 6809 20170324040257
+54.184.27.146 1 1 4321 20170305133432
+202.46.48.88 1 1 4321 20170313150745
+122.161.192.172 3 3 6793 20170301235329
+197.155.121.100 3 3 6809 20170303195302
+61.6.67.121 3 3 6809 20170306224737
+59.96.204.5 3 3 6809 20170328001231
+182.185.42.62 3 3 6793 20170301161410
+131.253.27.110 0 1 0 
+89.243.200.12 3 3 6809 20170321151450
+101.165.24.176 3 3 6809 20170313075605
+85.73.28.167 3 3 6809 20170316090048
+208.120.189.249 1 9 4321 20170317203138
+103.255.227.114 3 3 6809 20170331110747
+197.231.1.124 3 3 6809 20170314215014
+162.144.146.247 1 1 3507 20170303043843
+180.241.152.124 3 3 6809 20170327100141
+79.176.30.184 3 3 6809 20170311001139
+204.29.15.98 3 3 6809 20170325164923
+51.255.50.250 2 2 7014 20170321223053
+180.190.66.202 3 3 6809 20170307211438
+37.115.187.228 68 68 293828 20170317224635
+89.164.51.155 3 3 6809 20170305101055
+186.128.58.41 3 3 6809 20170322222035
+177.192.252.107 3 3 6793 20170301160742
+192.240.166.3 1 1 3507 20170301144924
+111.185.139.8 3 3 6809 20170317150755
+202.46.57.18 1 1 4321 20170322194927
+64.237.214.115 3 3 6809 20170305000218
+117.252.14.226 3 3 6809 20170330052849
+78.60.211.254 3 3 6809 20170306160748
+131.253.25.181 0 2 62535 
+107.77.70.19 2 2 8642 20170303112527
+87.223.174.43 3 3 6809 20170307073157
+178.220.213.215 3 3 6809 20170313140636
+217.79.191.113 2 2 8642 20170305194043
+64.62.252.164 4 4 9362 20170329003749
+188.173.100.223 3 3 6809 20170328231829
+92.99.91.88 3 3 6809 20170315040343
+54.210.188.159 2 2 6288 20170318091324
+89.200.47.237 3 3 6809 20170315233713
+84.46.171.144 3 3 6809 20170318101620
+131.253.25.174 0 1 549 
+180.191.118.50 3 3 6809 20170311081139
+46.4.77.209 1 9 4321 20170317013605
+178.220.74.128 3 3 6809 20170307150018
+70.214.84.124 1 9 39428 20170329172432
+78.93.119.29 6 6 13618 20170329183845
+82.23.143.34 3 3 6809 20170322160229
+86.87.79.230 3 3 6809 20170313100837
+5.155.142.140 3 3 6809 20170323044344
+41.109.53.173 3 3 6793 20170331221014
+175.139.179.149 3 3 6809 20170320120529
+213.65.178.11 3 3 6809 20170317014308
+105.110.172.132 3 3 6809 20170325073710
+67.246.24.253 1 9 39428 20170314075049
+27.74.240.152 2 2 6322 20170328035226
+202.46.56.91 1 1 4321 20170317182934
+105.154.161.165 3 3 6809 20170304040335
+59.115.241.176 3 3 6809 20170315110915
+50.53.77.198 3 3 6809 20170306040919
+117.193.51.81 3 3 6809 20170307074547
+45.116.230.50 3 3 6809 20170309094651
+41.225.79.185 1 1 487 20170301054345
+52.88.188.15 2 2 6306 20170317185215
+78.246.160.139 3 3 6809 20170325190048
+211.6.122.127 1 1 4321 20170310071806
+54.227.164.246 2 2 6288 20170322182431
+99.241.7.117 3 3 6793 20170331194716
+87.116.181.47 3 3 6809 20170311061005
+202.46.54.100 1 1 4321 20170322175625
+78.56.153.124 3 3 6809 20170308004700
+112.80.172.164 1 1 4321 20170321170242
+199.30.25.172 1 1 3552 20170312122534
+185.106.103.11 3 3 6809 20170331070639
+175.136.83.90 3 3 6793 20170331213956
+112.196.180.87 3 3 6809 20170311125152
+85.65.77.77 3 3 6809 20170319034011
+54.90.185.142 2 2 6322 20170316030320
+103.210.145.133 3 3 6809 20170307111007
+185.186.82.104 3 3 6809 20170311091509
+196.177.54.89 3 3 6809 20170311071520
+99.1.175.177 6 6 13618 20170303051300
+52.204.184.247 2 2 6322 20170314124532
+163.172.16.251 1 1 4321 20170314212617
+85.93.124.173 3 3 6809 20170328054718
+140.112.94.17 2 2 7014 20170324035005
+213.233.104.197 3 3 6809 20170304064814
+73.83.64.107 3 3 6809 20170321233852
+184.154.36.174 2 2 5723 20170328085255
+151.233.251.211 3 3 6809 20170328180235
+52.10.64.19 1 1 4321 20170301202328
+49.145.149.216 3 3 6809 20170310045138
+123.125.67.164 1 1 4321 20170317090851
+41.230.244.101 3 3 6809 20170314123707
+114.46.72.202 3 3 6809 20170326074554
+38.100.21.65 10 10 18942 20170319212212
+112.133.245.29 3 3 6809 20170321211115
+197.117.49.220 3 3 6809 20170315152402
+87.116.181.173 3 3 6809 20170308092527
+131.253.25.221 0 2 34225 
+202.46.55.15 1 1 4321 20170316033844
+117.13.174.193 1 1 4321 20170324114101
+37.132.149.115 3 3 6809 20170309213229
+61.135.190.220 2 2 8642 20170317102241
+51.39.50.33 3 3 6809 20170311171906
+54.206.24.241 1 1 3507 20170328140132
+62.131.130.61 3 3 6809 20170318151519
+189.217.81.134 6 6 13618 20170320162236
+137.165.161.132 1 9 39428 20170317155427
+176.63.75.177 3 3 6809 20170326071901
+211.6.121.140 1 1 4321 20170301141422
+46.249.148.4 3 3 6809 20170305092223
+158.140.163.16 3 3 6809 20170317215659
+45.251.33.84 3 3 6809 20170311160312
+121.9.64.62 3 3 6793 20170302121440
+91.177.52.201 3 3 6793 20170302001420
+31.184.224.144 1 1 4321 20170305193722
+87.55.132.200 3 3 6809 20170304115133
+85.59.231.206 3 3 6809 20170321053801
+166.137.252.65 1 1 4321 20170310172805
+177.237.11.81 3 3 6809 20170314174150
+107.77.76.86 2 2 8642 20170309213238
+163.53.85.143 3 3 6809 20170310100626
+45.118.159.156 3 3 6809 20170307115210
+79.126.246.134 3 3 6809 20170330132715
+52.206.134.155 2 2 6322 20170315223558
+131.253.27.164 0 2 55904 
+103.254.200.144 3 3 6809 20170310090149
+202.46.58.193 1 1 4321 20170303115337
+86.187.175.171 3 3 6809 20170326110654
+94.63.22.45 3 3 6809 20170306153705
+194.166.180.3 3 3 6809 20170311221648
+185.118.169.85 3 3 6809 20170318135245
+220.135.181.7 3 3 10521 20170317193438
+202.46.55.85 1 1 4321 20170319063510
+24.91.176.115 3 3 6809 20170329035850
+178.221.142.175 3 3 6809 20170314164609
+83.136.45.10 3 3 6809 20170321212046
+213.8.204.35 3 3 6809 20170323174934
+124.106.248.194 3 3 6809 20170304142128
+213.57.184.229 3 3 6809 20170325011048
+89.166.254.46 3 3 6809 20170330081329
+105.101.227.139 3 3 6809 20170316094415
+79.186.187.80 3 3 6793 20170331162545
+183.193.129.48 3 3 6809 20170324062232
+84.227.199.75 3 3 6809 20170308135347
+96.56.77.18 6 24 298383 20170317163645
+109.157.58.89 3 3 6809 20170316120951
+90.193.136.214 2 2 6322 20170311112250
+93.187.39.141 3 3 6809 20170311182603
+77.251.116.208 3 3 6809 20170303131709
+58.218.207.137 8 8 34568 20170323213717
+41.224.244.78 3 3 6793 20170331072238
+62.212.73.49 1 1 4321 20170313002205
+176.9.50.43 1 1 4321 20170330163752
+131.253.25.145 0 2 2188 
+73.65.216.53 3 3 6809 20170325155605
+169.159.64.121 3 3 6809 20170307063546
+103.38.89.110 3 3 6809 20170310001651
+46.217.165.6 3 3 6793 20170302100725
+116.86.31.119 3 3 6809 20170306202534
+131.253.25.236 1 1 700 20170306225058
+118.107.128.5 3 3 6809 20170330124623
+197.48.93.145 3 3 6809 20170329223337
+200.143.232.18 1 1 3507 20170326151328
+66.181.184.18 3 3 6809 20170311094411
+103.243.6.67 3 3 6809 20170305103921
+114.29.225.221 3 3 6809 20170330055416
+180.191.119.204 1 1 487 20170319111058
+177.98.213.71 3 3 6809 20170321135914
+222.164.204.172 3 3 6809 20170327131721
+77.234.49.200 1 1 3507 20170307134911
+81.102.246.65 3 3 6809 20170330185854
+217.79.191.106 1 1 4321 20170305194334
+178.149.22.25 6 6 13618 20170323043202
+54.190.40.227 10 10 30060 20170322082809
+199.19.86.214 1 1 3507 20170320172859
+87.4.138.187 3 3 6793 20170301223656
+195.158.100.113 3 3 6809 20170323024043
+41.202.70.91 3 3 6809 20170330023410
+115.109.8.40 1 1 487 20170326074204
+112.211.103.1 3 3 6809 20170321123058
+202.46.57.75 1 1 4321 20170327131113
+182.180.154.103 3 3 6809 20170310012403
+103.194.23.45 3 3 6809 20170307111409
+68.217.196.227 3 3 6809 20170312134901
+189.232.162.100 3 3 6809 20170311235054
+49.151.150.215 3 3 6809 20170328200534
+54.190.57.227 4 4 12628 20170316181807
+154.245.71.57 3 3 6793 20170301152123
+185.68.111.81 1 1 3507 20170309161255
+112.199.104.238 3 3 6809 20170315044721
+2.91.192.93 3 3 6809 20170321074123
+111.95.134.245 3 3 6809 20170326135711
+188.227.75.169 50 50 12963 20170311143019
+86.85.48.74 3 3 6809 20170307062719
+81.30.78.198 3 3 6809 20170316144126
+173.215.112.104 3 3 6809 20170326172002
+154.243.19.101 3 3 6793 20170301162847
+131.253.27.146 0 1 33786 
+150.70.173.53 1 1 4321 20170302152806
+41.107.23.57 3 3 6793 20170331165237
+95.85.7.230 1 1 3507 20170321085129
+86.120.233.198 1 1 487 20170306233753
+43.239.77.189 3 3 6809 20170313064127
+180.246.13.139 3 3 6809 20170307010226
+202.120.28.16 3 3 6809 20170315072836
+112.198.83.222 3 3 6809 20170329092429
+108.29.19.113 3 3 6809 20170327141438
+31.184.224.136 1 1 4321 20170305193732
+45.118.158.15 3 3 6809 20170318091653
+118.173.243.159 3 3 6809 20170316163140
+75.109.116.122 21 59 228159 20170329103202
+59.177.235.172 3 3 6809 20170325040131
+173.252.88.91 0 1 0 
+62.129.245.234 1 1 3507 20170311070428
+41.242.136.40 3 3 6793 20170330202929
+49.147.202.105 3 3 6809 20170329030312
+86.124.161.64 3 3 6809 20170322160545
+36.72.6.140 3 3 6809 20170324220736
+83.89.71.45 6 6 13618 20170330050905
+89.74.179.196 3 3 6809 20170321102126
+91.222.73.138 3 3 6793 20170302163719
+125.99.247.146 3 3 6809 20170309045915
+131.253.27.36 0 2 111383 
+220.240.81.106 1 1 0 20170325164105
+141.85.0.120 3 3 6809 20170309135732
+52.207.105.91 2 2 6306 20170316051802
+125.39.222.253 1 1 4321 20170315064035
+52.70.129.139 2 2 7120 20170311225618
+175.136.181.101 3 3 6809 20170304032841
+217.70.188.143 2 2 3669 20170323050328
+91.225.196.61 3 3 6809 20170329072430
+46.118.114.39 12 12 51852 20170303055515
+185.154.13.6 99 99 0 20170331204313
+122.149.8.175 3 3 6809 20170304034610
+5.43.116.247 3 3 6809 20170312061047
+60.243.146.156 3 3 6809 20170315132740
+86.22.17.202 6 6 13618 20170321163332
+52.90.78.123 4 4 12628 20170316155033
+41.104.161.162 3 3 6809 20170311155157
+195.245.104.164 3 3 6809 20170307015847
+54.189.252.186 2 2 6306 20170317091240
+80.241.249.186 6 6 13618 20170330025950
+37.142.20.159 3 3 6809 20170323214903
+109.185.173.3 1 9 4321 20170315032635
+77.255.119.101 3 3 6809 20170326135250
+43.246.106.11 3 3 6809 20170326201834
+89.241.196.147 3 3 6809 20170321113547
+89.142.34.36 3 3 6809 20170312044836
+91.176.202.128 3 3 6809 20170317151525
+103.68.30.24 3 3 6809 20170309001153
+210.195.73.49 3 3 6809 20170328082343
+110.93.87.64 3 3 6793 20170302005825
+79.166.178.253 3 3 6809 20170327054123
+5.29.146.207 3 3 6809 20170327084855
+54.162.53.213 2 2 6322 20170314234611
+52.200.249.142 1 1 4321 20170325080159
+186.64.161.176 3 3 6809 20170324145129
+202.177.242.205 3 3 6809 20170318172526
+73.169.173.235 3 3 6809 20170308233537
+162.144.146.223 1 1 3507 20170306040143
+163.125.123.24 3 3 6809 20170308080531
+172.111.216.11 3 3 6809 20170326180510
+218.217.115.60 3 3 6809 20170322192435
+157.49.6.64 3 3 6809 20170308134244
+222.98.239.97 3 3 6809 20170316134533
+168.144.97.82 18 18 56853 20170320052341
+186.133.180.203 3 3 6809 20170318143849
+81.40.90.142 3 3 6809 20170308130154
+103.227.55.83 3 3 6809 20170314233848
+112.198.118.20 3 3 6809 20170322001151
+211.6.122.120 1 1 4321 20170320171413
+162.144.58.118 1 1 3507 20170328215708
+131.253.27.9 0 3 33786 
+51.255.83.103 1 1 3507 20170305224148
+77.30.56.203 3 3 6809 20170313195419
+27.4.13.75 3 3 6809 20170308032211
+199.30.24.142 0 4 117866 
+213.55.83.213 3 3 6809 20170322023406
+95.138.70.132 3 3 6809 20170303190024
+85.216.201.118 3 3 6809 20170316123643
+105.103.206.152 1 1 487 20170326085425
+197.2.223.88 3 3 6809 20170306113007
+41.109.168.64 3 3 6809 20170305035755
+173.175.69.77 3 3 6809 20170303120147
+131.253.27.100 1 1 707 20170317170019
+69.195.61.228 6 13 58247 20170305154641
+85.118.74.140 0 1 22924 
+157.55.2.153 1 9 214792 20170329144718
+187.137.24.123 3 3 6793 20170331161903
+23.254.215.235 1 1 4321 20170309143441
+82.18.104.228 3 3 6809 20170310103558
+45.32.131.61 3 3 12963 20170330091129
+86.35.153.133 6 6 13618 20170330140954
+186.249.1.236 3 3 6809 20170326142212
+39.40.114.71 3 3 6809 20170308071324
+197.165.146.237 3 3 6809 20170307101245
+95.9.226.77 3 3 6809 20170327235121
+41.76.208.234 12 12 37886 20170318203402
+186.228.12.92 3 3 6809 20170306080806
+82.155.59.223 3 3 6809 20170306175812
+192.36.27.4 1 1 4321 20170320104442
+156.213.72.79 3 3 6809 20170331114927
+85.154.114.247 3 3 6809 20170327111532
+175.158.225.12 16 32 168838 20170307013626
+164.215.28.132 3 3 6809 20170315104432
+111.125.108.151 3 3 6793 20170302045306
+188.250.246.79 3 3 6809 20170328165423
+39.47.56.165 3 3 6809 20170329120334
+176.120.217.34 3 3 6809 20170323030546
+106.51.136.231 3 3 6809 20170329111634
+79.112.176.252 3 3 6809 20170320162734
+162.144.217.198 1 1 3507 20170309092230
+100.35.56.82 4 18 140840 20170321175133
+95.16.188.95 3 3 6809 20170329232120
+37.117.93.226 3 3 6809 20170322020241
+65.55.213.26 0 1 7208 
+31.223.215.195 3 3 6809 20170309102825
+45.74.85.242 3 3 6809 20170311174216
+188.71.229.194 3 3 6809 20170313123813
+101.185.77.232 3 3 6809 20170321234322
+118.171.167.52 3 3 6809 20170316141046
+202.180.109.180 1 1 487 20170313193936
+176.9.28.137 1 1 4321 20170327014743
+108.51.52.171 3 3 6809 20170323024624
+80.252.49.182 3 3 6809 20170303162940
+187.59.226.47 3 3 6809 20170307131225
+40.77.179.226 0 8 37803 
+204.13.201.137 2 2 5028 20170331015435
+112.202.26.93 3 3 6809 20170319005849
+117.211.50.44 3 3 6809 20170330040707
+217.250.10.113 3 3 6793 20170331151243
+54.186.194.219 6 6 18882 20170321040211
+69.195.60.32 14 14 60494 20170325144050
+131.253.25.233 0 2 1703 
+192.241.198.145 2 2 8642 20170329021736
+210.186.208.29 3 3 6809 20170308053425
+177.139.245.101 1 1 4321 20170317043055
+202.46.48.136 1 1 4321 20170319160926
+210.232.15.26 1 1 4321 20170302040614
+92.243.166.185 3 3 6809 20170307103422
+62.138.0.25 7 7 30247 20170314004240
+41.142.8.122 3 3 6809 20170328002332
+43.252.212.85 14 14 44219 20170315115418
+98.254.78.21 3 3 6809 20170314113234
+5.15.95.60 1 1 487 20170330114445
+66.102.6.210 1 3 62941 20170304182954
+104.228.11.186 53 53 37100 20170330084001
+40.77.179.31 1 3 63249 20170322161027
+190.24.79.249 3 3 6809 20170331081833
+178.137.83.79 6 6 13813 20170305013236
+52.27.2.90 1 1 3507 20170317145053
+92.81.222.49 3 3 6809 20170312172026
+115.248.50.24 3 3 4497 20170316105620
+185.102.213.97 1 1 3507 20170304021551
+202.72.245.138 1 1 3523 20170311003402
+77.100.52.140 3 3 6809 20170305123747
+37.139.31.26 2 2 8642 20170326234925
+186.67.120.116 3 3 6809 20170323112409
+211.0.145.108 1 1 4321 20170313101755
+39.41.73.202 3 3 6809 20170311181338
+95.76.18.75 3 3 6809 20170312113137
+103.227.99.244 3 3 6809 20170328004358
+131.253.27.175 0 2 3267 
+199.249.223.42 1 1 4321 20170327035249
+116.74.251.219 3 3 6809 20170325095653
+91.97.32.99 3 3 6809 20170321165032
+151.64.21.181 3 3 6809 20170319163841
+46.47.84.184 3 3 6809 20170316045043
+131.253.25.164 0 1 549 
+70.209.144.15 1 9 37798 20170312095717
+114.181.189.234 9 9 20411 20170329235808
+112.196.181.129 3 3 6809 20170309143903
+105.103.143.187 3 3 6809 20170330040513
+131.253.25.232 0 3 1176 
+69.164.111.198 1 1 4321 20170316192505
+80.8.82.4 3 3 6809 20170323140812
+202.46.56.135 1 1 4321 20170317001207
+101.176.85.44 3 3 6809 20170320080300
+54.152.64.204 4 4 12610 20170324221738
+85.92.246.243 3 3 6809 20170314084335
+31.184.224.132 1 1 4321 20170305193853
+109.207.46.13 3 3 6809 20170318185002
+60.48.48.16 3 3 6809 20170323124810
+202.46.56.116 1 1 4321 20170310202114
+112.135.201.122 3 3 6809 20170320062422
+93.33.168.104 3 3 6809 20170315140341
+51.255.167.40 1 1 3507 20170306012320
+42.61.124.162 1 1 3507 20170301213729
+109.73.216.99 3 3 6809 20170309170929
+182.16.156.73 3 3 6809 20170319014944
+208.84.180.234 1 9 4321 20170330112222
+204.79.180.95 2 2 4341 20170302043753
+88.230.153.7 3 3 6809 20170312123117
+191.115.50.143 3 3 6809 20170331101750
+39.49.243.196 3 3 6809 20170323211644
+196.200.140.106 3 3 6809 20170305134653
+27.115.5.238 1 1 3507 20170303171631
+139.59.165.189 1 1 0 20170319054223
+59.88.88.123 3 3 6809 20170322000254
+24.107.239.190 34 34 146914 20170331091511
+111.32.50.245 1 1 487 20170314214202
+78.101.178.19 3 3 6809 20170327132055
+182.64.201.32 3 3 6809 20170307121954
+181.60.16.122 3 3 6809 20170314182451
+61.3.194.39 3 3 6809 20170326101810
+206.74.118.217 1 1 4321 20170309184636
+77.29.123.70 3 3 6809 20170311100126
+73.85.202.206 3 3 6809 20170304145138
+177.136.150.254 3 3 6793 20170302100514
+111.206.36.147 1 1 4321 20170326054358
+46.153.225.201 3 3 6809 20170328040555
+34.207.89.83 4 4 12628 20170317103212
+210.195.17.23 3 3 6809 20170319021852
+1.23.226.139 3 3 6809 20170318130252
+128.199.43.249 1 1 3507 20170311031142
+107.192.225.222 3 3 6793 20170302154215
+169.0.170.233 3 3 6809 20170329072428
+120.76.183.152 1 1 3507 20170320125133
+52.38.75.184 2 2 6322 20170315110652
+112.134.44.60 3 3 6809 20170318181531
+41.90.129.239 3 3 6809 20170305075507
+118.38.97.29 3 3 6809 20170326211447
+92.96.131.121 3 3 6809 20170310073848
+131.253.25.206 0 1 0 
+76.119.103.97 4 18 138222 20170312222143
+202.174.155.149 3 3 6809 20170311162137
+67.255.49.48 4 8 9873 20170322113636
+105.108.110.200 3 3 6809 20170308102842
+203.133.168.39 2 2 8642 20170308071323
+178.184.203.90 3 3 6809 20170303234913
+66.87.149.104 0 1 22924 
+27.7.125.60 3 3 6809 20170310144144
+116.203.78.30 3 3 6809 20170328141343
+31.5.109.56 3 3 6809 20170330103249
+52.27.2.86 1 1 4321 20170328053731
+46.118.127.142 3 3 12963 20170303014530
+90.75.198.112 3 3 6809 20170305131451
+27.147.243.57 3 3 6809 20170309034325
+31.217.176.227 3 3 6809 20170323143127
+186.129.163.198 3 3 6809 20170317141316
+95.17.200.95 3 3 6809 20170304092251
+77.22.252.15 3 3 6809 20170311113644
+165.255.80.34 3 3 6809 20170318081334
+173.13.87.73 1 1 4321 20170306121237
+182.50.130.198 2 2 6317 20170323094418
+49.206.122.146 3 3 6809 20170310075953
+129.208.185.96 3 3 6809 20170308092549
+195.133.147.74 89 89 0 20170331203522
+41.92.63.123 3 3 6809 20170328032847
+104.58.56.159 3 3 6809 20170309010203
+185.4.29.223 1 1 3507 20170313004816
+131.253.27.204 0 1 749 
+43.250.164.179 3 3 6809 20170308023408
+131.253.25.224 0 1 0 
+66.102.6.157 0 3 58070 
+188.248.58.148 6 6 13618 20170319051453
+207.164.206.47 3 3 6809 20170328202840
+92.98.77.224 3 3 6809 20170330034509
+125.209.65.130 3 3 6809 20170306152533
+92.124.4.33 3 3 6809 20170317205702
+199.30.24.101 0 4 175936 
+131.253.25.169 0 1 530 
+83.30.9.37 3 3 6793 20170331105625
+217.64.96.73 3 3 6809 20170329082828
+177.192.169.187 3 3 6809 20170309203154
+81.198.221.8 3 3 6809 20170330152425
+92.59.37.165 3 3 6809 20170309040416
+190.53.17.87 3 3 6809 20170328213105
+91.127.56.84 3 3 6809 20170312162756
+118.26.142.194 9 9 20411 20170330185438
+202.46.52.149 1 1 4321 20170318055208
+106.51.23.147 3 3 6809 20170319000842
+200.56.104.115 1 1 487 20170315011103
+82.79.246.62 3 3 6809 20170317093100
+83.217.8.44 5 5 13683 20170325015533
+77.239.14.2 3 3 6809 20170331120257
+118.174.154.231 3 3 6809 20170330151141
+216.150.149.196 1 1 3507 20170311043122
+81.90.61.230 1 1 3507 20170303065506
+31.16.252.178 3 3 6809 20170309071329
+156.196.113.9 3 3 6809 20170320084007
+119.152.168.112 3 3 6809 20170325134907
+65.55.210.84 0 8 35107 
+151.248.115.166 16 16 50504 20170321162203
+173.160.143.147 0 1 22924 
+131.253.27.181 0 1 0 
+209.99.132.142 1 1 4321 20170323081019
+50.65.183.48 0 1 0 
+188.25.194.253 3 3 6809 20170309225201
+109.93.242.251 3 3 6809 20170306015645
+188.146.132.123 3 3 6809 20170327144258
+222.90.70.50 3 3 6809 20170328164452
+188.211.24.2 3 3 6809 20170317104420
+179.43.128.174 3 3 6809 20170312061854
+34.205.156.107 2 2 6322 20170315044015
+66.249.93.156 0 3 2899 
+190.102.86.148 3 3 6809 20170304233253
+131.253.25.190 0 1 549 
+213.91.110.219 3 3 6793 20170301105144
+190.115.150.186 6 6 13618 20170323064516
+90.190.20.88 3 3 6809 20170313170859
+201.54.173.195 3 3 6809 20170308083734
+39.43.224.37 3 3 6809 20170318172905
+49.2.98.83 3 3 6809 20170315183456
+106.38.241.150 2 2 8642 20170312132248
+128.73.189.171 3 3 6809 20170321003708
+36.236.112.51 3 3 6809 20170330040114
+202.46.51.131 1 1 4321 20170304153404
+41.140.66.202 3 3 6809 20170323155128
+170.231.116.24 3 3 6793 20170302060733
+131.253.25.130 0 2 58111 
+223.186.198.182 3 3 6809 20170330023330
+131.253.27.129 1 1 1489 20170312113022
+39.40.170.201 3 3 6809 20170312062153
+49.146.9.156 3 3 6809 20170310055950
+41.100.87.238 3 3 6809 20170328155418
+178.126.139.147 3 3 6809 20170330044235
+87.198.108.163 3 3 6809 20170325122302
+84.30.184.171 3 3 6809 20170310083237
+31.184.224.133 1 1 4321 20170305193702
+88.212.37.134 3 3 6809 20170303165157
+153.172.189.160 3 3 6809 20170323235730
+64.62.252.163 8 8 34568 20170316141740
+59.96.237.191 3 3 6809 20170313050425
+90.194.240.52 3 3 6809 20170312100002
+169.239.166.83 3 3 6809 20170329132254
+36.255.84.222 3 3 6809 20170314083337
+197.165.238.220 3 3 6809 20170327083254
+186.78.100.93 3 3 6809 20170323221812
+45.126.197.1 3 3 6809 20170310113614
+54.68.152.13 4 4 12628 20170317115739
+62.133.145.150 3 3 6809 20170322061757
+52.41.241.33 2 2 6288 20170322033141
+78.93.119.26 6 6 13618 20170326163002
+52.90.14.27 2 2 6322 20170315032714
+91.121.88.41 1 1 4321 20170326114751
+219.145.144.65 2 2 8642 20170317085436
+203.133.168.32 2 2 8642 20170302075344
+184.154.36.182 17 17 55657 20170325084555
+24.2.106.103 8 16 52073 20170301184512
+105.101.153.122 3 3 6793 20170301125626
+69.195.61.174 2 2 8642 20170325172255
+105.107.30.178 3 3 6809 20170317181707
+171.60.242.199 3 3 6809 20170308000241
+77.29.5.139 3 3 6809 20170324093003
+157.49.5.78 3 3 6809 20170324071523
+41.199.62.185 3 3 6809 20170303124851
+96.9.129.12 3 3 6809 20170308074401
+196.20.174.89 3 3 6809 20170311065717
+178.118.159.240 3 3 6809 20170320162255
+69.124.86.242 3 3 6809 20170304062852
+86.5.33.137 3 3 6809 20170326152647
+188.227.75.192 59 59 4321 20170312041044
+112.209.131.155 3 3 6809 20170310012246
+89.166.156.139 3 3 6809 20170313185453
+182.65.71.185 1 1 487 20170320021054
+82.114.79.86 3 3 6809 20170328123909
+52.73.131.92 6 6 18916 20170323042831
+179.180.216.93 3 3 6809 20170327115013
+91.150.116.64 3 3 6809 20170319131308
+113.193.212.243 3 3 6809 20170331024121
+70.80.17.248 3 3 6809 20170326003353
+52.36.3.216 1 1 4321 20170302202705
+182.182.108.176 3 3 6809 20170317044525
+197.167.24.83 3 3 6809 20170322083811
+201.146.165.165 3 3 6809 20170317222815
+175.141.38.188 3 3 6809 20170311221240
+39.37.142.55 3 3 6809 20170331060605
+37.115.191.53 49 49 211729 20170331191547
+78.67.215.112 3 3 6809 20170325182206
+201.248.216.48 3 3 6809 20170314182029
+124.123.74.106 3 3 6809 20170316070237
+92.96.116.196 3 3 6809 20170309122058
+77.215.113.151 3 3 6809 20170329172902
+39.40.1.9 1 1 487 20170312114742
+184.154.36.173 1 1 4321 20170304084650
+174.199.5.195 1 1 4321 20170306084259
+217.25.18.12 3 3 6809 20170304230851
+180.211.183.114 3 3 6809 20170307113040
+188.25.112.15 3 3 6809 20170321165954
+49.207.175.53 3 3 6809 20170310091505
+95.95.15.160 3 3 6809 20170305085331
+46.105.100.149 1 1 4321 20170320002200
+82.10.176.82 3 3 6809 20170305070207
+176.53.23.243 1 1 4321 20170328120147
+54.69.132.234 2 2 6322 20170314152639
+79.37.54.163 3 3 6809 20170329043352
+66.102.7.146 1 1 700 20170301090303
+196.218.86.44 3 3 6809 20170312193308
+194.28.131.63 3 3 6809 20170306120101
+79.71.183.128 3 3 6809 20170325182525
+49.145.133.95 3 3 6809 20170323215048
+202.46.50.97 1 1 4321 20170306000222
+107.77.76.56 2 2 8642 20170306134930
+79.94.255.182 3 3 6809 20170324203349
+188.50.126.95 3 3 6809 20170323042701
+139.193.133.97 6 6 13618 20170312223642
+109.177.54.40 3 3 6809 20170325100645
+36.79.148.27 3 3 6809 20170322222951
+37.132.25.37 3 3 6793 20170301173036
+45.120.161.175 3 3 6809 20170326113907
+149.200.200.103 3 3 6809 20170318160731
+217.132.189.190 3 3 6809 20170321123719
+131.253.25.148 1 4 64890 20170322111857
+103.235.198.6 3 3 6793 20170301212306
+49.144.190.97 3 3 6809 20170311211324
+183.82.39.177 3 3 6809 20170322220039
+188.173.250.104 3 3 6809 20170315181639
+131.253.25.152 0 1 0 
+31.184.224.139 2 2 8642 20170305194344
+5.188.211.62 5 5 7475 20170330042623
+76.118.200.157 1 9 39428 20170314123420
+220.239.178.37 3 3 6809 20170315024023
+139.190.229.1 1 1 487 20170307055903
+103.17.131.129 3 3 6809 20170324061545
+108.61.19.2 3 3 6809 20170305211354
+186.232.203.186 3 3 6809 20170307195303
+89.216.90.209 3 3 6809 20170322140630
+64.94.31.206 2 10 8642 20170304172248
+182.186.48.135 3 3 6809 20170327030849
+93.67.167.217 3 3 6809 20170316132146
+64.62.252.162 1 1 4321 20170328162832
+45.117.134.14 3 3 6809 20170324022239
+105.155.175.93 3 3 6809 20170329092141
+125.18.105.230 3 3 6793 20170302070929
+95.132.97.73 3 3 6809 20170323064406
+113.102.139.194 3 3 6809 20170321074212
+213.239.205.118 1 1 4321 20170305151741
+94.196.229.144 3 3 6809 20170330102427
+41.143.51.194 3 3 6809 20170327110818
+112.134.98.46 3 3 6809 20170328093709
+124.104.228.51 3 3 6809 20170303065326
+47.9.171.119 3 3 6809 20170328235200
+190.111.231.48 2 2 7014 20170318033733
+79.182.95.117 3 3 6793 20170302075500
+201.156.37.143 3 3 6809 20170307164033
+213.101.217.88 3 3 6793 20170331180102
+39.49.133.3 3 3 6809 20170322130240
+82.199.220.39 3 3 6809 20170302165738
+89.142.116.231 3 3 6809 20170322124346
+37.187.240.112 2 2 7014 20170327090108
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20170301 296 307 655044 153
+20170302 299 345 834971 165
+20170303 251 285 710502 143
+20170304 268 314 3967398 152
+20170305 338 372 4126716 169
+20170306 339 372 1008095 163
+20170307 305 335 1671299 156
+20170308 297 336 757248 161
+20170309 290 351 817645 160
+20170310 337 389 1173078 176
+20170311 339 348 3552943 152
+20170312 266 332 1239722 144
+20170313 238 267 745966 110
+20170314 245 291 734307 127
+20170315 380 410 1251848 150
+20170316 257 274 762724 100
+20170317 2519 2583 9013531 127
+20170318 242 265 2615166 82
+20170319 254 268 767680 85
+20170320 250 258 746255 90
+20170321 288 302 850920 105
+20170322 278 307 885290 101
+20170323 254 287 661399 108
+20170324 216 238 875275 95
+20170325 289 315 1881219 108
+20170326 274 275 675778 108
+20170327 314 337 1768258 140
+20170328 359 380 1092038 124
+20170329 229 277 950219 117
+20170330 302 327 683440 137
+20170331 248 309 1015900 112
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 1
+5mn-15mn 10
+2mn-5mn 58
+15mn-30mn 5
+30s-2mn 45
+0s-30s 3894
+30mn-1h 7
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 21
+/wp-login.php 6488 21344521 414 1967
+/ 2412 4878409 1890 1835
+/xmlrpc.php 1742 14575149 1613 57
+/info.htm 104 72800 38 35
+/MenuBar.html 67 129980 15 20
+/InfoFrame.html 38 91238 4 23
+/history.htm 35 34265 10 7
+/berrylinks.htm 34 23331 11 20
+/recipes.htm 27 20736 4 4
+/HistoryFrame.html 26 92352 8 14
+/RecipeText.html 15 40125 2 7
+/Muffins.html 18 26802 3 10
+/contactus.html 12 21744 4 6
+//wp-login.php 1 2799 1 0
+/BerryLinksFrame.html 12 35544 2 6
+/FarmMap.htm 7 5068 1 2
+/Pie.html 5 7080 0 0
+/wp-admin/admin-ajax.php 3 6 0 0
+/Sauce.html 4 5608 0 1
+/Cornbread.html 5 7545 0 2
+/Cake.html 6 9612 0 4
+END_SIDER

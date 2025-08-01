@@ -1,0 +1,1051 @@
+AWSTATS DATA FILE 6.9 (build 1.925)
+# If you remove this file, all statistics for date 201202 will be lost/reset.
+
+# Position (offset in bytes) in this file of beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 1864                
+POS_TIME 2550                
+POS_VISITOR 25235               
+POS_DAY 32757               
+POS_DOMAIN 3382                
+POS_LOGIN 3614                
+POS_ROBOT 3797                
+POS_WORMS 5090                
+POS_EMAILSENDER 5221                
+POS_EMAILRECEIVER 5364                
+POS_SESSION 33523               
+POS_SIDER 33733               
+POS_FILETYPES 5499                
+POS_OS 5625                
+POS_BROWSER 5835                
+POS_SCREENSIZE 6437                
+POS_UNKNOWNREFERER 6511                
+POS_UNKNOWNREFERERBROWSER 7730                
+POS_ORIGIN 8503                
+POS_SEREFERRALS 8647                
+POS_PAGEREFS 8836                
+POS_SEARCHWORDS 10132               
+POS_KEYWORDS 10860               
+POS_MISC 2213                
+POS_ERRORS 11248               
+POS_CLUSTER 3470                
+POS_SIDER_404 11386               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20120301004403 4385 747914 17833793368
+FirstTime 20120201010814
+LastTime 20120229235115
+LastUpdate 20120302050157 4385 4284 100 0 0
+TotalVisits 441                 
+TotalUnique 173                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 202                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 20 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 44 69 488972 121 149 337544
+1 48 61 391292 59 68 191366
+2 24 24 95089 86 97 184823
+3 23 42 317236 61 64 159778
+4 25 33 111955 67 68 128718
+5 28 28 96254 98 104 166203
+6 12 12 44671 76 86 207451
+7 43 52 212354 79 81 206250
+8 34 53 364948 60 68 305118
+9 28 54 394430 90 106 226908
+10 37 82 512544 142 160 187383
+11 34 52 424564 71 74 149798
+12 25 45 347882 57 62 215141
+13 58 105 765368 70 98 226766
+14 37 53 304140 102 118 162552
+15 42 75 748422 94 105 209691
+16 59 114 1105824 274 291 256298
+17 35 59 431840 95 100 191401
+18 59 101 747796 181 189 253582
+19 42 84 571479 66 87 201328
+20 53 92 824066 116 145 304163
+21 33 60 469843 113 133 199930
+22 40 50 269718 67 71 170528
+23 46 74 484520 94 99 253104
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 909 1474 10525207
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 1
+bht 2 3 7320 20120210094331
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 33
+baiduspider 238 521041 20120229044200 0
+googlebot 217 1068137 20120228170340 0
+yandex 203 260664 20120229192813 0
+java 172 313601 20120228050444 0
+bot[+:,\.\;\/\\-] 119 158324 20120229204555 0
+bspider 113 263687 20120229211837 0
+mj12bot 66 165446 20120229130241 0
+spider 50 128178 20120228162654 0
+voila 37 37920 20120229211817 0
+crawl 33 54390 20120226102203 0
+commons\-httpclient 1 4523 20120204143253 0
+no_user_agent 12 83920 20120227125716 0
+seznambot 18 22804 20120225200702 0
+mail\.ru 1 4523 20120213093834 0
+phantom 9 39467 20120220002213 0
+[+:,\.\;\/\\-]bot 7 8885 20120228135414 0
+surveybot 2 3740 20120220021400 0
+turnitinbot 2 3740 20120225012825 0
+msnbot\-media 4 29468 20120228120940 0
+nutch 11 20570 20120222230637 0
+exabot 13 15204 20120225141214 0
+cursor 1 4523 20120205064321 0
+ia_archiver 1 1180 20120225075128 0
+findlinks 11 20162 20120218040242 0
+slurp 11 43207 20120213230308 0
+gigabot 13 44665 20120225034344 0
+robot 8 30538 20120229195003 0
+python 5 8481 20120220232703 0
+wordpress 4 1256 20120214194516 0
+speedy 1 945 20120213123626 0
+msiecrawler 2 9046 20120225195428 0
+netcraft 1 4523 20120201183235 0
+sogou 20 39255 20120229110540 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 4
+html 771 2427366 0 0
+jpg 204 7342883 0 0
+htm 138 95845 0 0
+gif 361 659113 0 0
+END_FILETYPES
+
+# OS ID - Hits
+BEGIN_OS 16
+winlong 196
+winxp 322
+win2000 34
+winnt 9
+win98 7
+linuxubuntu 10
+linux 66
+winme 1
+macosx 175
+winunknown 5
+win95 4
+win2003 29
+wince 1
+linuxdebian 1
+Unknown 253
+win2008 361
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 41
+firefox3.6.24 8
+msie6.0 137
+firefox4.0.1 2
+firefox10.0 70
+chrome 158
+firefox3.0.1 1
+firefox3.6.6 11
+msie4.01 1
+lynx 2
+msie3.02 1
+msie8.0 141
+firefox6.0.2 18
+msie7.0 69
+msie2.0 4
+firefox9.0.1 60
+firefox3.6.27 2
+msie5.0 1
+msie9.0 84
+Unknown 232
+netscape 2
+opera 33
+firefox3.0 1
+firefox3.6.2 1
+firefox10.0.1 1
+firefox3.0.11 5
+firefox3.6.16 1
+msie5.5 27
+firefox7.0.1 8
+netscape4.79 1
+firefox1.0.7 1
+firefox3.5.5 1
+konqueror 1
+mozilla 100
+firefox5.0.1 1
+firefox6.0 15
+netscape4.0 1
+firefox3.6.3 2
+firefox8.0.1 20
+firefox10.0.2 40
+firefox3.6.8 1
+safari 209
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 17
+\ 20120229235115
+AppEngine-Google;_(_http://code.google.com/appengine;_appid:_s~getfavicon27) 20120207113754
+BlackBerry9630/5.0.0.732_Profile/MIDP-2.1_Configuration/CLDC-1.1_VendorID/102_ips-agent 20120207090358
+Mozilla/5.0_(compatible;_OmegaSeek/1.1;_en-US;__http://info.omegaseek.com/) 20120218162227
+PagePeeker.com 20120222100026
+Mozilla/5.0_(compatible;_Qualidator.com_Bot_1.0;) 20120211133943
+LLF 20120223004348
+lastochka 20120203004828
+Mozilla 20120223022914
+MLBot_(www.metadatalabs.com/mlbot) 20120217140825
+Lynx/Lynx(8899) 20120220080035
+Mozilla/4.0 20120221023447
+YahooCacheSystem 20120227181026
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20120201082431
+http://www.eroxxx.it/sexyshop_(sexy_shop_-_eroxxx_il_sex_shop_per_i_tuoi_perversi_desideri._Migliaia_di_articoli_erotici,_sex_toys_come_vibratori,_bambole_gonfibili_e_tanto_altro;_http://www.eroxxx.it;_info@eroxxx.it) 20120211200956
+Mozilla/5.0_(BlackBerry;_U;_BlackBerry_9670;_en-US)_AppleWebKit/534.8__(KHTML,_like_Gecko)_Version/6.0.0.706_Mobile_Safari/534.8_ 20120224093206
+Lynx/2.8.8dev.2_libwww-FM/2.14_SSL-MM/1.4.1 20120221023448
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 10
+\ 20120229235115
+AppEngine-Google;_(_http://code.google.com/appengine;_appid:_s~getfavicon27) 20120207113754
+MLBot_(www.metadatalabs.com/mlbot) 20120217140825
+BlackBerry9630/5.0.0.732_Profile/MIDP-2.1_Configuration/CLDC-1.1_VendorID/102_ips-agent 20120207090358
+PagePeeker.com 20120222100026
+YahooCacheSystem 20120227181026
+LLF 20120223004348
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20120201082431
+lastochka 20120203004828
+http://www.eroxxx.it/sexyshop_(sexy_shop_-_eroxxx_il_sex_shop_per_i_tuoi_perversi_desideri._Migliaia_di_articoli_erotici,_sex_toys_come_vibratori,_bambole_gonfibili_e_tanto_altro;_http://www.eroxxx.it;_info@eroxxx.it) 20120211200956
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 462 462
+From1 1 1
+From2 36 53
+From3 140 147
+From4 270 811
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 4
+google 32 49
+search 1 1
+yandex 1 1
+yahoo 2 2
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 36
+http://uistone.ru 18 18
+http://2-wmr.ru 14 14
+http://chelseablues.ru 13 13
+http://8gamers.ru 6 6
+http://ra-1.ru 6 6
+http://lepkind.com.ua 6 6
+http://formica-spb.ru 6 6
+http://low-kick.ru 6 6
+http://0027.ru 5 5
+http://cable-rzn.ru 4 4
+http://hotelist.spb.ru 3 3
+http://cinemaonline.su/drama/183 3 3
+http://uristportal.ru 2 2
+http://www.berkshares.org/directory/dir_alphabet.htm 1 1
+http://info.omegaseek.com 2 2
+http://zel-klimat.ru 3 3
+http://marc.info 1 1
+http://planet-best.ru 3 3
+http://smart-fusion.ru/news.php 2 2
+http://www.semrush.com/info/austinfarm.com 2 2
+http://www.pagesinventory.com/domain/www.austinfarm.com.html 1 1
+http://jarestaurant.com/farmfriends/ 1 1
+http://bertsi.ru 3 3
+http://totoplus.info 3 3
+http://www.bing.com/search 3 3
+http://www.artwhite.ru 2 2
+http://moregirls.org 3 3
+http://alli411.blogspot.com/2009/08/organic-blueberry-picking-in-berkshires.html 0 7
+http://www.gov.ns.ca/agri/marketing/recipes/agri/blueber.shtml 1 1
+http://myltivarka.ru 2 2
+http://www.my-goldaccount.com 1 1
+http://www.zvezdaput.net/wordpress/ 3 3
+http://multek.tv 2 2
+http://fifa-2013.ru 3 3
+http://www.schoolbuild.ru 3 3
+http://vlirt.ru 3 3
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 22
+south+egremont+ma 2
+blueberry+hill+farm 2
+about+the+rancocas+blueberry+bush 2
+dutch+farm+1944 1
+blueberry+hill+farm+mt.+washington+ma 1
+blueberry+farm+history 1
+blueberry+hill+ma 1
+washington+blueberry+farms 1
+blueberry+farm+in+austin 1
+rubel+blueberry+history 1
+austinfarm.com 1
+why+dust+blueberries+in+flour 1
+tab_sug.top 1
+rancocas+blueberry 1
+blueberry+hill+corn+pudding 1
+blueberry+farming+information 1
+blueberry+hill+history 1
+blueberry+hill+farm+egremont 1
+great+barrington+massachusetts+map+picture 1
+smallest+blueberry 1
+blueberry+austin 1
+ma+blueberry+hill+farm 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 35
+blueberry 18
+hill 8
+farm 8
+ma 5
+history 3
+egremont 3
+rancocas 3
+the 2
+austin 2
+in 2
+dust 1
+map 1
+rubel 1
+about 2
+blueberries 1
+south 2
+farms 1
+washington 2
+massachusetts 1
+farming 1
+bush 2
+mt. 1
+smallest 1
+corn 1
+barrington 1
+1944 1
+austinfarm.com 1
+great 1
+dutch 1
+picture 1
+tab_sug.top 1
+pudding 1
+information 1
+why 1
+flour 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 5
+403 4 2928
+401 53 30459
+500 3 1704
+301 3 1401
+404 1154 1643319
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 356
+//phpMyAdmin-2.5.5-pl1/index.php 5 -
+//phpdb/scripts/setup.php 1 -
+/websql/index.php 2 -
+/inc.php 1 -
+//sqlweb/scripts/setup.php 1 -
+//phpMyAdmin3/scripts/setup.php 1 -
+//phpMyAdmin-2.11.1/scripts/setup.php 1 -
+//_pma/scripts/setup.php 1 -
+//mydb/scripts/setup.php 1 -
+//dbAdmin2/scripts/setup.php 1 -
+//phpMyAdmin-3.0.1.0-english/scripts/setup.php 1 -
+//cpadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-pl1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-beta1/scripts/setup.php 1 -
+//bkup/phpmyadmin/scripts/setup.php 1 -
+//phpmanager/scripts/setup.php 1 -
+//phpMyAdmin-2.7.0-pl1/scripts/setup.php 1 -
+//PMA/scripts/setup.php 1 -
+//phpMyAdmin-2.9.1/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0.1/scripts/setup.php 1 -
+//p/m/a/index.php 1 -
+//81/phpmyadmin/scripts/setup.php 1 -
+//admin/my/scripts/setup.php 1 -
+/sqlweb/index.php 2 -
+/mysql/scripts/setup.phpindex.php 2 www.austinfarm.com/mysql/scripts/setup.phpindex.php
+//phpmyadmin1/scripts/setup.php 1 -
+//phpadmin/index.php 6 -
+//xampp/phpmyadmin/index.php 5 -
+//phpMyAdmin-2.5.5/index.php 6 -
+//webdb/scripts/setup.php 1 -
+//admm/scripts/setup.php 2 -
+//phpMyAdmin-2.7.0-rc1/scripts/setup.php 1 -
+//_php/scripts/setup.php 1 -
+/administrator/ 1 -
+/phpmy/scripts/setup.phpindex.php 1 www.austinfarm.com/phpmy/scripts/setup.phpindex.php
+//phpMyAdmin-2.7.6/scripts/setup.php 1 -
+//_admin/scripts/setup.php 1 -
+/wp-login.php 2 -
+/dbadmin/index.php 2 -
+//phpMyAdmin-2.4.6/scripts/setup.php 1 -
+//phpMyAdmin-2.8.9/scripts/setup.php 1 -
+//bbs/data/scripts/setup.php 1 -
+//phpMyAdmin-2.5.2/scripts/setup.php 1 -
+//webadmin/scripts/setup.php 1 -
+/v-web/counter/counter 27 -
+/dbadmin/scripts/setup.phpindex.php 1 www.austinfarm.com/dbadmin/scripts/setup.phpindex.php
+//phpMyAdmin-2.7.9/scripts/setup.php 1 -
+//phpMyAdmin-2.5.1/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.0-english/scripts/setup.php 1 -
+/p/m/a/index.php 2 -
+//phpMyAdmin-2.3.7/scripts/setup.php 1 -
+/phpmy/scripts/setup.php 3 www.austinfarm.com/phpmy/scripts/setup.php
+//phpMyAdmin-2.8.0-rc2/scripts/setup.php 1 -
+//databaseadmin/scripts/setup.php 2 -
+/Tools/phpMyAdmin/index.php 2 -
+//phpMyAdmin-3/scripts/setup.php 1 -
+//pma2/scripts/setup.php 1 -
+//Myphp/scripts/setup.php 1 -
+//admin/pma/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0/scripts/setup.php 1 -
+//pma2005/scripts/setup.php 1 -
+//phpmyadmin/index.php 9 -
+//phpMyAdmin-2.5.6-rc1/scripts/setup.php 1 -
+//backup/phpMyAdmin/scripts/setup.php 1 -
+//pma2009/scripts/setup.php 1 -
+//phpMyAdmin-2.7.3/scripts/setup.php 1 -
+/readme.html 2 -
+//sl2/data/scripts/setup.php 1 -
+/phpMyAdmin-2/index.php 2 -
+//Admin/scripts/setup.php 1 -
+//admin/mysql/scripts/setup.php 1 -
+//forum/phpmyadmin/scripts/setup.php 1 -
+//admin/phpmyadmin/index.php 6 -
+//phpMyAdmin-2.6.2/scripts/setup.php 1 -
+/db/scripts/setup.phpindex.php 1 www.austinfarm.com/db/scripts/setup.phpindex.php
+//mysql/index.php 5 -
+//dbadmin/main.php 1 -
+//phpMyAdmin-2.4.5/scripts/setup.php 1 -
+//phpMyAdmin-2.11.5.0-all-languages/scripts/setup.php 1 -
+//pma3/scripts/setup.php 1 -
+/robots.txt 539 -
+//phpmyadmin.old/main.php 1 -
+//phpMyAdmin-2.11.9.3-english/scripts/setup.php 1 -
+//php-myadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.8.1-rc1/scripts/setup.php 1 -
+//admin/main.php 1 -
+//phpMyAdmin-2.7.8/scripts/setup.php 1 -
+//phpMyAdmin-2.11.7.1-english/scripts/setup.php 1 -
+//adminmysql/scripts/setup.php 1 -
+//_pHpMyAdMiN/scripts/setup.php 1 -
+//phpMyAdmin-3.1.3.0-english/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-beta2/scripts/setup.php 1 -
+//PHPMYADMIN/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-rc1/scripts/setup.php 1 -
+//webmail2/scripts/setup.php 1 -
+//phpMyAdmi/scripts/setup.php 1 -
+//_PHPMYADMIN/scripts/setup.php 1 -
+//php-my-admin/scripts/setup.php 1 -
+//phpMyAdmin-2.11.8/scripts/setup.php 1 -
+//phpMyAdmin-2.5.9/scripts/setup.php 1 -
+/myadmin/index.php 2 -
+//php2/scripts/setup.php 1 -
+//phpMyAdmin-2.7.1/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0-rc1/scripts/setup.php 1 -
+/php-myadmin/index.php 2 -
+//phpmyadmin3/scripts/setup.php 1 -
+//phpMyAdmin-2.11.8.0-all-languages/scripts/setup.php 1 -
+//pHpMyAdMiN/scripts/setup.php 1 -
+/phpMyAdmin2/index.php 2 -
+//phpMyAdmin-2.3.5/scripts/setup.php 1 -
+//phpMyAdmin-2.8.5/scripts/setup.php 1 -
+//MySQLAdmin/scripts/setup.php 1 -
+//phpMyAdmin-2.5.6/index.php 6 -
+//phpmyadmin/main.php 1 -
+//phpMyAdmin-2.2.3/scripts/setup.php 1 -
+//phpMyAdmin-2.5.7-pl1/scripts/setup.php 1 -
+/pma/index.php 2 -
+//admin/scripts/setup.php 1 -
+//_phpMyAdmin/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.3-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-rc1/index.php 6 -
+//cpanelsql/scripts/setup.php 1 -
+//phpMyAdmin-2.3.4/scripts/setup.php 1 -
+//phpmy-admin/scripts/setup.php 1 -
+//phpas/scripts/setup.php 1 -
+//cpanelphpmyadmin/scripts/setup.php 1 -
+//phpmy/scripts/setup.php 1 -
+//phpMyAdmin-2.5.3/scripts/setup.php 1 -
+/data.php 1 -
+//phpMyAdmin-2.7.5/scripts/setup.php 1 -
+/phpmyadmin2/index.php 2 -
+//Admin/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.5.7-pl1/index.php 6 -
+//phpMyAdmin-2.8.0.4/scripts/setup.php 1 -
+//phpMyAdmin-2.5.7/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-pl1/scripts/setup.php 1 -
+//phpMyAds/scripts/setup.php 1 -
+//phpMyAdmin-4/scripts/setup.php 1 -
+//phpMyAdmin-2.7.0/scripts/setup.php 1 -
+/dbadmin/scripts/setup.php 2 www.austinfarm.com/dbadmin/scripts/setup.php
+//phpMyAdmin-2.5.5-rc2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-pl1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.8/scripts/setup.php 1 -
+//mysqladminconfig/scripts/setup.php 1 -
+//phpMyAdmin-3.1.1.0-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.2-english/scripts/setup.php 1 -
+//pHpMy/scripts/setup.php 1 -
+//phpMyAdmin-2.11.11-all-languages/scripts/setup.php 1 -
+//php/scripts/setup.php 1 -
+//phpMyAdmin-2.5.4/scripts/setup.php 1 -
+//cpdbadmin/scripts/setup.php 1 -
+//myphp/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-pl3/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl3/scripts/setup.php 1 -
+//phpMyAdmin-3.1.0.0-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.2.3/index.php 5 -
+//phpMyAdmin-3.1.2.0-english/scripts/setup.php 1 -
+//phpMyAdmin-3.0.1.0-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.6.6/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl4/scripts/setup.php 1 -
+//pma/main.php 1 -
+//websql/index.php 6 -
+//PMA2/scripts/setup.php 1 -
+//db/index.php 6 -
+//wp-phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.11.5/scripts/setup.php 1 -
+//mysql_administrator/scripts/setup.php 1 -
+//admin/phpMyAmdin/scripts/setup.php 1 -
+/phpmyadmin/index.php 2 -
+//phpmyad/scripts/setup.php 1 -
+//phpMyAdmin-2.3.2/scripts/setup.php 1 -
+/phpMyAdmin/index.php 2 -
+//phpMyAdmin-2.5.6-rc2/index.php 5 -
+/phpmanager/index.php 2 -
+//web/phpMyAdmin/index.php 6 -
+//phpMyAdmin-2.8.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.4-pl1/scripts/setup.php 1 -
+//myadmin/index.php 6 -
+//phpMyAdmin-2.8.0.2/scripts/setup.php 1 -
+//padmin/scripts/setup.php 1 -
+//phpMyAdmin-2/scripts/setup.php 1 -
+//phpMyAdmin-2.4.2/scripts/setup.php 1 -
+//MyAdmin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1/scripts/setup.php 1 -
+//phpMyAdmin-2.5.1/index.php 6 -
+//_db/scripts/setup.php 1 -
+//myAdmin/scripts/setup.php 1 -
+//phpMyAdmin-2.2.6/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-pl1/scripts/setup.php 1 -
+//phpMyAdmin/index.php 10 -
+//phpMyAdmin-2.11.9.1-all-languages/scripts/setup.php 1 -
+//cpphpmyadmin/scripts/setup.php 1 -
+//web/index.php 6 -
+//phpMyAdmin/main.php 1 -
+//phpMyAdmin-2.7.0-beta1/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-rc2/scripts/setup.php 1 -
+//admin/pma/index.php 6 -
+//phpMyAdmin-3.0.0.0-all-languages/scripts/setup.php 1 -
+//index.php 6 -
+//database/scripts/setup.php 1 -
+//pma/index.php 6 -
+//phpMyAdmin-2.6.0-alpha2/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.4-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.11.3-all-languages/scripts/setup.php 1 -
+//pmadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.8.0/scripts/setup.php 1 -
+//phpMyAdmin-2.11.6.0-english/scripts/setup.php 1 -
+//mysql-admin/scripts/setup.php 1 -
+//phpmyadmin.old/scripts/setup.php 1 -
+//phpMyAdmin-2.6.9/scripts/setup.php 1 -
+/PMA/index.php 2 -
+//phpm/scripts/setup.php 1 -
+//phpMyAdmin-3.1.3.0-all-languages/scripts/setup.php 1 -
+//phpMyAdmin-2.3.6/scripts/setup.php 1 -
+//phpMyAdmin-2.4.8/scripts/setup.php 1 -
+//phpMyAdmin-2.11.7.1-all-languages/scripts/setup.php 1 -
+//htdocs/scripts/setup.php 1 -
+//phpMyAdmin-2.6.3-rc1/scripts/setup.php 1 -
+//pma/scripts/setup.php 2 -
+//bkup/phpMyAdmin/scripts/setup.php 1 -
+//phpmyadmin2/main.php 1 -
+//phpMyAdmin-2.6.4-rc1/scripts/setup.php 1 -
+//PHPMYADMIN/index.php 1 -
+//phpMyAdmin-2.8.2/scripts/setup.php 1 -
+//phpMyAdmin-2.6.5/scripts/setup.php 1 -
+//phpMyAdmin-2.8.6/scripts/setup.php 1 -
+/mysql/scripts/setup.php 6 austinfarm.com/mysql/scripts/setup.php
+//phpMyA/scripts/setup.php 1 -
+//phpMyAdmin-2.6.2-rc1/scripts/setup.php 1 -
+//mysqladmin/index.php 6 -
+//mysqladmin/scripts/setup.php 2 -
+//SSLMySQLAdmin/scripts/setup.php 1 -
+/webadmin/index.php 2 -
+//phpMyAdmin-2.11.4.0-english/scripts/setup.php 1 -
+//sql/phpmyadmin/scripts/setup.php 1 -
+//sqladmin/scripts/setup.php 1 -
+/sqlmanager/index.php 2 -
+//myadmin/scripts/setup.php 2 -
+//phpmyadmin1/index.php 5 -
+//phpMyAdmin-2.6.3-pl1/scripts/setup.php 1 -
+/php-my-admin/index.php 2 -
+/mysqlmanager/index.php 2 -
+//phpAdmin/scripts/setup.php 1 -
+//dbadmin/scripts/setup.php 2 -
+//~/phpmanager/scripts/setup.php 1 -
+//phpMyAdmin-2.7.4/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-pl2/scripts/setup.php 1 -
+//phpmyadmin2/index.php 6 -
+//phpMyAdmin-2.11.7.0-english/scripts/setup.php 1 -
+/mysqladmin/index.php 2 -
+//phpMyAdmin-2.8.0.3/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-rc1/scripts/setup.php 1 -
+//phpMyAdmin-2.11.3/scripts/setup.php 1 -
+//typo3/phpmyadmin/index.php 5 -
+//phpMyAdmin-2.5.6-rc1/index.php 5 -
+//phpMyAdmin-2.6.0-rc2/scripts/setup.php 1 -
+//phpMyAdmin-2/index.php 6 -
+//phpMyAdmin-2.6.4/scripts/setup.php 1 -
+//phpMyAdmin-2.7.2/scripts/setup.php 1 -
+//phpMyAdmin-2.8.7/scripts/setup.php 1 -
+//phpMyAdmin-2.6.0-alpha/scripts/setup.php 1 -
+//phpMyAdmin-2.3.9/scripts/setup.php 1 -
+//admin/index.php 6 -
+//mysqlmanager/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.0-all-languages/scripts/setup.php 1 -
+//scripts/setup.php 1 -
+//phpMyAdmin-2.11.8.1-all-languages-utf-8-only/scripts/setup.php 1 -
+//PMA3/scripts/setup.php 1 -
+/PMA2005/index.php 2 -
+//phpMyAdmin-2.8.1/scripts/setup.php 1 -
+//pMA/scripts/setup.php 1 -
+/admin/index.php 2 -
+//phpMyAdmin-2.11.4/scripts/setup.php 1 -
+//phpMyAdmin-3.0.0-rc1-english/scripts/setup.php 1 -
+//phpadmin/scripts/setup.php 2 -
+//phpMyAdmin-2.3.0/scripts/setup.php 1 -
+//phpMyAdmin-2.4.7/scripts/setup.php 1 -
+/mysql-admin/index.php 2 -
+//phpMyAdmin-2.10.0/scripts/setup.php 1 -
+//php/main.php 1 -
+//apache-default/phpmyadmin/scripts/setup.php 1 -
+//httpdocs/scripts/setup.php 1 -
+//phpMyAdmin-2.6.7/scripts/setup.php 1 -
+//cpadmindb/scripts/setup.php 1 -
+//PMA2005/scripts/setup.php 1 -
+/webdb/index.php 2 -
+//phpMyAdmin-2.3.3/scripts/setup.php 1 -
+/mysqladmin/scripts/setup.phpindex.php 1 www.austinfarm.com/mysqladmin/scripts/setup.phpindex.php
+//phpMyAdmin-2.3.8/scripts/setup.php 1 -
+//myadmin/main.php 1 -
+//./scripts/setup.php 1 -
+//phpMyAdmin1/scripts/setup.php 1 -
+//my-php/scripts/setup.php 1 -
+//phpMyAdmin-2.7.7/scripts/setup.php 1 -
+//wp-phpmyadmin/phpmyadmin/scripts/setup.php 1 -
+//admin/sql/scripts/setup.php 1 -
+/myadmin/scripts/setup.php 2 austinfarm.com/myadmin/scripts/setup.php
+//mysql/main.php 1 -
+/pUp( 1 -
+//phpMyAdmin-2.5.7/index.php 6 -
+//phpMyAdmin2/scripts/setup.php 1 -
+//sql/phpMyAdmin/scripts/setup.php 1 -
+//web/scripts/setup.php 1 -
+//roundcube/scripts/setup.php 1 -
+//phpMyAdmin-2.8.8/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.2-all-languages/scripts/setup.php 1 -
+//sqlmanager/scripts/setup.php 1 -
+//phpMyAdmin-2.11.6/scripts/setup.php 1 -
+/pma2005/index.php 2 -
+//phpMyAdmin-2.5.8/scripts/setup.php 1 -
+//SQL/scripts/setup.php 1 -
+/mysqladmin/scripts/setup.php 3 austinfarm.com/mysqladmin/scripts/setup.php
+//mydatadmin/scripts/setup.php 1 -
+//websql/scripts/setup.php 1 -
+//dbadmin/index.php 6 -
+//phpMyAdmin-3.1.2.0-all-languages/scripts/setup.php 1 -
+//phpmyadmin2/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5/scripts/setup.php 1 -
+//vhcs2/tools/pma/scripts/setup.php 1 -
+//php-my-admin/index.php 9 -
+//xampp/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.5-all-languages/scripts/setup.php 1 -
+//Admin/phpMyAdmin/scripts/setup.php 1 -
+//_phpmyadmin/scripts/setup.php 2 -
+/muieblackcat 6 -
+//phpMyAdmin-2.6.0-rc3/scripts/setup.php 1 -
+//blog/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-rc1/scripts/setup.php 1 -
+//phpMyAdmin-2.5.4/index.php 5 -
+//db/scripts/setup.php 1 -
+//3rdparty/phpMyAdmin/scripts/setup.php 1 -
+//php/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-3.0.0.0-english/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.1-english/scripts/setup.php 1 -
+//phpMyAdmin-2.11.9.4-english/scripts/setup.php 1 -
+//phpMyAdmin-2.6.3/scripts/setup.php 1 -
+//PMA2009/scripts/setup.php 1 -
+//phpMyAdmin-2.5.0/scripts/setup.php 1 -
+//admin/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-rc2/index.php 6 -
+//phpMyAdmin-2.5.6/scripts/setup.php 1 -
+//phpMyAdmin-2.6.1-pl2/scripts/setup.php 1 -
+//phpMyAdmin-2.5.5-rc1config/scripts/setup.php 1 -
+/mysql/index.php 2 -
+//typo3/phpmyadmin/scripts/setup.php 1 -
+//phpMyAdmin-2.2.6/index.php 6 -
+//phpMyAdmin-2.6.1-pl3/scripts/setup.php 1 -
+/db/scripts/setup.php 3 www.austinfarm.com/db/scripts/setup.php
+//phpmyad-sys/scripts/setup.php 1 -
+//phpMyAdmin-2.4.9/scripts/setup.php 1 -
+//phpMyAdmin/scripts/setup.php 2 -
+//mysql/scripts/setup.php 2 -
+/phpmy-admin/index.php 2 -
+//phpMyAdmin-2.4.4/scripts/setup.php 1 -
+//phpMyAdmin-2.9.2/scripts/setup.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 202
+1.202.218.8 206 206 931738 20120229235115
+92.249.127.111 34 34 149461 20120229195814
+178.137.129.75 28 28 126644 20120229014649
+98.65.209.238 22 34 239100 20120226012118
+68.175.70.48 20 40 340451 20120228233309
+24.60.144.40 17 31 296400 20120208165809
+38.100.21.18 16 16 32097 20120215181759
+64.252.121.74 14 35 334296 20120207105014
+76.22.70.161 13 27 292652 20120213184413
+64.252.203.94 13 31 326507 20120229215855
+74.125.64.84 1 1 600 20120212193813
+76.182.229.145 1 9 39467 20120226184420
+67.158.71.38 0 2 114218 
+85.141.142.69 1 1 224 20120215065711
+208.80.194.37 3 3 13569 20120219175614
+74.125.156.92 1 1 1870 20120201143316
+208.80.194.30 11 11 49753 20120226133653
+207.46.204.166 3 3 2982 20120227014203
+70.68.102.10 3 14 219851 20120207182146
+76.216.140.147 0 1 55793 
+124.115.1.8 6 6 11220 20120219183219
+74.125.158.89 0 2 1942 
+157.55.112.241 1 1 1870 20120213015348
+193.106.136.47 3 3 13569 20120229224337
+24.18.145.130 1 1 1870 20120213005328
+188.40.82.149 2 10 41337 20120222100020
+207.46.204.218 3 3 2982 20120209040442
+208.80.194.71 1 1 4523 20120206073211
+98.239.146.129 0 1 55793 
+75.200.209.77 4 18 84306 20120221142104
+209.131.38.131 1 1 4523 20120203202757
+69.171.229.248 1 1 605 20120201082431
+92.247.238.190 0 2 114218 
+74.125.156.91 0 1 2902 
+184.82.15.42 1 1 4523 20120216073703
+220.181.51.111 6 6 8834 20120226183659
+78.140.185.32 1 1 4523 20120226111802
+213.141.128.67 1 9 39467 20120206170346
+207.46.204.214 3 3 2982 20120201071613
+207.46.204.220 10 10 9712 20120228134201
+66.31.54.129 0 1 55793 
+107.22.100.26 1 1 4523 20120215160448
+211.22.108.109 1 1 1870 20120220080035
+67.195.111.151 2 2 9046 20120222053817
+193.106.136.43 3 3 13569 20120203205904
+207.46.204.164 4 4 3748 20120213222743
+184.107.223.82 1 1 4523 20120203004828
+50.17.9.245 1 1 4523 20120222235302
+95.82.174.29 1 1 220 20120206040107
+74.125.92.95 1 1 1312 20120212193813
+74.125.158.90 1 1 1870 20120207113754
+207.46.204.167 1 1 847 20120228140329
+208.80.194.34 3 3 13569 20120228201302
+207.46.12.71 3 3 2982 20120218130814
+108.59.9.34 2 2 9046 20120218162227
+207.46.204.169 6 6 5518 20120205155104
+74.125.92.96 0 1 1059 
+66.29.219.12 5 5 4343 20120211133943
+81.169.167.146 1 1 1870 20120220160503
+74.125.158.85 1 1 847 20120227200932
+84.45.53.2 1 1 1870 20120216201712
+66.82.162.10 3 14 223593 20120216034351
+207.46.204.172 1 1 613 20120204152025
+78.47.164.108 1 1 1870 20120211200956
+88.119.226.132 3 14 219851 20120219165401
+75.213.115.52 4 18 255079 20120209133852
+77.78.109.76 1 1 4523 20120226141011
+208.90.56.152 1 1 4523 20120218030852
+96.39.113.157 4 20 256757 20120220194418
+24.213.246.178 6 15 106319 20120209132950
+74.125.156.95 0 1 883 
+193.106.136.63 6 6 27138 20120227150136
+50.17.3.212 1 1 4523 20120229205525
+157.55.112.204 1 1 1870 20120207110617
+74.102.136.13 0 1 58425 
+183.62.115.227 2 2 3740 20120218144705
+99.50.194.28 4 12 44563 20120203234539
+173.68.91.29 1 9 39467 20120227182114
+64.150.190.96 1 1 4523 20120222042209
+75.67.204.216 0 2 114218 
+193.106.136.41 9 9 40707 20120220164536
+62.149.1.75 1 1 1870 20120202004535
+207.46.12.68 6 6 5964 20120212070536
+74.82.68.144 1 9 39467 20120224093204
+80.243.191.115 2 2 9046 20120209195036
+69.58.178.59 11 11 25729 20120207090358
+207.46.204.221 3 3 2759 20120202025945
+209.181.113.155 1 9 39467 20120221132033
+69.28.58.42 3 3 13569 20120228151357
+67.191.10.29 0 1 58425 
+98.216.187.54 7 30 244026 20120226070526
+209.181.8.198 3 3 5610 20120206064858
+119.147.75.140 1 1 1870 20120218145611
+68.200.34.89 0 2 114218 
+157.55.112.203 9 9 8946 20120226131204
+208.90.57.196 1 1 4523 20120229005749
+157.55.112.206 7 7 6730 20120224184629
+67.249.196.122 7 25 320989 20120221115656
+220.181.51.108 2 2 2135 20120218034708
+183.62.115.234 2 2 3740 20120219111808
+178.77.123.35 1 1 1870 20120222091248
+66.25.131.6 9 17 49281 20120202225950
+207.46.204.217 3 3 2982 20120214054702
+157.55.112.199 3 3 2982 20120224200609
+220.181.51.109 3 3 3322 20120219005047
+193.106.136.35 3 3 13569 20120207202216
+207.46.193.50 1 1 1870 20120201191017
+98.139.241.242 2 2 9046 20120219114813
+91.121.181.147 3 3 6332 20120203140158
+69.171.178.75 1 6 36906 20120225164116
+98.249.143.107 0 1 58425 
+207.46.204.170 4 4 4852 20120221114803
+69.113.211.120 10 25 292779 20120225163922
+114.80.93.73 11 11 49753 20120223220409
+24.222.79.230 3 14 219851 20120225121517
+207.46.12.74 4 4 3748 20120203222619
+178.137.5.23 9 9 40707 20120206143457
+24.151.175.120 0 2 114218 
+96.240.194.139 10 36 363310 20120225200633
+218.235.10.166 1 9 39467 20120222081827
+95.25.136.29 1 1 4523 20120216051210
+74.125.158.87 0 1 34100 
+68.9.99.1 7 24 92477 20120224194924
+175.138.203.251 5 5 4343 20120205150435
+72.30.161.224 2 2 9046 20120223004348
+24.130.195.222 13 29 297390 20120216175245
+74.125.156.94 1 2 1687 20120212193813
+74.179.241.214 0 1 23238 
+74.125.64.81 1 2 58081 20120227200932
+124.115.10.64 1 1 1870 20120206223448
+74.125.156.86 0 1 838 
+207.46.204.163 3 3 2982 20120213052415
+66.116.153.122 1 1 1870 20120204103107
+38.110.169.136 0 1 55793 
+74.73.244.132 1 9 39467 20120225101632
+157.55.112.207 3 3 2759 20120215153623
+208.80.194.36 3 3 13569 20120223071805
+207.46.204.165 1 1 613 20120221053729
+207.46.204.209 1 1 613 20120221101804
+208.80.194.28 1 1 4523 20120204125743
+74.125.92.94 0 1 838 
+157.55.112.209 4 4 3829 20120218134805
+67.68.187.243 3 12 47400 20120228125027
+78.46.128.119 1 1 4523 20120223135221
+220.181.51.107 6 6 7327 20120226183658
+74.125.156.90 0 1 3048 
+62.212.73.99 5 5 8481 20120228073426
+220.181.51.110 1 1 1530 20120218034708
+173.224.125.209 2 2 9046 20120226172202
+98.139.241.243 1 1 4523 20120227181026
+68.188.128.71 9 24 292155 20120210150416
+74.125.92.81 0 1 34100 
+178.137.128.223 9 9 40707 20120212223506
+69.28.58.43 2 2 9046 20120218130646
+114.80.93.71 4 4 7480 20120219214131
+173.68.84.23 3 12 103560 20120225204313
+184.38.15.90 13 29 297390 20120206004244
+66.226.77.39 5 5 4343 20120227073231
+74.125.64.92 0 2 1608 
+125.64.33.80 2 2 3740 20120221204349
+74.125.156.87 1 1 624 20120227200932
+109.120.157.179 6 6 27138 20120227094603
+83.8.201.93 0 2 114218 
+124.115.4.215 2 2 3740 20120216060731
+189.112.218.249 1 1 951 20120229144013
+50.16.165.4 1 1 4523 20120222002325
+184.5.50.47 3 14 219851 20120225080507
+208.80.194.35 3 3 13569 20120212150935
+124.115.1.7 7 7 13090 20120225094101
+50.57.104.33 1 1 4523 20120227155839
+74.125.156.82 0 1 859 
+109.206.182.35 1 1 4523 20120205080129
+193.106.136.40 3 3 13569 20120210195037
+213.236.208.22 1 9 39467 20120216101251
+124.115.1.66 2 2 3740 20120217052137
+69.13.39.46 2 2 9046 20120221023448
+193.106.136.39 6 6 27138 20120216161256
+24.66.140.137 1 9 39467 20120224001452
+71.184.234.190 1 9 39467 20120223160252
+157.55.112.205 3 3 2759 20120226130502
+213.110.133.221 2 2 9046 20120229100000
+184.61.70.94 4 18 140466 20120216132758
+193.106.136.34 6 6 27138 20120224080349
+74.125.92.89 0 1 749 
+184.82.131.106 1 1 4523 20120201162441
+208.80.194.33 1 1 4523 20120208023053
+72.79.220.227 0 1 55793 
+173.246.100.192 10 10 10289 20120223200759
+124.115.5.11 11 11 49753 20120223223949
+157.55.17.74 3 3 3334 20120210005855
+109.206.179.196 1 1 4523 20120208204528
+207.46.12.70 6 6 5964 20120226031059
+24.61.84.216 2 2 3740 20120226075508
+94.76.221.219 1 1 4523 20120217080213
+88.214.193.166 2 2 9046 20120228182743
+216.240.130.143 2 2 9046 20120229055518
+67.142.181.22 4 20 153207 20120210094331
+98.14.224.116 2 2 9046 20120223022914
+74.125.158.88 0 1 62276 
+74.125.156.83 0 1 840 
+66.219.58.45 1 1 1870 20120217140825
+65.19.141.138 2 18 78934 20120209042337
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 29
+20120201 10 10 20113 8
+20120202 14 22 58433 4
+20120203 21 33 315069 9
+20120204 9 17 63782 7
+20120205 16 24 56833 6
+20120206 29 53 379200 10
+20120207 35 69 720449 8
+20120208 31 45 329485 9
+20120209 22 53 440031 10
+20120210 27 58 493143 10
+20120211 15 16 55870 10
+20120212 19 28 157382 13
+20120213 28 43 388685 9
+20120214 13 13 45559 10
+20120215 23 23 48649 6
+20120216 43 92 779223 19
+20120217 22 22 94200 20
+20120218 40 43 292665 30
+20120219 36 48 395749 29
+20120220 27 43 344893 14
+20120221 29 71 614811 15
+20120222 15 32 183899 12
+20120223 48 56 217107 23
+20120224 51 85 392239 24
+20120225 59 151 1540285 24
+20120226 69 99 592466 30
+20120227 46 66 478850 27
+20120228 63 92 540374 24
+20120229 49 67 485763 21
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 7
+5mn-15mn 15
+2mn-5mn 8
+30s-2mn 8
+15mn-30mn 17
+0s-30s 369
+30mn-1h 17
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 21
+/ 525 2120229 372 355
+/MenuBar.html 105 94115 6 12
+/berrylinks.htm 42 26622 26 3
+/BerryLinksFrame.html 35 55249 1 28
+/info.htm 33 21004 10 3
+/history.htm 32 22192 11 1
+/InfoFrame.html 28 38634 1 12
+/HistoryFrame.html 26 54111 1 9
+/recipes.htm 24 16431 8 1
+/RecipeText.html 20 29370 0 3
+/family/FamilyFrame.htm 1 5580 0 1
+/family/index.htm 1 902 0 0
+// 1 1870 1 1
+/contactus.html 2 1968 0 0
+/Muffins.html 19 19447 0 5
+/FarmMap.htm 4 2764 3 4
+/Pie.html 2 2501 0 0
+/Sauce.html 2 2555 1 1
+/Cornbread.html 3 3651 0 1
+/formbuilder/web/forms/thanks.htm 1 350 0 0
+/Cake.html 3 3666 0 1
+END_SIDER
